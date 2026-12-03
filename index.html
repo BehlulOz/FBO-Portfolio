@@ -3,480 +3,508 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="I turn 2-4 product photos into scroll-stopping AI video ads for TikTok, Reels, Facebook, Shopify, Amazon and Etsy.">
-<meta property="og:title" content="Behlul Ozkul · AI video ads for e-commerce">
-<meta property="og:description" content="Stop losing sales to scroll-past product photos.">
-<meta property="og:image" content="https://behluloz.github.io/FBO-Portfolio/media/reel1-poster.jpg">
+<title>Behlul Ozkul</title>
+<meta name="description" content="Behlul Ozkul makes AI films, live games and video ads. 8 channels, 153 published videos, 2.2M+ views.">
+<meta property="og:title" content="Behlul Ozkul · AI films, live games and video ads">
+<meta property="og:description" content="8 channels, 153 published videos, 2.2M+ views. Browse all of it.">
+<meta property="og:image" content="https://behluloz.github.io/FBO-Portfolio/media/og.jpg">
 <meta property="og:url" content="https://behluloz.github.io/FBO-Portfolio/">
 <meta name="twitter:card" content="summary_large_image">
-<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}img{max-width:100%}[hidden]{display:none!important}</style>
-<title>Behlul Ozkul</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
 <style>
-/* Layout: dark-first, 1120px column. Hero = the gig's promise made visible: a flat product photo turning into a playing phone ad. Then proof (ads), offer (packages), process, trust, CTA. Mint accent only on things to click. */
+/* Concept: a channel guide for a one-person studio. Night-blue ground, paper-white type, lantern yellow for the one thing to press, red only for "live".
+   Layout: left-aligned, 1180px column; a full-bleed moving wall of real thumbnails is the single loud element, everything else is rows and grids. */
 :root{
-  --bg:#0b0c10; --bg-2:#111318; --bg-3:#171a21; --fg:#eef0f3; --fg-2:#9aa1ad; --fg-3:#6b7280;
-  --line:#23262e; --line-2:#2d313b; --accent:#7ee8d2; --accent-ink:#06211c; --accent-dim:rgba(126,232,210,.12);
-  --glow:rgba(126,232,210,.16); --warm:#f2b36b;
-  --sans:"Geist",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
-  --mono:"Geist Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --ink:#0c1222; --ink-2:#121a30; --ink-3:#19233f; --line:#27324f; --line-2:#36446b;
+  --paper:#f3eee4; --dim:#a3acc2; --faint:#73809f;
+  --lantern:#f6b93b; --lantern-ink:#241800; --live:#ff5d52;
+  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --body:"Hanken Grotesk",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
   color-scheme:dark;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
 }
-@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){
-  --bg:#fbfbfc; --bg-2:#f3f4f7; --bg-3:#eaecf1; --fg:#0f1115; --fg-2:#4b5260; --fg-3:#7a8190;
-  --line:#e3e6ec; --line-2:#d2d6df; --accent:#0d9a85; --accent-ink:#ffffff; --accent-dim:rgba(13,154,133,.1); --glow:rgba(13,154,133,.12); --warm:#b8661a; color-scheme:light}}
-:root[data-theme="light"]{
-  --bg:#fbfbfc; --bg-2:#f3f4f7; --bg-3:#eaecf1; --fg:#0f1115; --fg-2:#4b5260; --fg-3:#7a8190;
-  --line:#e3e6ec; --line-2:#d2d6df; --accent:#0d9a85; --accent-ink:#ffffff; --accent-dim:rgba(13,154,133,.1); --glow:rgba(13,154,133,.12); --warm:#b8661a; color-scheme:light}
-
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;overflow-x:clip}
-body{background:var(--bg);color:var(--fg);font-family:var(--sans);font-size:16px;line-height:1.6;margin:0;-webkit-font-smoothing:antialiased;
-  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 48px}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+html{scroll-behavior:smooth;overflow-x:clip;scroll-padding-top:76px}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--body);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+[hidden]{display:none!important}
 a{color:inherit}
-.wrap{max-width:1120px;margin:0 auto}
-h1,h2,h3{margin:0;line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
-h2{font-size:clamp(28px,3.4vw,40px);font-weight:600}
-h3{font-size:18px;font-weight:600}
 p{margin:0}
-.muted{color:var(--fg-2)}
-.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--fg-3)}
-.eyebrow::before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--accent);margin-right:10px;vertical-align:0}
-section{padding-block:88px;border-top:1px solid var(--line)}
-.head{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:end;margin-bottom:40px}
-.head h2{margin-top:10px}
-.head p{max-width:52ch}
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:var(--display);margin:0;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(30px,4.2vw,52px);font-weight:800}
+h3{font-size:21px;font-weight:700;letter-spacing:-.01em}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+.dim{color:var(--dim)}
+.num{font-variant-numeric:tabular-nums}
+:focus-visible{outline:2px solid var(--lantern);outline-offset:3px;border-radius:6px}
+.band{padding-block:96px;border-top:1px solid var(--line)}
+.intro{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:end;margin-bottom:44px}
+.intro p{max-width:54ch;color:var(--dim)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 15px var(--body);padding:12px 20px;border-radius:999px;border:1px solid var(--line-2);background:transparent;color:var(--paper);text-decoration:none;cursor:pointer}
+.btn:hover{border-color:var(--paper)}
+.btn.go{background:var(--lantern);border-color:var(--lantern);color:var(--lantern-ink)}
+.btn.go:hover{filter:brightness(1.07)}
+.btn.sm{padding:8px 14px;font-size:14px}
 
 /* nav */
-.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 80%,transparent);border-bottom:1px solid var(--line);
-  margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px))) calc(-1 * max(16px,env(safe-area-inset-right,0px)));
-  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;letter-spacing:-.01em}
-.brand i{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,var(--accent),#3b9fd1);display:grid;place-items:center;font-style:normal;font-family:var(--mono);font-size:12px;font-weight:500;color:var(--accent-ink)}
-.nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
-.nav ul a{text-decoration:none;font-size:14px;color:var(--fg-2);padding:6px 10px;border-radius:8px}
-.nav ul a:hover{color:var(--fg);background:var(--bg-2)}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:10px;font-weight:500;text-decoration:none;font-size:14.5px;border:1px solid var(--line-2);background:var(--bg-2);color:var(--fg);transition:border-color .15s,transform .15s;cursor:pointer;font-family:inherit}
-.btn:hover{border-color:var(--fg-3);transform:translateY(-1px)}
-.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);font-weight:600}
-.btn .arr{transition:transform .15s}
-.btn:hover .arr{transform:translateX(3px)}
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--ink) 86%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:62px}
+.brand{font:800 19px var(--display);text-decoration:none;letter-spacing:-.02em}
+.nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;font-size:15px;color:var(--dim);padding:7px 12px;border-radius:999px}
+.nav ul a:hover{color:var(--paper);background:var(--ink-3)}
 
 /* hero */
-.hero{position:relative;padding-block:80px 64px;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
-.hero::before{content:"";position:absolute;inset:-120px 0 auto 0;height:560px;background:radial-gradient(55% 60% at 75% 35%,var(--glow),transparent 70%);pointer-events:none;z-index:-1}
-.status{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;color:var(--fg-2);border:1px solid var(--line);border-radius:999px;padding:6px 12px 6px 8px;background:var(--bg-2)}
-.status b{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-dim)}
-.hero h1{font-size:clamp(40px,5.4vw,62px);font-weight:600;letter-spacing:-.035em;margin-top:22px;line-height:1.04}
-.hero h1 span{color:var(--fg-2)}
-.hero .lede{font-size:18px;color:var(--fg-2);margin-top:22px;max-width:50ch}
-.hero .lede b{color:var(--fg);font-weight:500}
-.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
-.plats{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}
-.plats span{font-family:var(--mono);font-size:12px;color:var(--fg-2);border:1px solid var(--line);border-radius:7px;padding:5px 9px;background:var(--bg-2)}
+.hero{padding-block:84px 44px}
+.hero h1{font-size:clamp(44px,8.2vw,112px);font-weight:800;letter-spacing:-.045em;line-height:.94;max-width:13ch}
+.hero .sub{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:end;margin-top:34px}
+.hero .sub p{font-size:20px;color:var(--dim);max-width:46ch}
+.hero .sub p b{color:var(--paper);font-weight:600}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+.wall{overflow:hidden;padding-block:8px 0;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.wall .track{display:flex;gap:14px;width:max-content;animation:slide 90s linear infinite}
+.wall:hover .track{animation-play-state:paused}
+@keyframes slide{to{transform:translateX(-50%)}}
+.wall a{position:relative;flex:0 0 auto;width:188px;aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:var(--ink-3);text-decoration:none}
+.wall a:nth-child(even){margin-top:34px}
+.wall img{width:100%;height:100%;object-fit:cover}
+.wall .v{position:absolute;left:10px;bottom:10px;font:700 14px var(--body);background:rgba(8,12,24,.78);padding:4px 9px;border-radius:999px}
+.tally{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:56px;border-top:1px solid var(--line)}
+.tally div{padding:22px 20px 0 0}
+.tally b{display:block;font:800 clamp(30px,4vw,46px)/1 var(--display);letter-spacing:-.03em}
+.tally span{color:var(--dim);font-size:15px}
+.asof{margin-top:18px;font-size:13.5px;color:var(--faint)}
 
-/* photo -> ad visual */
-.morph{position:relative;display:grid;grid-template-columns:.8fr auto 1fr;align-items:center;gap:14px;max-width:520px;justify-self:end;width:100%}
-.photo{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line-2);background:var(--bg-2);transform:rotate(-4deg);box-shadow:0 24px 60px -30px rgba(0,0,0,.6)}
-.photo img{display:block;width:100%;aspect-ratio:1;object-fit:cover;max-width:100%}
-.photo figcaption{font-family:var(--mono);font-size:11px;color:var(--fg-3);padding:8px 10px}
-.arrow{display:flex;flex-direction:column;align-items:center;gap:6px;font-family:var(--mono);font-size:11px;color:var(--accent);white-space:nowrap}
-.arrow svg{width:34px;height:14px}
-.phone{position:relative;border-radius:30px;padding:7px;background:#05060a;border:1px solid var(--line-2);box-shadow:0 40px 90px -40px rgba(0,0,0,.8),0 0 0 6px var(--bg-3)}
-.phone video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:24px;background:#000;max-width:100%}
-.phone .snd{position:absolute;right:16px;bottom:16px;font:500 11.5px var(--mono);color:#fff;background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 10px;cursor:pointer;backdrop-filter:blur(6px)}
-.phone .tag{position:absolute;left:16px;top:16px;font:500 11px var(--mono);color:#06211c;background:#7ee8d2;border-radius:6px;padding:4px 8px}
+/* channel guide */
+.guide{border-top:1px solid var(--line)}
+.ch{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1.2fr);gap:36px;padding:30px 0;border-bottom:1px solid var(--line);align-items:center}
+.ch .who{display:grid;grid-template-columns:72px 1fr;gap:18px;align-items:start}
+.ch .av{width:72px;height:72px;border-radius:50%;object-fit:cover;background:var(--ink-3)}
+.ch .av.svg{display:grid;place-items:center;background:#1b2a4a;color:var(--paper)}
+.ch h3{font-size:26px}
+.ch .what{color:var(--dim);font-size:15.5px;margin-top:6px;max-width:48ch}
+.ch .facts{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:14.5px}
+.ch .facts b{font-weight:700}
+.ch .facts span{color:var(--dim)}
+.ch .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.ch .top{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.ch .top.wide4{grid-template-columns:repeat(2,1fr)}
+.tile{position:relative;display:block;border-radius:12px;overflow:hidden;background:var(--ink-3);text-decoration:none;border:0;padding:0;cursor:pointer;color:inherit;font:inherit;text-align:left;width:100%}
+.tile img{width:100%;height:100%;object-fit:cover}
+.tile.tall{aspect-ratio:9/16}
+.tile.flat{aspect-ratio:16/9}
+.tile.post{aspect-ratio:4/5}
+.tile .v{position:absolute;left:8px;bottom:8px;font:700 12.5px var(--body);background:rgba(8,12,24,.8);padding:3px 8px;border-radius:999px}
+.tile .live{position:absolute;left:8px;top:8px;font:700 11.5px var(--body);background:var(--live);color:#fff;padding:2px 7px;border-radius:5px}
+.tile:hover img{transform:scale(1.04)}
+.tile img{transition:transform .35s}
 
-/* proof strip */
-.strip{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--bg-2)}
-.strip div{padding:20px 22px;border-right:1px solid var(--line);min-width:0}
-.strip div:last-child{border-right:0}
-.strip b{display:block;font-size:26px;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.strip small{color:var(--fg-2);font-size:13px}
+/* library */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.chip{font:600 14.5px var(--body);padding:8px 14px;border-radius:999px;border:1px solid var(--line-2);background:transparent;color:var(--dim);cursor:pointer}
+.chip:hover{color:var(--paper)}
+.chip[aria-pressed="true"]{background:var(--paper);border-color:var(--paper);color:var(--ink)}
+.chip i{font-style:normal;opacity:.6;margin-left:6px;font-variant-numeric:tabular-nums}
+.libbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:22px 0 14px}
+.libbar h3{font-size:19px}
+.libbar select{font:500 14.5px var(--body);background:var(--ink-2);color:var(--paper);border:1px solid var(--line-2);border-radius:999px;padding:8px 12px}
+.grid-tall{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.grid-flat{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.card{min-width:0}
+.card .cap{font-size:13.5px;line-height:1.35;margin-top:8px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .by{font-size:12.5px;color:var(--faint);margin-top:3px}
+.more{display:flex;justify-content:center;margin-top:22px}
+.empty{color:var(--dim);padding:20px 0}
 
-/* reels */
+/* player */
+dialog{border:0;padding:0;background:transparent;max-width:min(96vw,1000px);width:100%;color:var(--paper)}
+dialog::backdrop{background:rgba(5,8,16,.86)}
+.player{background:var(--ink-2);border:1px solid var(--line-2);border-radius:18px;overflow:hidden}
+.player .frame{background:#000;display:grid;place-items:center}
+.player iframe{display:block;border:0;width:100%;aspect-ratio:16/9;max-height:76vh}
+.player.tallp{max-width:420px;margin:0 auto}
+.player.tallp iframe{aspect-ratio:9/16}
+.player .bar{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:12px 16px}
+.player .bar p{font-size:14.5px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.player .bar div{display:flex;gap:8px;flex:0 0 auto}
+
+/* ads */
 .reels{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .reel{margin:0;min-width:0}
-.reel .ph{border-radius:22px;border:1px solid var(--line-2);background:#000;overflow:hidden}
-.reel video{display:block;width:100%;aspect-ratio:9/16;max-width:100%;background:#000;object-fit:cover}
-.reel figcaption{padding:12px 2px 0;display:flex;flex-direction:column;gap:3px}
-.reel .hk{font-family:var(--mono);font-size:11px;color:var(--warm);text-transform:uppercase;letter-spacing:.05em}
-.reel b{font-weight:500;font-size:14.5px}
-.reel span{font-size:13px;color:var(--fg-2)}
-.wide{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;margin-top:22px;align-items:center}
-.wide .ph{border-radius:16px;overflow:hidden;border:1px solid var(--line-2);background:#000}
-.wide video{display:block;width:100%;aspect-ratio:16/9;max-width:100%}
-.wide b{display:block;font-size:19px;font-weight:600;letter-spacing:-.01em;margin:8px 0}
-.wide p{color:var(--fg-2);font-size:15px;max-width:44ch}
-.wide.vert{grid-template-columns:minmax(0,300px) 1fr}
-.wide.vert .ph{max-width:300px}
-.wide.vert video{aspect-ratio:9/16;object-fit:cover}
+.reel video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#000;border-radius:16px}
+.reel figcaption{padding-top:10px;font-size:14.5px}
+.reel figcaption span{display:block;color:var(--dim);font-size:13.5px}
+.reels.ten{grid-template-columns:repeat(5,1fr);gap:12px;margin-top:14px}
+.pair{display:grid;grid-template-columns:1.5fr 1fr;gap:14px;margin-top:14px;align-items:start}
+.pair figure{margin:0}
+.pair video{display:block;width:100%;border-radius:16px;background:#000}
+.pair .land video{aspect-ratio:16/9}
+.pair .port{display:grid;grid-template-columns:150px 1fr;gap:16px;align-items:center}
+.pair .port video{aspect-ratio:9/16;object-fit:cover}
+.pair figcaption{font-size:14.5px;padding-top:10px}
+.pair figcaption span{display:block;color:var(--dim);font-size:13.5px}
+.subhead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin:56px 0 4px}
+.subhead p{color:var(--dim);max-width:56ch;font-size:15.5px}
+.offer{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.pk{border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:12px;background:var(--ink-2)}
+.pk.pick{border-color:var(--lantern)}
+.pk .name{color:var(--dim);font-size:14.5px}
+.pk .name em{font-style:normal;color:var(--lantern);margin-left:8px}
+.pk h3{font-size:26px}
+.pk ul{list-style:none;margin:0;padding:12px 0 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:7px;font-size:15px;color:var(--dim)}
+.pk .btn{margin-top:auto}
+.steps{list-style:none;counter-reset:s;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:0;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.steps li{counter-increment:s;padding:20px;border-right:1px solid var(--line);font-size:14.5px;color:var(--dim)}
+.steps li:last-child{border-right:0}
+.steps li::before{content:counter(s);display:block;font:800 22px var(--display);color:var(--lantern);margin-bottom:8px}
+.steps b{display:block;color:var(--paper);font-weight:600;font-size:16px;margin-bottom:3px}
 
-.sub2{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:end;margin:56px 0 18px}
-.sub2 b{display:block;font-size:22px;font-weight:600;letter-spacing:-.02em;margin-top:8px}
-.sub2 p{font-size:15px;max-width:52ch}
-.reels.ten{grid-template-columns:repeat(5,1fr);gap:12px}
-.reel.sm .ph{border-radius:16px}
-.reel.sm b{font-size:13.5px}
-
-/* scenes */
+/* visuals */
 .scenes{display:grid;grid-template-columns:repeat(5,1fr);grid-auto-flow:dense;gap:12px}
-.scenes figure{margin:0;min-width:0}
-.scenes img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px;border:1px solid var(--line);max-width:100%}
+.scenes img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px}
 .scenes .big{grid-column:span 2;grid-row:span 2}
 .scenes .big img{height:100%}
-.scenes figcaption{font-family:var(--mono);font-size:11.5px;color:var(--fg-3);margin-top:7px}
+.prints{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:14px}
+.prints figure{margin:0;border-radius:12px;padding:12px;background:#080b15;border:1px solid var(--line)}
+.prints figure.lt{background:#f1ede4;border-color:#f1ede4}
+.prints img{width:100%;height:150px;object-fit:contain}
+.prints figure:first-child{grid-column:span 2}
 
-/* what you get */
-.get{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.g{border:1px solid var(--line);border-radius:14px;padding:22px;background:var(--bg-2);min-width:0;display:flex;flex-direction:column;gap:8px}
-.g .ic{font-family:var(--mono);font-size:12px;color:var(--accent);border:1px solid var(--line-2);border-radius:8px;padding:4px 8px;align-self:flex-start}
-.g h3{font-size:17px}
-.g p{font-size:14px;color:var(--fg-2)}
-
-/* packages */
-.pk{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:stretch}
-.p{border:1px solid var(--line);border-radius:18px;padding:26px;background:var(--bg-2);display:flex;flex-direction:column;gap:14px;min-width:0;position:relative}
-.p.rec{border-color:var(--accent);background:linear-gradient(180deg,var(--accent-dim),var(--bg-2) 40%)}
-.p .badge{position:absolute;top:-11px;left:24px;font:600 11px var(--mono);letter-spacing:.05em;text-transform:uppercase;background:var(--accent);color:var(--accent-ink);border-radius:6px;padding:4px 8px}
-.p .tier{font-family:var(--mono);font-size:12px;color:var(--fg-3);text-transform:uppercase;letter-spacing:.06em}
-.p h3{font-size:24px;letter-spacing:-.02em}
-.p .for{font-size:14px;color:var(--fg-2);margin-top:-6px}
-.p ul{list-style:none;margin:0;padding:14px 0 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:9px;font-size:14.5px}
-.p li{display:flex;gap:10px}
-.p li::before{content:"✓";color:var(--accent);font-weight:600;flex:0 0 auto}
-.p .btn{margin-top:auto;justify-content:center}
-
-/* fit */
-.fit{display:flex;flex-wrap:wrap;gap:10px}
-.fit span{font-size:15px;padding:9px 14px;border-radius:10px;border:1px solid var(--line-2);background:var(--bg-2)}
-
-/* process */
-.steps{display:grid;grid-template-columns:repeat(5,1fr);border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--bg-2);counter-reset:s}
-.step{padding:22px;border-right:1px solid var(--line);min-width:0}
-.step:last-child{border-right:0}
-.step::before{counter-increment:s;content:"0" counter(s);font-family:var(--mono);font-size:12px;color:var(--accent);display:block;margin-bottom:10px}
-.step b{display:block;font-weight:600;margin-bottom:4px}
-.step p{font-size:13.5px;color:var(--fg-2)}
+/* apps */
+.apps{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.app{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--ink-2);display:flex;flex-direction:column}
+.app .shot{aspect-ratio:16/9;overflow:hidden;background:var(--ink-3);border-bottom:1px solid var(--line)}
+.app .shot img{width:100%;height:100%;object-fit:cover;object-position:top}
+.app .txt{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.app .state{font-size:13.5px;color:var(--dim)}
+.app .state.on{color:var(--lantern)}
+.app p{color:var(--dim);font-size:15.5px}
+.app .stack{font-size:13.5px;color:var(--faint)}
+.app .btn{align-self:flex-start;margin-top:auto}
 
 /* about */
-.about{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:start}
-.about .body p{color:var(--fg-2);max-width:58ch}
-.about .body p+p{margin-top:14px}
-.about .body b{color:var(--fg);font-weight:500}
-.creds{display:flex;flex-direction:column;border-top:1px solid var(--line)}
-.creds div{display:flex;justify-content:space-between;gap:16px;padding:15px 0;border-bottom:1px solid var(--line)}
-.creds span{color:var(--fg-2);font-size:14.5px}
-.creds b{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
-.sheet{margin:22px 0 0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--bg-2)}
-.sheet img{display:block;width:100%;height:auto;background:#fff}
-.sheet figcaption{padding:12px 14px;font-size:13px;color:var(--fg-2)}
+.about{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:start}
+.about h2{margin-bottom:22px}
+.about .txt p{color:var(--dim);max-width:60ch;font-size:18px}
+.about .txt p+p{margin-top:14px}
+.about .txt b{color:var(--paper);font-weight:600}
+.cv{border-top:1px solid var(--line)}
+.cv div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.cv span{color:var(--dim)}
+.cv b{font-weight:600;text-align:right}
 
-/* faq */
-.faq{border-top:1px solid var(--line)}
+.faq{border-top:1px solid var(--line);margin-top:18px}
 .faq details{border-bottom:1px solid var(--line)}
-.faq summary{list-style:none;cursor:pointer;padding:18px 0;display:flex;justify-content:space-between;gap:16px;font-weight:500;font-size:16px}
+.faq summary{cursor:pointer;list-style:none;padding:16px 0;font-weight:600;display:flex;justify-content:space-between;gap:16px}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";font-family:var(--mono);color:var(--fg-3);font-size:18px;line-height:1}
+.faq summary::after{content:"+";color:var(--faint);font-size:20px;line-height:1}
 .faq details[open] summary::after{content:"–"}
-.faq details p{padding:0 0 18px;color:var(--fg-2);max-width:66ch;font-size:15px}
+.faq details p{padding:0 0 16px;color:var(--dim);max-width:68ch;font-size:15.5px}
 
-/* designs */
-.prints{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
-.prints figure{margin:0;min-width:0;border:1px solid var(--line);border-radius:12px;padding:10px;background:#0e0f14}
-.prints figure.lt{background:#f4f2ec}
-.prints img{display:block;width:100%;height:130px;object-fit:contain;max-width:100%}
+.close{background:var(--lantern);color:var(--lantern-ink);border-radius:28px;padding:56px;display:grid;grid-template-columns:1.3fr auto;gap:32px;align-items:center}
+.close h2{font-size:clamp(32px,5vw,60px)}
+.close p{margin-top:12px;max-width:48ch;font-size:18px}
+.close .btn{background:var(--ink);border-color:var(--ink);color:var(--paper);font-size:16px;padding:15px 26px}
+footer{padding-block:34px 48px;color:var(--faint);font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
-/* contact */
-.contact{border:1px solid var(--line);border-radius:20px;background:linear-gradient(180deg,var(--bg-2),var(--bg));padding:48px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;position:relative;overflow:hidden}
-.contact::after{content:"";position:absolute;inset:auto -10% -60% auto;width:520px;height:520px;border-radius:50%;background:radial-gradient(closest-side,var(--glow),transparent);pointer-events:none}
-.contact h2{font-size:clamp(28px,3.6vw,42px)}
-.rows{display:flex;flex-direction:column;position:relative}
-.row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
-.row small{display:block;font-family:var(--mono);font-size:11px;color:var(--fg-3);letter-spacing:.05em;text-transform:uppercase}
-.row span{font-size:14.5px;user-select:all;min-width:0;overflow-wrap:anywhere}
-.copy{font:inherit;font-size:12.5px;font-weight:500;padding:6px 11px;border-radius:8px;border:1px solid var(--line-2);background:var(--bg-2);color:var(--fg);cursor:pointer;text-decoration:none}
-.copy.done{border-color:var(--accent);color:var(--accent)}
-footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:28px;margin-top:40px;border-top:1px solid var(--line);font-size:13px;color:var(--fg-3);font-family:var(--mono)}
-
-@media (max-width:960px){
-  .hero{grid-template-columns:1fr;gap:44px;padding-block:56px 48px}
-  .morph{justify-self:start;max-width:460px}
-  .head,.about,.contact,.wide,.wide.vert{grid-template-columns:1fr}
-  .strip{grid-template-columns:1fr 1fr}
-  .strip div:nth-child(2){border-right:0}.strip div:nth-child(-n+2){border-bottom:1px solid var(--line)}
-  .reels,.get{grid-template-columns:1fr 1fr}
+@media (max-width:980px){
+  .intro,.hero .sub,.about,.pair,.close{grid-template-columns:1fr}
+  .hero .cta{justify-content:flex-start}
+  .ch{grid-template-columns:1fr;gap:20px}
+  .tally{grid-template-columns:1fr 1fr}
+  .grid-tall{grid-template-columns:repeat(4,1fr)}
+  .grid-flat{grid-template-columns:repeat(2,1fr)}
+  .reels{grid-template-columns:1fr 1fr}
   .reels.ten{grid-template-columns:repeat(3,1fr)}
-  .sub2{grid-template-columns:1fr}
-  .scenes{grid-template-columns:repeat(3,1fr)}
-  .pk{grid-template-columns:1fr;max-width:520px}
+  .offer,.apps{grid-template-columns:1fr}
   .steps{grid-template-columns:1fr}
-  .step{border-right:0;border-bottom:1px solid var(--line)}
-  .step:last-child{border-bottom:0}
+  .steps li{border-right:0;border-bottom:1px solid var(--line)}
+  .steps li:last-child{border-bottom:0}
+  .scenes{grid-template-columns:repeat(3,1fr)}
   .prints{grid-template-columns:repeat(4,1fr)}
-  .contact{padding:32px}
   .nav ul{display:none}
+  .close{padding:36px}
 }
 @media (max-width:560px){
-  section{padding-block:60px}
-  .reels{gap:10px}
+  body{font-size:16px}
+  .band{padding-block:64px}
+  .hero{padding-block:52px 32px}
+  .wall a{width:132px}
+  .grid-tall{grid-template-columns:repeat(2,1fr)}
+  .grid-flat{grid-template-columns:1fr}
+  .ch .who{grid-template-columns:56px 1fr;gap:14px}
+  .ch .av{width:56px;height:56px}
   .reels.ten{grid-template-columns:1fr 1fr}
-  .get{grid-template-columns:1fr}
   .scenes{grid-template-columns:1fr 1fr}
   .prints{grid-template-columns:repeat(3,1fr)}
-  .prints img{height:90px}
-  .contact{padding:24px}
-  .morph{grid-template-columns:.75fr auto 1fr;gap:8px}
-  .arrow span{display:none}
+  .prints img{height:96px}
+  .pair .port{grid-template-columns:110px 1fr}
+  .close{padding:26px;border-radius:20px}
 }
-@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .wall{overflow-x:auto}.wall .track{animation:none}
+  .tile img{transition:none}
+}
 </style>
 </head>
 <body>
 
-
 <div class="nav"><div class="wrap">
-  <a class="brand" href="#top"><i>bo</i>Behlul Ozkul</a>
+  <a class="brand" href="#top">Behlul Ozkul</a>
   <ul>
-    <li><a href="#ads">Ads</a></li>
-    <li><a href="#packages">Packages</a></li>
-    <li><a href="#process">How it works</a></li>
+    <li><a href="#channels">Channels</a></li>
+    <li><a href="#library">Library</a></li>
+    <li><a href="#ads">Video ads</a></li>
+    <li><a href="#design">Design</a></li>
+    <li><a href="#apps">Apps</a></li>
     <li><a href="#about">About</a></li>
-    <li><a href="#faq">FAQ</a></li>
   </ul>
-  <a class="btn primary" href="https://www.fiverr.com/behlulozk" target="_blank" rel="noopener">Order on Fiverr</a>
+  <a class="btn go sm" href="https://www.fiverr.com/behlulozk" target="_blank" rel="noopener">Hire me on Fiverr</a>
 </div></div>
 
-<div class="wrap">
 <header class="hero" id="top">
-  <div>
-    <span class="status"><b></b>AI video ads for e-commerce</span>
-    <h1>Stop losing sales to <span>scroll-past product photos.</span></h1>
-    <p class="lede">I turn <b>2–4 of your product photos</b> into realistic, scroll-stopping video ads. No shipping, no filming, no models to hire.</p>
-    <div class="cta">
-      <a class="btn primary" href="#contact">Get a free hook idea <span class="arr">→</span></a>
-      <a class="btn" href="#ads">Watch the ads</a>
+  <div class="wrap">
+    <h1>Films, live games and ads, made with AI.</h1>
+    <div class="sub">
+      <p>I'm Behlul. I write, produce and publish everything on this page myself: <b>8 channels</b>, <b>153 videos</b> and the apps behind them. Scroll the wall, or open the full library.</p>
+      <div class="cta">
+        <a class="btn go" href="#library">Browse the library</a>
+        <a class="btn" href="#ads">Video ads for your shop</a>
+      </div>
     </div>
-    <div class="plats"><span>TikTok</span><span>Instagram Reels</span><span>Facebook</span><span>Shopify</span><span>Amazon</span><span>Etsy</span></div>
   </div>
-  <div class="morph" aria-label="A product photo turned into a video ad">
-    <figure class="photo"><img src="media/tee-psl.jpg" alt="The product photo the client sends: a printed t-shirt"><figcaption>your photo</figcaption></figure>
-    <div class="arrow"><svg viewBox="0 0 34 14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 7h30M25 1l6 6-6 6"/></svg><span>video ad</span></div>
-    <div class="phone">
-      <span class="tag">9:16</span>
-      <video id="heroVid" autoplay muted loop playsinline preload="auto" poster="media/reel1-poster.jpg" src="media/reel1.mp4"></video>
-      <button class="snd" id="snd" type="button">Sound on</button>
+  <div class="wall" aria-label="Most watched videos"><div class="track" id="wall"></div></div>
+  <div class="wrap">
+    <div class="tally">
+      <div><b class="num">2.2M+</b><span>views across all channels</span></div>
+      <div><b class="num">953K</b><span>views on the most watched reel</span></div>
+      <div><b class="num">153</b><span>videos published</span></div>
+      <div><b class="num">8</b><span>channels and pages</span></div>
     </div>
+    <p class="asof">Public view counts from YouTube and Instagram, counted on 3 December 2026.</p>
   </div>
 </header>
 
-<div class="strip">
-  <div><b>200+</b><small>orders in my own e-commerce shop</small></div>
-  <div><b>6+ yrs</b><small>in e-commerce growth</small></div>
-  <div><b>7x</b><small>ROAS on my paid ads</small></div>
-  <div><b>3</b><small>formats: 9:16, 1:1, 16:9</small></div>
-</div>
+<section class="band" id="channels"><div class="wrap">
+  <div class="intro">
+    <h2>The channel guide</h2>
+    <p>Each channel has its own audience, format and look. I build the characters, write the scripts, generate and edit the footage, and run the accounts.</p>
+  </div>
+  <div class="guide" id="guide"></div>
+</div></section>
 
-<section id="ads">
-  <div class="head">
-    <div><div class="eyebrow">Ads I've made</div><h2>Every ad starts with a hook</h2></div>
-    <p class="muted">These ads sell printed t-shirts from my own shop. Each one opens with a different hook type, so the shop can test which one stops the scroll. Tap to play with sound.</p>
+<section class="band" id="library"><div class="wrap">
+  <div class="intro">
+    <h2>The full library</h2>
+    <p>Every published video, short, reel and live stream. Filter by channel, then press one to watch it here.</p>
+  </div>
+  <div class="filters" id="filters" role="group" aria-label="Filter by channel"></div>
+  <div id="flatwrap">
+    <div class="libbar"><h3 id="flathead">Long videos and live streams</h3></div>
+    <div class="grid-flat" id="gridflat"></div>
+    <div class="more"><button class="btn sm" id="moreflat" type="button">Show all</button></div>
+  </div>
+  <div class="libbar">
+    <h3 id="tallhead">Shorts and reels</h3>
+    <label class="dim" style="font-size:14.5px">Sort by <select id="sort"><option value="v">Most watched</option><option value="n">By channel, newest first</option></select></label>
+  </div>
+  <div class="grid-tall" id="gridtall"></div>
+  <div class="more"><button class="btn sm" id="moretall" type="button">Show all</button></div>
+</div></section>
+
+<section class="band" id="ads"><div class="wrap">
+  <div class="intro">
+    <h2>Video ads for online shops</h2>
+    <p>The same skills, pointed at a product. I turn 2 to 4 of your product photos into short ads for TikTok, Reels, Facebook, Shopify, Amazon and Etsy. Nothing to ship, nothing to film. These ones sell t-shirts from my own Etsy shop.</p>
   </div>
   <div class="reels">
-    <figure class="reel"><div class="ph"><video controls playsinline preload="metadata" poster="media/ghost-poster.jpg" src="media/ghost.mp4"></video></div><figcaption><span class="hk">Reveal hook</span><b>The ghost reveal</b><span>14 s · 5 cuts · voice line</span></figcaption></figure>
-    <figure class="reel"><div class="ph"><video controls playsinline preload="metadata" poster="media/reel1-poster.jpg" src="media/reel1.mp4"></video></div><figcaption><span class="hk">Direct-to-camera hook</span><b>"Yes, I'm judging you"</b><span>10 s · one take · captions</span></figcaption></figure>
-    <figure class="reel"><div class="ph"><video controls playsinline preload="metadata" poster="media/reel2-poster.jpg" src="media/reel2.mp4"></video></div><figcaption><span class="hk">Curiosity hook</span><b>The text message</b><span>10 s · one take · captions</span></figcaption></figure>
-    <figure class="reel"><div class="ph"><video controls playsinline preload="metadata" poster="media/reel3-poster.jpg" src="media/reel3.mp4"></video></div><figcaption><span class="hk">Story hook</span><b>Open mic night</b><span>10 s · crowd audio</span></figcaption></figure>
+    <figure class="reel"><video controls playsinline preload="metadata" poster="media/ghost-poster.jpg" src="media/ghost.mp4"></video><figcaption>The ghost reveal<span>Reveal hook, 14 s, 5 cuts</span></figcaption></figure>
+    <figure class="reel"><video controls playsinline preload="metadata" poster="media/reel1-poster.jpg" src="media/reel1.mp4"></video><figcaption>"Yes, I'm judging you"<span>Straight to camera, 10 s</span></figcaption></figure>
+    <figure class="reel"><video controls playsinline preload="metadata" poster="media/reel2-poster.jpg" src="media/reel2.mp4"></video><figcaption>The text message<span>Curiosity hook, 10 s</span></figcaption></figure>
+    <figure class="reel"><video controls playsinline preload="metadata" poster="media/reel3-poster.jpg" src="media/reel3.mp4"></video><figcaption>Open mic night<span>Story hook, 10 s</span></figcaption></figure>
   </div>
-  <div class="wide">
-    <div class="ph"><video controls playsinline preload="metadata" poster="media/etsy-poster.jpg" src="media/etsy.mp4"></video></div>
-    <div><div class="eyebrow">16:9 listing video</div><b>Etsy and Shopify product-page video</b><p>The same product as a short landscape clip for the listing gallery, where buyers decide. Delivered alongside the vertical ads.</p></div>
-  </div>
-  <div class="wide vert">
-    <div class="ph"><video controls playsinline preload="metadata" poster="media/knock1-poster.jpg" src="media/knock1.mp4"></video></div>
-    <div><div class="eyebrow">Series hook · 18 s · captions</div><b>Knock Twice, episode 1</b><p>A mini-story with Betty, the same AI model as the reels above. It ends on a cliffhanger and asks viewers to comment their guess, so each episode builds an audience for the next one.</p></div>
+  <div class="pair">
+    <figure class="land"><video controls playsinline preload="metadata" poster="media/etsy-poster.jpg" src="media/etsy.mp4"></video><figcaption>Listing video for Etsy and Shopify<span>16:9, for the product page gallery</span></figcaption></figure>
+    <figure class="port"><video controls playsinline preload="metadata" poster="media/knock1-poster.jpg" src="media/knock1.mp4"></video><figcaption>Knock Twice, episode 1<span>An 18-second mini-series with the same AI model. It ends on a cliffhanger and asks viewers to guess, so each episode brings people back for the next.</span></figcaption></figure>
   </div>
 
-  <div class="sub2"><div><div class="eyebrow">Hook testing</div><b>One product, ten hooks</b></div><p class="muted">The same "Let's Go Boot!" tee with a second AI model, cut into ten short openers. This is what the extra hook variants in Premium look like: same product, different first second, so you can find the winner fast.</p></div>
-  <div class="reels ten">
-    <figure class="reel sm"><div class="ph"><video controls playsinline preload="none" poster="media/v1-poster.jpg" src="media/v1.mp4"></video></div><figcaption><span class="hk">Workplace hook</span><b>Tip jar</b><span>5 s</span></figcaption></figure>
-    <figure class="reel sm"><div class="ph"><video controls playsinline preload="none" poster="media/v2-poster.jpg" src="media/v2.mp4"></video></div><figcaption><span class="hk">Confession hook</span><b>Morning coffee</b><span>10 s</span></figcaption></figure>
-    <figure class="reel sm"><div class="ph"><video controls playsinline preload="none" poster="media/v3-poster.jpg" src="media/v3.mp4"></video></div><figcaption><span class="hk">Entrance hook</span><b>Walk-in</b><span>6 s</span></figcaption></figure>
-    <figure class="reel sm"><div class="ph"><video controls playsinline preload="none" poster="media/v4-poster.jpg" src="media/v4.mp4"></video></div><figcaption><span class="hk">Relatable hook</span><b>Laundry day</b><span>6 s</span></figcaption></figure>
-    <figure class="reel sm"><div class="ph"><video controls playsinline preload="none" poster="media/v5-poster.jpg" src="media/v5.mp4"></video></div><figcaption><span class="hk">Cinematic hook</span><b>Night rain</b><span>6 s</span></figcaption></figure>
-    <figure class="reel sm"><div class="ph"><video controls playsinline preload="none" poster="media/v6-poster.jpg" src="media/v6.mp4"></video></div><figcaption><span class="hk">Text-message hook</span><b>Phone reveal</b><span>6 s</span></figcaption></figure>
-    <figure class="reel sm"><div class="ph"><video controls playsinline preload="none" poster="media/v7-poster.jpg" src="media/v7.mp4"></video></div><figcaption><span class="hk">Deadpan hook</span><b>The stare</b><span>6 s</span></figcaption></figure>
-    <figure class="reel sm"><div class="ph"><video controls playsinline preload="none" poster="media/v8-poster.jpg" src="media/v8.mp4"></video></div><figcaption><span class="hk">Snack hook</span><b>Pizza break</b><span>6 s</span></figcaption></figure>
-    <figure class="reel sm"><div class="ph"><video controls playsinline preload="none" poster="media/v9-poster.jpg" src="media/v9.mp4"></video></div><figcaption><span class="hk">Mood hook</span><b>Eyes closed</b><span>6 s</span></figcaption></figure>
-    <figure class="reel sm"><div class="ph"><video controls playsinline preload="none" poster="media/v10-poster.jpg" src="media/v10.mp4"></video></div><figcaption><span class="hk">Selfie hook</span><b>Mirror check</b><span>6 s</span></figcaption></figure>
-  </div>
-</section>
+  <div class="subhead"><h3>One product, ten opening seconds</h3><p>The first second decides whether anyone watches. Here is one t-shirt with ten different openers, ready to test against each other.</p></div>
+  <div class="reels ten" id="ten"></div>
 
-<section>
-  <div class="head">
-    <div><div class="eyebrow">Your product, real scenes</div><h2>One photo, a whole set of lifestyle scenes</h2></div>
-    <p class="muted">Your exact product, placed with the right buyer in the right setting: a couch on movie night, an autumn walk, a holiday flat-lay. Print, colour and logo stay true to the original.</p>
+  <div class="subhead"><h3>Packages</h3><p>Prices are on Fiverr. Every ad comes with script, captions, licensed music and a logo end card, as a 9:16 MP4.</p></div>
+  <div class="offer">
+    <div class="pk"><span class="name">Basic</span><h3>1 video ad</h3><ul><li>15 seconds</li><li>One hook, written for your product</li></ul><a class="btn" href="https://www.fiverr.com/behlulozk" target="_blank" rel="noopener">See Basic on Fiverr</a></div>
+    <div class="pk pick"><span class="name">Standard<em>Best for testing</em></span><h3>3 video ads</h3><ul><li>3 different hooks</li><li>Built to run against each other</li></ul><a class="btn go" href="https://www.fiverr.com/behlulozk" target="_blank" rel="noopener">See Standard on Fiverr</a></div>
+    <div class="pk"><span class="name">Premium</span><h3>5 video ads</h3><ul><li>3 extra hook variants</li><li>2 lengths and 2 formats</li></ul><a class="btn" href="https://www.fiverr.com/behlulozk" target="_blank" rel="noopener">See Premium on Fiverr</a></div>
+  </div>
+  <ol class="steps">
+    <li><b>Order</b>Pick a package on Fiverr.</li>
+    <li><b>Send your product</b>A link and 2 to 4 photos.</li>
+    <li><b>Get a draft</b>Hooks, script and a first cut.</li>
+    <li><b>Give feedback</b>Hook, scene, caption or music.</li>
+    <li><b>Receive the videos</b>MP4s, ready to upload.</li>
+  </ol>
+  <div class="faq">
+    <details><summary>Do I need to ship you my product?</summary><p>No. Clear photos and your product link are enough. I build every scene from those.</p></details>
+    <details><summary>Will it look like my real product?</summary><p>Yes. Shape, colour, print and logo stay the same. Only the setting and the person using it change.</p></details>
+    <details><summary>Is the music safe to use in paid ads?</summary><p>Yes. Every ad uses licensed music.</p></details>
+    <details><summary>Can I see an idea before I pay?</summary><p>Yes. Message me on Fiverr with your product and I'll tell you the first hook I would test.</p></details>
+  </div>
+</div></section>
+
+<section class="band" id="design"><div class="wrap">
+  <div class="intro">
+    <h2>Product photos and print designs</h2>
+    <p>For my Etsy shop, UgoCreativeStudio, I design every print and make the listing photos without a photoshoot. One flat design becomes a set of scenes for different buyers.</p>
   </div>
   <div class="scenes">
-    <figure class="big"><img src="media/m-couch.jpg" alt="Couple on a couch wearing matching printed t-shirts" loading="lazy"><figcaption>Couples · movie night</figcaption></figure>
-    <figure><img src="media/m-fall.jpg" alt="Sweatshirt worn on an autumn walk" loading="lazy"><figcaption>Autumn walk</figcaption></figure>
-    <figure><img src="media/m-navy.jpg" alt="Navy t-shirt in a park" loading="lazy"><figcaption>Street style</figcaption></figure>
-    <figure><img src="media/m-xmas.jpg" alt="Holiday sweatshirt flat-lay" loading="lazy"><figcaption>Holiday flat-lay</figcaption></figure>
-    <figure><img src="media/m-run.jpg" alt="Grey sweatshirt texture close-up" loading="lazy"><figcaption>Fabric close-up</figcaption></figure>
-    <figure><img src="media/m-man.jpg" alt="Man wearing a printed t-shirt on a city street" loading="lazy"><figcaption>Golden hour</figcaption></figure>
-    <figure><img src="media/m-navy-flat.jpg" alt="Navy sweatshirt print detail" loading="lazy"><figcaption>Print detail</figcaption></figure>
+    <figure class="big" style="margin:0"><img src="media/m-couch.jpg" alt="Couple on a couch wearing matching printed t-shirts" loading="lazy"></figure>
+    <img src="media/m-fall.jpg" alt="Sweatshirt worn on an autumn walk" loading="lazy">
+    <img src="media/m-navy.jpg" alt="Navy t-shirt worn in a park" loading="lazy">
+    <img src="media/m-xmas.jpg" alt="Holiday sweatshirt flat-lay" loading="lazy">
+    <img src="media/m-run.jpg" alt="Grey sweatshirt close-up" loading="lazy">
+    <img src="media/m-man.jpg" alt="Man wearing a printed t-shirt in a city street" loading="lazy">
+    <img src="media/m-navy-flat.jpg" alt="Navy sweatshirt print detail" loading="lazy">
   </div>
-</section>
+  <div class="subhead"><h3>23 print-ready designs</h3><p>Transparent artwork at print resolution, drawn for fan niches: cop-show quotes, hockey romance, retro badges.</p></div>
+  <div class="prints" id="prints"></div>
+</div></section>
 
-<section>
-  <div class="head">
-    <div><div class="eyebrow">What you get</div><h2>Ready to upload, written to sell</h2></div>
-    <p class="muted">Every ad is built around one job: get a stranger to stop, look at your product and tap.</p>
+<section class="band" id="apps"><div class="wrap">
+  <div class="intro">
+    <h2>Apps I've built</h2>
+    <p>I'm a full-stack developer, so when a channel or a shop needs a tool, I write it.</p>
   </div>
-  <div class="get">
-    <div class="g"><span class="ic">0:00–0:01</span><h3>A hook in the first second</h3><p>A pattern-interrupt, a question or a reveal, picked for your product and your buyer.</p></div>
-    <div class="g"><span class="ic">scenes</span><h3>Your exact product</h3><p>Realistic lifestyle scenes built from your photos. No look-alike swaps.</p></div>
-    <div class="g"><span class="ic">copy · audio</span><h3>Script, captions, music</h3><p>Ad script, burned-in captions, licensed music and your logo on the end card.</p></div>
-    <div class="g"><span class="ic">.mp4</span><h3>Every format you need</h3><p>9:16 MP4 ready to upload. 1:1 and 16:9 available as extras.</p></div>
+  <div class="apps">
+    <article class="app">
+      <div class="shot"><img src="media/app-tabirci.webp" alt="Tabirci home page" loading="lazy"></div>
+      <div class="txt"><span class="state on">Live</span><h3>Tabirci</h3><p>An AI dream-interpretation service in Turkish and English. Sign-up, paid readings and subscriptions, an admin dashboard, and around 300 search pages in two languages.</p><span class="stack">Next.js, Supabase, Stripe, Claude API, Vercel</span><a class="btn sm" href="https://www.tabirci.net" target="_blank" rel="noopener">Open tabirci.net</a></div>
+    </article>
+    <article class="app">
+      <div class="shot"><img src="media/lib/aqKQrapw9es.webp" alt="Snake Rush Live stream" loading="lazy"></div>
+      <div class="txt"><span class="state on">Live on YouTube</span><h3>Snake Rush Live</h3><p>Games that play themselves until the chat takes over. Viewers type a command to pick a side, drop a bomb or rain apples. Four game modes so far: Snake Battle, Tug of War, Last Country Standing and Marble Race.</p><span class="stack">Browser game engine driven by YouTube live chat</span><button class="btn sm" type="button" data-jump="snake">See the streams</button></div>
+    </article>
+    <article class="app">
+      <div class="shot"><img src="media/app-meta.webp" alt="KOBİ Reklam Ortağım demo" loading="lazy"></div>
+      <div class="txt"><span class="state">Prototype</span><h3>KOBİ Reklam Ortağım</h3><p>A Turkish Meta Ads assistant for small businesses. A five-step wizard sets up a campaign, then one screen tells the owner the single next thing to do. A rules engine checks every AI suggestion before it is shown.</p><span class="stack">Next.js, TypeScript, Tailwind, Vitest, about 750 tests</span></div>
+    </article>
+    <article class="app">
+      <div class="shot"><img src="media/app-prompt.webp" alt="Reels Prompt Lab" loading="lazy"></div>
+      <div class="txt"><span class="state">Open source</span><h3>Reels Prompt Lab</h3><p>A one-page tool for Reels creators. Fill in your niche, audience and goal once, and it completes seven strategy prompts you can copy and run.</p><span class="stack">One HTML file, no build step</span><a class="btn sm" href="https://github.com/BehlulOz/PromptGeneratorApp" target="_blank" rel="noopener">View the code</a></div>
+    </article>
   </div>
-</section>
+</div></section>
 
-<section id="packages">
-  <div class="head">
-    <div><div class="eyebrow">Packages</div><h2>Pick how many hooks you want to test</h2></div>
-    <p class="muted">Prices are on the Fiverr gig. Not sure which one fits? Message me and I'll recommend one for your product.</p>
-  </div>
-  <div class="pk">
-    <div class="p"><span class="tier">Basic</span><h3>1 video ad</h3><p class="for">For trying video on one product.</p><ul><li>1 ad, 15 seconds</li><li>Hook, script and captions</li><li>Licensed music and logo end card</li><li>9:16 MP4</li></ul><a class="btn" href="https://www.fiverr.com/behlulozk" target="_blank" rel="noopener">Choose Basic</a></div>
-    <div class="p rec"><span class="badge">Best for testing</span><span class="tier">Standard</span><h3>3 video ads</h3><p class="for">For finding the hook that wins.</p><ul><li>3 ads with 3 different hooks</li><li>Built to A/B test against each other</li><li>Script, captions, music, end card</li><li>9:16 MP4</li></ul><a class="btn primary" href="https://www.fiverr.com/behlulozk" target="_blank" rel="noopener">Choose Standard</a></div>
-    <div class="p"><span class="tier">Premium</span><h3>5 video ads</h3><p class="for">For launching across every platform.</p><ul><li>5 ads + 3 extra hook variants</li><li>2 lengths</li><li>2 formats</li><li>Script, captions, music, end card</li></ul><a class="btn" href="https://www.fiverr.com/behlulozk" target="_blank" rel="noopener">Choose Premium</a></div>
-  </div>
-</section>
-
-<section>
-  <div class="head">
-    <div><div class="eyebrow">Perfect for</div><h2>Sellers with a great product and flat photos</h2></div>
-    <p class="muted">If you sell a physical product online, video ads made from your photos will work for you.</p>
-  </div>
-  <div class="fit"><span>Shopify stores</span><span>Etsy sellers</span><span>Amazon brands</span><span>Print-on-demand</span><span>Jewelry</span><span>Candles</span><span>Skincare</span><span>Apparel</span><span>Home decor</span></div>
-</section>
-
-<section id="process">
-  <div class="head">
-    <div><div class="eyebrow">How it works</div><h2>From order to final videos in five steps</h2></div>
-    <p class="muted">You never ship anything or film anything. Everything happens through Fiverr messages.</p>
-  </div>
-  <div class="steps">
-    <div class="step"><b>Order</b><p>Pick the package that fits your launch.</p></div>
-    <div class="step"><b>Send your product</b><p>Your product link and 2–4 photos. That's all I need.</p></div>
-    <div class="step"><b>Get a draft</b><p>I write the hooks and script, then build the first cut.</p></div>
-    <div class="step"><b>Give feedback</b><p>Tell me what to change: hook, scene, caption or music.</p></div>
-    <div class="step"><b>Receive final videos</b><p>Ready-to-upload MP4s in the formats you ordered.</p></div>
-  </div>
-</section>
-
-<section id="about">
+<section class="band" id="about"><div class="wrap">
   <div class="about">
-    <div class="body">
-      <div class="eyebrow">About</div>
-      <h2 style="margin:10px 0 18px">A seller who makes ads, not an editor guessing at sales</h2>
-      <p>I'm Behlul. I run my own e-commerce shop with <b>200+ orders</b>, and I've spent <b>6+ years in e-commerce growth</b>. My own paid ads run at <b>7x ROAS</b>, so I know which first second gets the click and which one gets skipped.</p>
-      <p>Every ad on this page was made for my own products, with the same workflow I'll use for yours: a consistent AI model, your exact product in believable scenes, and a script written around one hook.</p>
-      <p>I'm also a full-stack developer, so I understand product pages, tracking and what happens after the tap. I work in English and Turkish.</p>
+    <div class="txt">
+      <h2>About me</h2>
+      <p>After finishing my PhD in Mechanical Engineering I turned to software and e-commerce. Today I'm a <b>full-stack developer and founder</b> who builds his own projects from the first idea to the published result.</p>
+      <p>I run <b>UgoCreativeStudio</b>, an Etsy shop where I design every product myself. I built <b>tabirci.net</b> from scratch. And I write, produce and manage the channels on this page, from Turkish story films to live games and history shorts.</p>
+      <p>What I like most is moving between design, code and content, and taking something from nothing to a thing people actually watch or use.</p>
     </div>
-    <div>
-      <div class="creds">
-        <div><span>Orders in my own shop</span><b>200+</b></div>
-        <div><span>E-commerce growth</span><b>6+ years</b></div>
-        <div><span>ROAS on my paid ads</span><b>7x</b></div>
-        <div><span>Languages</span><b>EN · TR</b></div>
-      </div>
-      <figure class="sheet"><img src="media/betty.jpg" alt="Character sheet of the AI model used across the ads" loading="lazy"><figcaption>One AI model, identical across every ad, so your brand looks consistent from the first video to the fifth.</figcaption></figure>
+    <div class="cv">
+      <div><span>Education</span><b>PhD, Mechanical Engineering</b></div>
+      <div><span>Work</span><b>Full-stack developer, founder</b></div>
+      <div><span>Shop</span><b>UgoCreativeStudio on Etsy</b></div>
+      <div><span>Tools</span><b>Next.js, Supabase, Stripe, Claude, Veo, Higgsfield, ElevenLabs</b></div>
+      <div><span>Languages</span><b>English, Turkish</b></div>
     </div>
   </div>
-</section>
+</div></section>
 
-<section>
-  <div class="head">
-    <div><div class="eyebrow">Also available</div><h2>Need the product design too?</h2></div>
-    <p class="muted">I design print-ready artwork for my own shop. If you sell print-on-demand, I can design the product and make the ad for it.</p>
+<section class="band" id="contact" style="border-top:0;padding-top:0"><div class="wrap">
+  <div class="close">
+    <div><h2>Have a product or a channel idea?</h2><p>Message me on Fiverr with a link. I'll reply with the first hook I would test.</p></div>
+    <a class="btn" href="https://www.fiverr.com/behlulozk" target="_blank" rel="noopener">Message me on Fiverr</a>
   </div>
-  <div class="prints">
-    <figure><img src="media/r-breakfast.webp" alt="Diner badge t-shirt design" loading="lazy"></figure>
-    <figure><img src="media/r-class2026.webp" alt="Class of 2026 seal t-shirt design" loading="lazy"></figure>
-    <figure><img src="media/r-smitty.webp" alt="VW sunset t-shirt design" loading="lazy"></figure>
-    <figure><img src="media/r-kojo.webp" alt="Bulldog metal t-shirt design" loading="lazy"></figure>
-    <figure><img src="media/r-snuggle.webp" alt="Rattlesnake t-shirt design" loading="lazy"></figure>
-    <figure><img src="media/r-randy.webp" alt="70s skip tracer t-shirt design" loading="lazy"></figure>
-    <figure class="lt"><img src="media/d-e2l-retro.webp" alt="Hockey varsity t-shirt design" loading="lazy"></figure>
-    <figure class="lt"><img src="media/d-burger.webp" alt="Hand-drawn burger t-shirt design" loading="lazy"></figure>
-    <figure><img src="media/r-juicebox.webp" alt="Juice box mascot t-shirt design" loading="lazy"></figure>
-    <figure><img src="media/r-heartbeat.webp" alt="Badge and roses t-shirt design" loading="lazy"></figure>
-    <figure class="lt"><img src="media/d-fleece.webp" alt="Illustrated fleece t-shirt design" loading="lazy"></figure>
-    <figure><img src="media/r-liar.webp" alt="Groovy lettering t-shirt design" loading="lazy"></figure>
-  </div>
-</section>
+  <footer><span>© 2026 Behlul Ozkul</span><span>Everything on this page was made by me, with AI tools.</span></footer>
+</div></section>
 
-<section id="faq">
-  <div class="head">
-    <div><div class="eyebrow">FAQ</div><h2>Before you order</h2></div>
-    <p class="muted">Anything else, message me on Fiverr.</p>
+<dialog id="dlg" aria-label="Video player">
+  <div class="player" id="player">
+    <div class="frame" id="frame"></div>
+    <div class="bar"><p id="ptitle"></p><div><a class="btn sm" id="pext" target="_blank" rel="noopener">Open on YouTube</a><button class="btn sm go" id="pclose" type="button">Close</button></div></div>
   </div>
-  <div class="faq">
-    <details><summary>Do I need to ship you my product?</summary><p>No. 2–4 clear photos and your product link are enough. I build every scene from those.</p></details>
-    <details><summary>Will it look like my real product?</summary><p>Yes. Your exact product stays the hero: same shape, colour, print and logo. I only change the setting and the person using it.</p></details>
-    <details><summary>Which platforms are the ads for?</summary><p>TikTok, Instagram Reels, Facebook, and product pages on Shopify, Amazon and Etsy. The main delivery is a 9:16 MP4; 1:1 and 16:9 are available as extras.</p></details>
-    <details><summary>Is the music safe to use in ads?</summary><p>Yes. Every ad uses licensed music, so you can run it as a paid ad.</p></details>
-    <details><summary>Why three hooks in the Standard package?</summary><p>The hook decides whether anyone watches the rest. Three different hooks on the same product let you run an A/B test and put your budget behind the winner.</p></details>
-    <details><summary>Can I see an idea before I pay?</summary><p>Yes. Message me with your product and I'll tell you the first hook I'd test for it.</p></details>
-  </div>
-</section>
-
-<section id="contact" style="padding-bottom:0">
-  <div class="contact">
-    <div>
-      <div class="eyebrow">Free hook idea</div>
-      <h2 style="margin-top:10px">Message me before you order.</h2>
-      <p class="muted" style="margin-top:14px;max-width:46ch">Send your product link and I'll reply with the first hook I'd test for it. No commitment.</p>
-      <div class="cta">
-        <a class="btn primary" href="https://www.fiverr.com/behlulozk" target="_blank" rel="noopener">Message me on Fiverr <span class="arr">↗</span></a>
-        <a class="btn" href="#packages">See packages</a>
-      </div>
-    </div>
-    <div class="rows">
-      <div class="row"><div><small>Where</small><span>All orders and messages through Fiverr</span></div></div>
-      <div class="row"><div><small>Languages</small><span>English · Turkish</span></div></div>
-    </div>
-  </div>
-</section>
-
-<footer><span>© 2026 Behlul Ozkul</span><span>AI video ads for TikTok · Reels · Facebook · Shopify · Amazon · Etsy</span></footer>
-</div>
+</dialog>
 
 <script>
-document.querySelectorAll('button.copy').forEach(function(b){
-  b.addEventListener('click',function(){
-    var el=document.getElementById(b.dataset.copy), t=el.textContent;
-    function done(){b.textContent='Copied';b.classList.add('done');setTimeout(function(){b.textContent='Copy';b.classList.remove('done')},1800)}
-    function fallback(){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r)}
-    try{navigator.clipboard.writeText(t).then(done,fallback)}catch(e){fallback()}
-  });
+const DATA={"ch":[{"key":"story","name":"Bir Gece Bir Hikâye","av":"av-storytim_ai.webp","what":"Emotional animated short films in Turkish, one story every night. Grandmothers, letters, the love nobody said out loud.","facts":[["9,021","Instagram followers"]],"links":[["Instagram","https://www.instagram.com/storytimai/"],["YouTube","https://www.youtube.com/@storytim_ai"]]},{"key":"huzur","name":"Huzur Kandili","av":"av-HuzurKandiliHikayeler.webp","what":"Moral parables and half-forgotten Anatolian stories, told as cinematic Shorts in Turkish and English.","facts":[["989","subscribers"]],"links":[["YouTube","https://www.youtube.com/@HuzurKandiliHikayeler"]]},{"key":"snake","name":"Snake Rush Live","av":"av-SnakeRushLive.webp","what":"Live games the chat controls. Two snakes race to fill the board while viewers type commands to bomb, freeze or boost them.","facts":[["14","live streams"]],"links":[["YouTube","https://www.youtube.com/@SnakeRushLive"]]},{"key":"noor","name":"Noor Finds a Way","av":"av-NoorFindsAWay.webp","what":"Wordless animated films about Noor, a young Muslim woman in an emerald hijab. One everyday problem, one clever way through it.","facts":[],"links":[["YouTube","https://www.youtube.com/@NoorFindsAWay"]]},{"key":"simple","name":"Simple Man Films","av":"av-SimpleManFilms.webp","what":"Wordless animated shorts about the fight everyone has with themselves: the phone, the comfort, the excuses.","facts":[],"links":[["YouTube","https://www.youtube.com/@SimpleManFilms"]]},{"key":"declass","name":"Declassified Explained","av":"av-Declassified.Explained.webp","what":"True stories from the secret files of World War 2 and the Cold War, rebuilt in 3D from declassified documents.","facts":[],"links":[["YouTube","https://www.youtube.com/@Declassified.Explained"]]},{"key":"sorti","name":"Sorti Mektup Kulübü","av":"","what":"A monthly mail club about Turkish military aviation: a letter, stickers and a collector card in every envelope. First issue in January 2027.","facts":[],"links":[["Instagram","https://www.instagram.com/sortikulubu/"]]},{"key":"hearth","name":"HearthFlow Beats","av":"av-HearthFlowBeats.webp","what":"Long focus-music sessions set in a snowed-in cabin, for deep work, coding and study.","facts":[],"links":[["YouTube","https://www.youtube.com/@HearthFlowBeats"]]}],"items":[{"c":"story","id":"DgaWG6wNINe","t":"Zengin ağa bedava yemek istedi…","v":33800,"k":"reel","s":"ig"},{"c":"story","id":"DgX4upXtz-m","t":"1931. Vecihi Hürkuş kendi uçağını yaptı ama kendi ülkesinde belge alamadı","v":2812,"k":"reel","s":"ig"},{"c":"story","id":"DgS4nZhOCnc","t":"Yetim çocuk ilk kazancını dağıttı… Sabah kapıda ne buldu?","v":206000,"k":"reel","s":"ig"},{"c":"story","id":"DgIUUPxOR7w","t":"Yetim çocuğa açık kasa bıraktılar… Sabah gördükleri herkesi utandırdı","v":272000,"k":"reel","s":"ig"},{"c":"story","id":"Dfxyzi1OpNo","t":"Adı bile yoktu… ama bir adamın tek ailesiydi","v":2263,"k":"reel","s":"ig"},{"c":"story","id":"DfcqGoGRtwR","t":"65.000 kişi ayağa kalktı… sonuncu gelen bir koşucu için","v":2753,"k":"reel","s":"ig"},{"c":"story","id":"Dfb6b7TxoWN","t":"Babası 4 yıl önce öldü. Bu gece onun numarası aradı","v":2218,"k":"reel","s":"ig"},{"c":"story","id":"DfU1x0tR30l","t":"Peygamberi hiç görmedi… ama Peygamber onu biliyordu","v":20600,"k":"reel","s":"ig"},{"c":"story","id":"DfSMpK2NbL0","t":"31 yıl boyunca her cuma iki bilet…","v":5821,"k":"reel","s":"ig"},{"c":"story","id":"DfPqCxatyDd","t":"Bir zamanlar kışlar başkaydı…","v":12800,"k":"reel","s":"ig"},{"c":"story","id":"DfM_KDqtd1p","t":"Ona silah doğrultmuşlardı… Bir Türk askeri","v":105000,"k":"reel","s":"ig"},{"c":"story","id":"DfKeY2NttZp","t":"Bir çocuğa “asla” dedi. Ve 19 yıl boyunca boş bir durakta durdu","v":953000,"k":"reel","s":"ig"},{"c":"story","id":"DfIFMDaRsXz","t":"72 yaşında okuma yazma öğrendi… dedemin mektuplarını okumak için","v":12600,"k":"reel","s":"ig"},{"c":"story","id":"-8znrFJG8Z4","t":"Adı Bile Yoktu… Ama Bir Adamın Tek Ailesiydi 🐾 | Gerçek Bir Olaydan Uyarlandı","v":1,"k":"video","s":"yt"},{"c":"story","id":"utpMt1SlXIg","t":"Dad Always Stood at the Door 🚪 | A Short Film About a Father's Love","v":7,"k":"video","s":"yt"},{"c":"story","id":"3MK5F8NakVw","t":"19 Yıl Boyunca Boş Bir Durakta Durdu… Sebebi Ağlattı 🚌💔","v":43,"k":"short","s":"yt"},{"c":"huzur","id":"hGXgGxQRatg","t":"An Orphan Boy Exposed a Rich Merchant’s 40-Year Fraud With One Question | A Moral Story","v":13000,"k":"video","s":"yt"},{"c":"huzur","id":"hgSI1qRQ6k8","t":"Kimsenin İstemediği Kızla Evlendi… Düğün Gecesi Hafız Oldu | Gerçek Yaşanmış İbretlik Hikaye","v":498,"k":"video","s":"yt"},{"c":"huzur","id":"rI9b23dyXt0","t":"Rüyadaki Adrese Gitti, Kapıyı Çaldı… Yaşlı Adamın Cevabı Herkesi Ağlattı","v":26000,"k":"short","s":"yt"},{"c":"huzur","id":"qR9ezAaBZWc","t":"Yetim Çocuk Terazideki Hileyi Yakaladı… Kırk Yıllık Oyun Bozuldu! | Emanet Hanı 4. Bölüm","v":195000,"k":"short","s":"yt"},{"c":"huzur","id":"wOYirYcM-nA","t":"Askerde Rüyasında Bir İlan Okudu… Adres Gerçek Çıktı!","v":1200,"k":"short","s":"yt"},{"c":"huzur","id":"Rg-0gHVzDPo","t":"Kendi Ülkesinde Belge Alamayan Türk Uçağı ✈️ Vecihi Hürkuş","v":1600,"k":"short","s":"yt"},{"c":"huzur","id":"vUnMvBaI-ts","t":"Elif-Ba Bilmeyen Genç Düğün Gecesi Hafız Oldu!","v":17000,"k":"short","s":"yt"},{"c":"huzur","id":"mHCtKiNEx0o","t":"Rich Agha Wanted Free Food… He Got Written in the Ledger of the Poor! | Emanet Hanı Ep. 3","v":90000,"k":"short","s":"yt"},{"c":"huzur","id":"k8gNqp8AadU","t":"Yetim Çocuk İlk Kazancını Dağıttı… Sabah Kapıda Ne Buldu? | Emanet Hanı 2. Bölüm","v":109000,"k":"short","s":"yt"},{"c":"huzur","id":"HfZyGkOmRbE","t":"Yetim Çocuğa Açık Kasa Bıraktılar… Sabah Gördükleri Herkesi Utandırdı! | Emanet Hanı 1. Bölüm","v":109000,"k":"short","s":"yt"},{"c":"snake","id":"k6YJDVXh2HQ","t":"The Coziest Night Market Build 🏮✨","v":165,"k":"short","s":"yt"},{"c":"snake","id":"xPdRSEahO8Q","t":"BOYS AT 89% WITH TURBO + FART… THEN ONE BOMB DROPPED 💣⚡","v":207,"k":"short","s":"yt"},{"c":"snake","id":"3_3zFK3fZrk","t":"Why You ALWAYS Buy the Conveyor First ⚙️🐟","v":265,"k":"short","s":"yt"},{"c":"snake","id":"pYF1jEyGuUk","t":"94% vs 95%… ONE APPLE DECIDES THE WHOLE ROUND 🍎😱","v":307,"k":"short","s":"yt"},{"c":"snake","id":"6mFcsGIhn4I","t":"BOYS HIT 92%… THEN GOT BOMBED TWICE IN 1 ROUND 💣💀","v":66,"k":"short","s":"yt"},{"c":"snake","id":"YiYDGLWs78A","t":"BOMBED AT 85%… THEN TIED 87% vs 87% WITH APPLE RAIN! 💣🍎","v":95,"k":"short","s":"yt"},{"c":"snake","id":"gmn0HiFMlvI","t":"Wait for the Satisfying Coin Sweep! 🪙✨","v":229,"k":"short","s":"yt"},{"c":"snake","id":"kL2TM1hV0Xc","t":"92% vs 90%… LAST-SECOND FART ATTACK! WHO WINS? 💨😱","v":1200,"k":"short","s":"yt"},{"c":"snake","id":"VPUJj4viK8E","t":"81% vs 85%… GIRLS GOT RESET — WATCH THIS COMEBACK ATTEMPT 💀😱","v":140,"k":"short","s":"yt"},{"c":"snake","id":"YvgSUqKqP4Q","t":"GIRLS AT 95%… BOMBED BACK TO 74% — WHO WINS?! 💣😱","v":688,"k":"short","s":"yt"},{"c":"snake","id":"ju4yjvCBTK4","t":"Empty Room to Beach Burger Resort! 🍔🏖️","v":264,"k":"short","s":"yt"},{"c":"snake","id":"6p3Fw5_xu34","t":"GIRLS AT 88%… WATCH THIS RAINBOW SNAKE COMEBACK 🌈⚡","v":186,"k":"short","s":"yt"},{"c":"snake","id":"1mMk3SNuozo","t":"BOMB + APPLE RAIN… CAN ONE FART AT 94% STOP THEM? 💣💨","v":1100,"k":"short","s":"yt"},{"c":"snake","id":"5KiP5cXeva8","t":"85% vs 81%… FART ATTACK THEN TURBO FINISH ⚡💨","v":283,"k":"short","s":"yt"},{"c":"snake","id":"a6ZgPGWdiCg","t":"Solo Fisher vs Full 6-Fisher Crew! 🎣🔥","v":212,"k":"short","s":"yt"},{"c":"snake","id":"vr54V8bB8TM","t":"TIED 90% vs 90%… THEN APPLE RAIN DROPPED 🍎😱","v":460,"k":"short","s":"yt"},{"c":"snake","id":"kJJvdD_wKzk","t":"86% vs 97%… THEN SOMEONE HIT RESET 💀😱","v":75,"k":"short","s":"yt"},{"c":"snake","id":"uCe78L9k1Ok","t":"BOYS AT 95%… THEN A DOUBLE BOMB WAR STARTED 💣😈","v":76,"k":"short","s":"yt"},{"c":"snake","id":"AiKIKBsR9ZY","t":"From 1 Harpoon to an Automated Fish Market 🎣⚙️","v":69,"k":"short","s":"yt"},{"c":"snake","id":"eF1ynTsKeMM","t":"BOYS AT 92%… THEN ONE BOMB CHANGED EVERYTHING 💣😱","v":1000,"k":"short","s":"yt"},{"c":"snake","id":"_imv_g9IxZQ","t":"FREEZE + FART AT 83%… WHO GRABS THE LAST APPLE? 🧊😱","v":510,"k":"short","s":"yt"},{"c":"snake","id":"nAqqcfI-Lgo","t":"75% vs 78%… WHO BREAKS THE TIE? 🐍","v":403,"k":"short","s":"yt"},{"c":"snake","id":"CWJyc_XUiyc","t":"EMPTY BOARD vs FULL BOARD… WHO WINS THIS ONE? 🍎","v":609,"k":"short","s":"yt"},{"c":"snake","id":"SZPeBbXY89U","t":"BOYS AT 86%… DO THE GIRLS HAVE ONE LAST TRICK? 😱","v":610,"k":"short","s":"yt"},{"c":"snake","id":"fFlP5q29X5o","t":"113 vs 128… CAN TURBO SAVE THE GIRLS? ⚡💖","v":73,"k":"short","s":"yt"},{"c":"snake","id":"s86avtqZwoE","t":"ROUND 227… FIRST TO 100% WINS. WHO WILL IT BE? 🐍","v":83,"k":"short","s":"yt"},{"c":"snake","id":"wBQqSsvoo_s","t":"THE GIRLS TYPED !fart… WATCH THE BOYS' SNAKE 💨😂","v":323,"k":"short","s":"yt"},{"c":"snake","id":"E23i29ep4tI","t":"84 vs 100… WHO FILLS THE BOARD FIRST? 🐍","v":1000,"k":"short","s":"yt"},{"c":"snake","id":"FF5ZPpzdcLU","t":"APPLE RAIN AT 79-96… WHO TAKES THIS ROUND? 🍎🐍","v":1100,"k":"short","s":"yt"},{"c":"snake","id":"15E5b1Nt0lk","t":"WHAT HAPPENS WHEN A SNAKE GOES TURBO? ⚡🐍","v":200,"k":"short","s":"yt"},{"c":"snake","id":"wyYfUcCxqvE","t":"66 vs 81… CAN THE GIRLS STILL COME BACK? 💖🐍","v":143,"k":"short","s":"yt"},{"c":"snake","id":"5EbvOwtvDyY","t":"BOYS AT 85%… WILL THE GIRLS FIND A BOMB IN TIME? 💣","v":161,"k":"short","s":"yt"},{"c":"snake","id":"DCy1ZLEoS6I","t":"SOMEONE TYPED !fart… WATCH THE RIVAL SNAKE 💨🐍","v":263,"k":"short","s":"yt"},{"c":"snake","id":"vkU8Vap5pFo","t":"A BOARD FULL OF APPLES… WHO EATS THEM FIRST? 🍎🐍","v":812,"k":"short","s":"yt"},{"c":"snake","id":"QMhu8UMe8Q4","t":"35-31… IS IT OVER FOR THE GIRLS? 💖🐍","v":221,"k":"short","s":"yt"},{"c":"snake","id":"BaVvBhDird4","t":"97% BOYS… CAN THE GIRLS STOP THEM? 😱🐍","v":350,"k":"short","s":"yt"},{"c":"snake","id":"euxRC6A449s","t":"GIRLS LEAD 23-16… CAN THE BOYS FIGHT BACK? 💙🐍","v":156,"k":"short","s":"yt"},{"c":"snake","id":"cbhkZL-IPDs","t":"GIRLS AT 81%… CAN THE BOYS STOP THEM IN TIME? 💖🐍","v":270,"k":"short","s":"yt"},{"c":"snake","id":"JJo9nfZC6Fo","t":"85% vs 86%… WHO GRABS THE LAST APPLE? 🍎🐍","v":1200,"k":"short","s":"yt"},{"c":"snake","id":"SaF6aN9eOGQ","t":"BOYS AT 87%… WILL ONE BOMB SAVE THE GIRLS? 💣🐍","v":1200,"k":"short","s":"yt"},{"c":"snake","id":"enI07767qj4","t":"THE BOYS TYPED !bomb… WATCH WHAT HAPPENS 💣🐍","v":1200,"k":"short","s":"yt"},{"c":"snake","id":"IfReaVVdjTk","t":"5 countries left... who survives? 🌍 Last Country Standing","v":111,"k":"short","s":"yt"},{"c":"snake","id":"QLB1ROrwPjA","t":"DOUBLE KILL! 💥 7 countries fight for the crown 👑 Last Country Standing","v":102,"k":"short","s":"yt"},{"c":"snake","id":"MSnI-jd0ttk","t":"1v1 FINAL: Rwanda vs Portugal 🌍⚔️ Last Country Standing","v":74,"k":"short","s":"yt"},{"c":"snake","id":"YI6U2C5vhTA","t":"TIED 22-22 😱 Girls vs Boys Snake Battle","v":306,"k":"short","s":"yt"},{"c":"snake","id":"VQOYXvmv3wo","t":"Girls strike back 19-17! 💖🐍 Snake Battle","v":146,"k":"short","s":"yt"},{"c":"snake","id":"AGXnw4qsfcw","t":"BOYS steal the lead 17-16! 💙🐍 Girls vs Boys","v":957,"k":"short","s":"yt"},{"c":"snake","id":"CPqeETvCpZ4","t":"79% vs 78%... who fills it first? 🐍 Girls vs Boys","v":1300,"k":"short","s":"yt"},{"c":"snake","id":"9Q-IhIEc6S0","t":"🔴 GIRLS vs BOYS Snake Battle 💖💙 YOU Control It! Type !girls or !boys","v":11,"k":"live","s":"yt"},{"c":"snake","id":"sj-38VN8LeE","t":"🔴 GIRLS vs BOYS Snake Battle 💖💙 YOU control it! Type !girls or !boys","v":26,"k":"live","s":"yt"},{"c":"snake","id":"aqKQrapw9es","t":"🔴 GIRLS vs BOYS Tug of War 💖💙 YOU Pull the Rope! Type !girls or !boys","v":22,"k":"live","s":"yt"},{"c":"snake","id":"JoVQaSwIVz4","t":"🔴 GIRLS vs BOYS Tug of War 💖💙 YOU Pull the Rope! Type !girls or !boys","v":12,"k":"live","s":"yt"},{"c":"snake","id":"bKPTsrWIj_8","t":"🔴 GIRLS vs BOYS Snake Battle 💖💙 YOU control it! Type !girls or !boys","v":4,"k":"live","s":"yt"},{"c":"snake","id":"mTNh1NhQpZo","t":"🔴 MARBLE RACE LIVE 🏁 Type Your Country & Bet on the Winner!","v":0,"k":"live","s":"yt"},{"c":"snake","id":"-CoHrf7VQcc","t":"🔴 LAST COUNTRY STANDING 🌍 Type YOUR Country to Join! Battle Royale LIVE","v":4,"k":"live","s":"yt"},{"c":"snake","id":"pe1e06zXvY0","t":"🔴 LAST COUNTRY STANDING 🌍 Type YOUR Country to Join! Battle Royale LIVE","v":1,"k":"live","s":"yt"},{"c":"snake","id":"icsZCtL7Evk","t":"🔴 LAST COUNTRY STANDING 🌍 Type YOUR Country to Join! Battle Royale LIVE","v":8,"k":"live","s":"yt"},{"c":"snake","id":"T7me21hMb68","t":"🔴 LAST COUNTRY STANDING 🌍 Type YOUR Country to Join! Battle Royale LIVE","v":3,"k":"live","s":"yt"},{"c":"snake","id":"hSPCeLnjhS0","t":"🔴 GIRLS vs BOYS Snake Battle 💖💙 YOU control it! Type !girls or !boys","v":11,"k":"live","s":"yt"},{"c":"snake","id":"77YDSuUTCgU","t":"🔴 GIRLS vs BOYS Snake Battle 💖💙 YOU control it! Type !girls or !boys","v":18,"k":"live","s":"yt"},{"c":"snake","id":"ZsuhFPiK6Vo","t":"🔴 GIRLS vs BOYS Snake Battle 💖💙 YOU control it! Type !girls or !boys","v":41,"k":"live","s":"yt"},{"c":"snake","id":"LXCA6hhMeeE","t":"🔴 GIRLS vs BOYS Snake Battle 💖💙 YOU control it! Type !girls or !boys","v":20,"k":"live","s":"yt"},{"c":"noor","id":"oFaLzjnyHfw","t":"My Hijab Pin Snapped 15 Mins Before My Job Interview 😳","v":36,"k":"video","s":"yt"},{"c":"noor","id":"2ODB-QQBwy0","t":"Asr Prayer Was Ending & I Couldn't Find a Place to Pray Outside","v":33,"k":"video","s":"yt"},{"c":"noor","id":"1MD7cuikwcQ","t":"Memory Test: Which Cup Hides Noor's Gold Star? ⭐👀","v":86,"k":"short","s":"yt"},{"c":"noor","id":"c6yvty4urqc","t":"2 Minutes Before Fajr Be Like... ⏰💧😂","v":1500,"k":"short","s":"yt"},{"c":"noor","id":"s1_4_CxaGxc","t":"Spot the ODD Noor in 5 Seconds! 👀🔥 (99% Miss Round 3)","v":110,"k":"short","s":"yt"},{"c":"noor","id":"FyIWVZERApo","t":"White Shoes vs Rainstorm 🌧️👟 (0% Mud Hack!)","v":568,"k":"short","s":"yt"},{"c":"noor","id":"iJSEMusxuG8","t":"Find Noor's Gold Star in 5 Seconds! ⭐👀 (99% Miss Round 3)","v":1200,"k":"short","s":"yt"},{"c":"noor","id":"xHRjnxpevkU","t":"10 Seconds Before Iftar Be Like... 🌙⏰😂","v":1700,"k":"short","s":"yt"},{"c":"noor","id":"bpIJpYoVTHU","t":"Hijab vs 150 km/h Wind 💨🧕 (Wait for the Hack!)","v":1300,"k":"short","s":"yt"},{"c":"noor","id":"oJ2nafQvHPc","t":"Keeping Wudu for 8 Hours Straight: Level Impossible 💧😅","v":1400,"k":"short","s":"yt"},{"c":"noor","id":"VWYNV0MUI70","t":"Maghrib at 30,000 Feet and the Seatbelt Sign Is ON ✈️","v":1300,"k":"short","s":"yt"},{"c":"noor","id":"GGPfH3qfXZY","t":"Asr Ends in 9 Minutes and There's No Water on the Mountain 💧","v":1100,"k":"short","s":"yt"},{"c":"noor","id":"4P1vs2lgN1Q","t":"100 Identical Shoes After Friday Prayer. Which Pair Is Hers? 👟","v":1200,"k":"short","s":"yt"},{"c":"noor","id":"XpRG6JmPMqU","t":"She Hid Her Alarm Across The Room 😅","v":1200,"k":"short","s":"yt"},{"c":"noor","id":"jEFucvGZroI","t":"She Snoozed Fajr 3 Times 😴","v":1300,"k":"short","s":"yt"},{"c":"noor","id":"4bkS3n_ZfWw","t":"Fajr. She Missed It Once. Never Again. (Full Film)","v":1200,"k":"short","s":"yt"},{"c":"noor","id":"2LIJrsRApZs","t":"Nowhere To Pray At The Mall... So She Did This","v":1300,"k":"short","s":"yt"},{"c":"noor","id":"gcv2vrLSFVM","t":"Her Last Pin Snapped Before Her Interview","v":101,"k":"short","s":"yt"},{"c":"noor","id":"ul_B25COu8Y","t":"Wudu In A Mall Sink Went Wrong 😳","v":241,"k":"short","s":"yt"},{"c":"simple","id":"D9wTReYKa8E","t":"\"Just 5 More Minutes\" — How Procrastination Steals Your 20s (Short Film)","v":20,"k":"video","s":"yt"},{"c":"simple","id":"fKNP_stpZxY","t":"What Phone Addiction Quietly Does to Your Mind (Animated Short Film)","v":3,"k":"video","s":"yt"},{"c":"simple","id":"0dXuqxl7Da0","t":"Small Steps vs Giant Leaps (Why You Always Burn Out) 🪜🔥","v":1100,"k":"short","s":"yt"},{"c":"simple","id":"WXMFiK90-hA","t":"4 Hours a Day on Your Phone = 12 YEARS Gone 📱⏳","v":199,"k":"short","s":"yt"},{"c":"simple","id":"ujTHZrN1oFs","t":"Why Nothing Happens Until 32° (The Ice Cube Rule) 🧊🔥","v":1200,"k":"short","s":"yt"},{"c":"simple","id":"T4qgaInFtM4","t":"5 Goals = 0% vs 1 Goal = 100% 🎯⚡","v":1300,"k":"short","s":"yt"},{"c":"simple","id":"AbBpCpXAWXE","t":"99% Quit One Inch Before Everything Changes ⛏️💎","v":1300,"k":"short","s":"yt"},{"c":"simple","id":"tkugiBmTCcw","t":"$1,000,000 NOW vs $0.01 Doubled for 30 Days 💰🔥","v":1200,"k":"short","s":"yt"},{"c":"simple","id":"ubP7qgJ4TmI","t":"-1% vs +1% Every Day for 365 Days 📈🔥","v":1200,"k":"short","s":"yt"},{"c":"simple","id":"dwKFJJq581k","t":"1 Scroll = 1 Minute. Wait Until the End. ⏰","v":204,"k":"short","s":"yt"},{"c":"simple","id":"sbhBhBp6Jzs","t":"Everyone Slept Through Winter. He Went Outside at 5 AM","v":1100,"k":"short","s":"yt"},{"c":"simple","id":"odBSUHFOWX8","t":"He Pressed the EASY Button 300 Times a Day","v":1300,"k":"short","s":"yt"},{"c":"simple","id":"UFdRV_45V3Y","t":"It's 3 AM and His Thoughts Built a Wall","v":15,"k":"short","s":"yt"},{"c":"simple","id":"q-sz_zGMSKI","t":"He wasted ten years. Then he picked it up.","v":181,"k":"short","s":"yt"},{"c":"simple","id":"iF9VPZ4c6VY","t":"Your Comfort Zone Is a Slow Cage | COMFORT","v":119,"k":"short","s":"yt"},{"c":"simple","id":"mnT_ryR-2xc","t":"What Happens When You Lock Your Phone Away for 90 Days","v":411,"k":"short","s":"yt"},{"c":"simple","id":"A0ACet0YTZY","t":"You'll start tomorrow, right?","v":1200,"k":"short","s":"yt"},{"c":"simple","id":"IdhpOfGoq-c","t":"Your phone is stealing your life.","v":122,"k":"short","s":"yt"},{"c":"declass","id":"LpiPZifY1SM","t":"The Spy Who Fooled Hitler With 27 Fake Agents","v":18,"k":"video","s":"yt"},{"c":"declass","id":"EPzsBMNG7V4","t":"How a Dead Man Tricked Hitler in 1943","v":3,"k":"video","s":"yt"},{"c":"declass","id":"IKGhcumBrD0","t":"How Britain Knew Hitler Opened Their Fake Secret Letters","v":14,"k":"short","s":"yt"},{"c":"declass","id":"5NHt5kNWFps","t":"How Britain Built a Fake Life for a Dead Man","v":62,"k":"short","s":"yt"},{"c":"declass","id":"ciPJzG6JSQk","t":"Why Britain's Best Spy Warned Hitler About D-Day","v":22,"k":"short","s":"yt"},{"c":"declass","id":"M6imYrTxJL4","t":"What Was Hidden Inside This Gift From Soviet Children?","v":1200,"k":"short","s":"yt"},{"c":"declass","id":"bl25dfrOc20","t":"Why Both Sides Wanted to Thank This Spy","v":83,"k":"short","s":"yt"},{"c":"declass","id":"zYfOXmoTOBY","t":"Hitler's Best Spy Sent Him One Message","v":594,"k":"short","s":"yt"},{"c":"declass","id":"9rdhOyz2HL4","t":"Why Did the Polish Army Give a Bear a Rank?","v":348,"k":"short","s":"yt"},{"c":"declass","id":"755y57GFjYo","t":"MI5 Faked a Funeral for a Spy Who Never Existed","v":278,"k":"short","s":"yt"},{"c":"declass","id":"-s_PeOL1Jw8","t":"8 People, 1 Homemade Balloon, the Deadliest Border in Europe","v":1200,"k":"short","s":"yt"},{"c":"declass","id":"7vrzOO0fiAs","t":"How He Spied on Britain Without Ever Going There","v":1000,"k":"short","s":"yt"},{"c":"declass","id":"a4M-ICPgHj8","t":"The Soldier Who Never Heard the War Was Over","v":136,"k":"short","s":"yt"},{"c":"declass","id":"JAPJjo61cdw","t":"Why the US Army Took Balloons to War","v":1100,"k":"short","s":"yt"},{"c":"declass","id":"YV0Rl5ELHY4","t":"Soviet Satellites Detected 5 US Nukes. Why Did This Man Do Nothing?","v":159,"k":"short","s":"yt"},{"c":"declass","id":"YDRUnqYMKTM","t":"One Spy Invented 27 Fake Spies to Fool Hitler","v":9,"k":"short","s":"yt"},{"c":"declass","id":"Qh46STq9ThA","t":"The Dead Man Who Fooled Hitler","v":9,"k":"short","s":"yt"},{"c":"declass","id":"NUqolZ9ny5g","t":"How Britain Used a Dead Homeless Man to Trick Hitler","v":26,"k":"short","s":"yt"},{"c":"sorti","id":"DgdC1MZOACc","t":"Kurdeleyi kestik, ilk sorti başladı","v":0,"k":"reel","s":"ig"},{"c":"sorti","id":"Dgal0__DaN-","t":"İlk Sorti’ye biniş başladı","v":0,"k":"post","s":"ig"},{"c":"sorti","id":"DgSw4myjQAd","t":"Pilotlar adını böyle söyler","v":0,"k":"post","s":"ig"},{"c":"sorti","id":"DgQURvYGnZy","t":"Her ay bir kart. Arkasında hikâyesi","v":0,"k":"post","s":"ig"},{"c":"sorti","id":"DgNlVpHNCBx","t":"Her ay bir uçak. Her ay bir sorti","v":0,"k":"reel","s":"ig"},{"c":"sorti","id":"DgIg0dBjS6c","t":"İlk sorti kalkışa hazır","v":0,"k":"post","s":"ig"},{"c":"hearth","id":"rr-BOb_6UHM","t":"Deep Work Music — Calm Cozy Study & Ambient Focus Music for Reading, Coding & Concentration (4K)","v":1,"k":"video","s":"yt"},{"c":"hearth","id":"25Uv_P6nLaE","t":"Cozy Christmas Cabin Fireplace Ambience ❄️ Snowfall Outside, Crackling Fire & Sleeping Puppy (4K)","v":2,"k":"video","s":"yt"},{"c":"hearth","id":"3F7JDxkT9UQ","t":"Cozy Winter Chalet Fireplace Ambience ❄️ Snowfall Outside, Crackling Fire & Peaceful Music (4K)","v":0,"k":"video","s":"yt"},{"c":"hearth","id":"J3r_N_Mpdd8","t":"Deep Work Music In A Cozy Winter Cabin | Chillstep & Ambient Focus Beats for Coding & Productivity","v":21,"k":"video","s":"yt"}],"ten":[["Tip jar","Workplace hook, 5 s"],["Morning coffee","Confession hook, 10 s"],["Walk-in","Entrance hook, 6 s"],["Laundry day","Relatable hook, 6 s"],["Night rain","Cinematic hook, 6 s"],["Phone reveal","Text-message hook, 6 s"],["The stare","Deadpan hook, 6 s"],["Pizza break","Snack hook, 6 s"],["Eyes closed","Mood hook, 6 s"],["Mirror check","Selfie hook, 6 s"]],"prints":[["r-certified-grumpy-cop-cliptalk",0,"certified grumpy cop cliptalk design"],["r-cop-cuties-cute-on-duty",0,"cop cuties cute on duty design"],["r-detective-nyla-harper-heart-beat",0,"detective nyla harper heart beat design"],["d-1",1,"print design"],["r-hellare-we-supposed-to-snuggle",0,"hellare we supposed to snuggle design"],["r-interrogation-room-rule1",0,"interrogation room rule1 design"],["r-juice-box",0,"juice box design"],["d-2",1,"print design"],["r-king-of-canines-chew-toys",0,"king of canines chew toys design"],["r-mid-wilshire-breakfast-club-tim-bradford",0,"mid wilshire breakfast club tim bradford design"],["r-mid-wilshire-tim-test-survivor",0,"mid wilshire tim test survivor design"],["d-3",1,"print design"],["r-not-now-name-tag",0,"not now name tag design"],["r-officer-nolan-hey-kids",0,"officer nolan hey kids design"],["r-officially-not-boot-anymore-class-2026",0,"officially not boot anymore class 2026 design"],["d-4",1,"print design"],["r-patrol-tour-baton-pocket",0,"patrol tour baton pocket design"],["r-skip-tracer-bounty-hunter-randy",0,"skip tracer bounty hunter randy design"],["r-smitty-4am",0,"smitty 4am design"],["d-5",1,"print design"],["r-tim-bradford-sit-down-german",0,"tim bradford sit down german design"],["r-triple-d-mid-wilshire-glare",0,"triple d mid wilshire glare design"],["d-6",1,"print design"]]};
+const CH=DATA.ch, ITEMS=DATA.items, byKey=Object.fromEntries(CH.map(c=>[c.key,c]));
+const fmt=n=>n>=1e6?(n/1e6).toFixed(n>=1e7?0:2).replace(/\.?0+$/,'')+'M':n>=1e3?(n/1e3).toFixed(n>=1e5?0:1).replace(/\.0$/,'')+'K':String(n);
+const esc=s=>s.replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+const thumb=i=>'media/lib/'+(i.s==='ig'?'ig-':'')+i.id+'.webp';
+const href=i=>i.s==='ig'?'https://www.instagram.com/'+(i.k==='post'?'p':'reel')+'/'+i.id+'/':(i.k==='short'?'https://www.youtube.com/shorts/':'https://www.youtube.com/watch?v=')+i.id;
+const shape=i=>i.k==='post'?'post':(i.k==='video'||i.k==='live')?'flat':'tall';
+const idx=new Map(ITEMS.map((i,n)=>[i.id,n]));
+function tile(i,cls){
+  const badge=(i.k==='live'?'<span class="live">Live stream</span>':'')+(i.v?'<span class="v num">'+fmt(i.v)+' views</span>':'');
+  const img='<img src="'+thumb(i)+'" alt="" loading="lazy">';
+  if(i.s==='ig') return '<a class="tile '+(cls||shape(i))+'" href="'+href(i)+'" target="_blank" rel="noopener" aria-label="'+esc(i.t)+', opens Instagram">'+img+badge+'</a>';
+  return '<button class="tile '+(cls||shape(i))+'" type="button" data-play="'+i.id+'" aria-label="Play: '+esc(i.t)+'">'+img+badge+'</button>';
+}
+// wall
+(function(){const top=ITEMS.filter(i=>shape(i)==='tall').sort((a,b)=>b.v-a.v).slice(0,14);
+  const h=top.map(i=>'<a href="'+href(i)+'" target="_blank" rel="noopener" aria-label="'+esc(i.t)+'"><img src="'+thumb(i)+'" alt=""><span class="v num">'+fmt(i.v)+'</span></a>').join('');
+  document.getElementById('wall').innerHTML=h+h.replace(/<a /g,'<a aria-hidden="true" tabindex="-1" ');})();
+// guide
+const plane='<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M21 3 3 10.5l7 2.5 2.5 7L21 3Z"/><path d="m10 13 4-4"/></svg>';
+document.getElementById('guide').innerHTML=CH.map(c=>{
+  const mine=ITEMS.filter(i=>i.c===c.key), tall=mine.filter(i=>shape(i)!=='flat').sort((a,b)=>b.v-a.v), flat=mine.filter(i=>shape(i)==='flat').sort((a,b)=>b.v-a.v);
+  const useFlat=tall.length<2, top=(useFlat?flat.slice(0,2):tall.slice(0,4));
+  const views=mine.reduce((s,i)=>s+i.v,0);
+  const facts=c.facts.map(f=>'<span><b class="num">'+f[0]+'</b> '+f[1]+'</span>').join('')+'<span><b class="num">'+mine.length+'</b> published</span>'+(views>999?'<span><b class="num">'+fmt(views)+'</b> views</span>':'');
+  const av=c.av?'<img class="av" src="media/lib/'+c.av+'" alt="" loading="lazy">':'<div class="av svg">'+plane+'</div>';
+  return '<article class="ch"><div class="who">'+av+'<div><h3>'+esc(c.name)+'</h3><p class="what">'+esc(c.what)+'</p><div class="facts">'+facts+'</div><div class="links"><button class="btn sm" type="button" data-jump="'+c.key+'">See all '+mine.length+'</button>'+c.links.map(l=>'<a class="btn sm" href="'+l[1]+'" target="_blank" rel="noopener">'+l[0]+'</a>').join('')+'</div></div></div><div class="top'+(useFlat?' wide4':'')+'">'+top.map(i=>tile(i,useFlat?'flat':(c.key==='sorti'?'post':'tall'))).join('')+'</div></article>';
+}).join('');
+// library
+let cur='all', sort='v', allTall=false, allFlat=false; const LT=12, LF=4;
+const fl=document.getElementById('filters');
+fl.innerHTML='<button class="chip" data-c="all" aria-pressed="true">All<i>'+ITEMS.length+'</i></button>'+CH.map(c=>'<button class="chip" data-c="'+c.key+'" aria-pressed="false">'+esc(c.name)+'<i>'+ITEMS.filter(i=>i.c===c.key).length+'</i></button>').join('');
+function card(i){return '<div class="card">'+tile(i,shape(i)==='flat'?'flat':'tall')+'<p class="cap">'+esc(i.t)+'</p><p class="by">'+esc(byKey[i.c].name)+'</p></div>';}
+function draw(){
+  const set=ITEMS.filter(i=>cur==='all'||i.c===cur);
+  const ord=a=>a.slice().sort(sort==='v'?(x,y)=>y.v-x.v:(x,y)=>idx.get(x.id)-idx.get(y.id));
+  const tall=ord(set.filter(i=>shape(i)!=='flat')), flat=ord(set.filter(i=>shape(i)==='flat'));
+  document.getElementById('flatwrap').hidden=!flat.length;
+  document.getElementById('flathead').textContent='Long videos and live streams ('+flat.length+')';
+  document.getElementById('tallhead').textContent='Shorts, reels and posts ('+tall.length+')';
+  document.getElementById('gridflat').innerHTML=(allFlat?flat:flat.slice(0,LF)).map(card).join('');
+  document.getElementById('gridtall').innerHTML=tall.length?(allTall?tall:tall.slice(0,LT)).map(card).join(''):'<p class="empty">This channel has no shorts yet.</p>';
+  const mf=document.getElementById('moreflat'), mt=document.getElementById('moretall');
+  mf.hidden=allFlat||flat.length<=LF; mf.textContent='Show all '+flat.length;
+  mt.hidden=allTall||tall.length<=LT; mt.textContent='Show all '+tall.length;
+}
+function pick(k){cur=k;allTall=allFlat=false;fl.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===k));draw();}
+fl.addEventListener('click',e=>{const b=e.target.closest('.chip');if(b)pick(b.dataset.c);});
+document.getElementById('sort').addEventListener('change',e=>{sort=e.target.value;draw();});
+document.getElementById('moretall').addEventListener('click',()=>{allTall=true;draw();});
+document.getElementById('moreflat').addEventListener('click',()=>{allFlat=true;draw();});
+draw();
+// player
+const dlg=document.getElementById('dlg'), frame=document.getElementById('frame');
+function stop(){frame.innerHTML='';}
+document.addEventListener('click',e=>{
+  const j=e.target.closest('[data-jump]'); if(j){pick(j.dataset.jump);document.getElementById('library').scrollIntoView();return;}
+  const p=e.target.closest('[data-play]'); if(!p)return;
+  const i=ITEMS[idx.get(p.dataset.play)];
+  document.getElementById('player').className='player'+(i.k==='short'?' tallp':'');
+  frame.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+i.id+'?autoplay=1&rel=0" title="'+esc(i.t)+'" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+  document.getElementById('ptitle').textContent=i.t; document.getElementById('pext').href=href(i);
+  if(dlg.showModal)dlg.showModal();else window.open(href(i),'_blank');
 });
-(function(){
-  var v=document.getElementById('heroVid'), b=document.getElementById('snd');
-  if(!v||!b) return;
-  b.addEventListener('click',function(){
-    v.muted=!v.muted; if(!v.muted){v.currentTime=0;var p=v.play();if(p&&p.catch)p.catch(function(){});}
-    b.textContent=v.muted?'Sound on':'Sound off';
-  });
-  document.querySelectorAll('.reel video,.wide video').forEach(function(x){
-    x.addEventListener('play',function(){ if(!v.muted){v.muted=true;b.textContent='Sound on';} });
-  });
-})();
+document.getElementById('pclose').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('close',stop);
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close();});
+// ads: ten hooks, prints
+document.getElementById('ten').innerHTML=DATA.ten.map((t,n)=>'<figure class="reel"><video controls playsinline preload="none" poster="media/v'+(n+1)+'-poster.jpg" src="media/v'+(n+1)+'.mp4"></video><figcaption>'+t[0]+'<span>'+t[1]+'</span></figcaption></figure>').join('');
+document.getElementById('prints').innerHTML=DATA.prints.map(p=>'<figure'+(p[1]?' class="lt"':'')+'><img src="media/'+p[0]+'.webp" alt="'+esc(p[2])+'" loading="lazy"></figure>').join('');
+// one sound at a time
+document.addEventListener('play',e=>{document.querySelectorAll('video').forEach(v=>{if(v!==e.target)v.pause();});},true);
 </script>
-
 </body>
 </html>

@@ -1,3 +1,3 @@
-# Behlul Ozkul - AI video ads portfolio
+# Behlul Ozkul – portfolio
 
-Static site. Deploy this folder as-is on GitHub Pages, Vercel or Cloudflare Pages.
+Static site, served by GitHub Pages from `main`. `index.html` holds the page and its data; `media/` holds the ads, designs and `media/lib/` the video thumbnails.
