@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Behlul Ozkul</title>
+<meta name="description" content="Behlul Ozkul makes AI films, live games and video ads. __NCH__ channels, __NITEMS__ published videos, __VIEWS__ views.">
+<meta property="og:title" content="Behlul Ozkul · AI films, live games and video ads">
+<meta property="og:description" content="__NCH__ channels, __NITEMS__ published videos, __VIEWS__ views. Browse all of it.">
+<meta property="og:image" content="https://behluloz.github.io/FBO-Portfolio/media/og.jpg">
+<meta property="og:url" content="https://behluloz.github.io/FBO-Portfolio/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0c1222">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
+<style>
+/* Concept: a channel guide for a one-person studio. Night-blue ground, paper-white type, lantern yellow for the one thing to press, red only for "live".
+   Layout: left-aligned, 1180px column; a full-bleed moving wall of real thumbnails is the single loud element, everything else is rows and grids. */
+:root{
+  --ink:#0c1222; --ink-2:#121a30; --ink-3:#19233f; --line:#27324f; --line-2:#36446b;
+  --paper:#f3eee4; --dim:#a3acc2; --faint:#73809f;
+  --lantern:#f6b93b; --lantern-ink:#241800; --live:#ff5d52;
+  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --body:"Hanken Grotesk",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:dark;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip;scroll-padding-top:76px}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--body);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+[hidden]{display:none!important}
+a{color:inherit}
+p{margin:0}
+h1,h2,h3{font-family:var(--display);margin:0;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(30px,4.2vw,52px);font-weight:800}
+h3{font-size:21px;font-weight:700;letter-spacing:-.01em}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+.dim{color:var(--dim)}
+.num{font-variant-numeric:tabular-nums}
+:focus-visible{outline:2px solid var(--lantern);outline-offset:3px;border-radius:6px}
+.band{padding-block:96px;border-top:1px solid var(--line)}
+.intro{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:end;margin-bottom:44px}
+.intro p{max-width:54ch;color:var(--dim)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 15px var(--body);padding:12px 20px;border-radius:999px;border:1px solid var(--line-2);background:transparent;color:var(--paper);text-decoration:none;cursor:pointer}
+.btn:hover{border-color:var(--paper)}
+.btn.go{background:var(--lantern);border-color:var(--lantern);color:var(--lantern-ink)}
+.btn.go:hover{filter:brightness(1.07)}
+.btn.sm{padding:8px 14px;font-size:14px}
+
+/* nav */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--ink) 86%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:62px}
+.brand{font:800 19px var(--display);text-decoration:none;letter-spacing:-.02em}
+.nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;font-size:15px;color:var(--dim);padding:7px 12px;border-radius:999px}
+.nav ul a:hover{color:var(--paper);background:var(--ink-3)}
+
+/* hero */
+.hero{padding-block:84px 44px}
+.hero h1{font-size:clamp(44px,8.2vw,112px);font-weight:800;letter-spacing:-.045em;line-height:.94;max-width:13ch}
+.hero .sub{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:end;margin-top:34px}
+.hero .sub p{font-size:20px;color:var(--dim);max-width:46ch}
+.hero .sub p b{color:var(--paper);font-weight:600}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+.wall{overflow:hidden;padding-block:8px 0;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.wall .track{display:flex;gap:14px;width:max-content;animation:slide 90s linear infinite}
+.wall:hover .track{animation-play-state:paused}
+@keyframes slide{to{transform:translateX(-50%)}}
+.wall a{position:relative;flex:0 0 auto;width:188px;aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:var(--ink-3);text-decoration:none}
+.wall a:nth-child(even){margin-top:34px}
+.wall img{width:100%;height:100%;object-fit:cover}
+.wall .v{position:absolute;left:10px;bottom:10px;font:700 14px var(--body);background:rgba(8,12,24,.78);padding:4px 9px;border-radius:999px}
+.tally{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:56px;border-top:1px solid var(--line)}
+.tally div{padding:22px 20px 0 0}
+.tally b{display:block;font:800 clamp(30px,4vw,46px)/1 var(--display);letter-spacing:-.03em}
+.tally span{color:var(--dim);font-size:15px}
+.asof{margin-top:18px;font-size:13.5px;color:var(--faint)}
+
+/* channel guide */
+.guide{border-top:1px solid var(--line)}
+.ch{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1.2fr);gap:36px;padding:30px 0;border-bottom:1px solid var(--line);align-items:center}
+.ch .who{display:grid;grid-template-columns:72px 1fr;gap:18px;align-items:start}
+.ch .av{width:72px;height:72px;border-radius:50%;object-fit:cover;background:var(--ink-3)}
+.ch .av.svg{display:grid;place-items:center;background:#1b2a4a;color:var(--paper)}
+.ch h3{font-size:26px}
+.ch .what{color:var(--dim);font-size:15.5px;margin-top:6px;max-width:48ch}
+.ch .facts{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:14.5px}
+.ch .facts b{font-weight:700}
+.ch .facts span{color:var(--dim)}
+.ch .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.ch .top{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.ch .top.wide4{grid-template-columns:repeat(2,1fr)}
+.tile{position:relative;display:block;border-radius:12px;overflow:hidden;background:var(--ink-3);text-decoration:none;border:0;padding:0;cursor:pointer;color:inherit;font:inherit;text-align:left;width:100%}
+.tile img{width:100%;height:100%;object-fit:cover}
+.tile.tall{aspect-ratio:9/16}
+.tile.flat{aspect-ratio:16/9}
+.tile.post{aspect-ratio:4/5}
+.tile .v{position:absolute;left:8px;bottom:8px;font:700 12.5px var(--body);background:rgba(8,12,24,.8);padding:3px 8px;border-radius:999px}
+.tile .live{position:absolute;left:8px;top:8px;font:700 11.5px var(--body);background:var(--live);color:#fff;padding:2px 7px;border-radius:5px}
+.tile:hover img{transform:scale(1.04)}
+.tile img{transition:transform .35s}
+
+/* library */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.chip{font:600 14.5px var(--body);padding:8px 14px;border-radius:999px;border:1px solid var(--line-2);background:transparent;color:var(--dim);cursor:pointer}
+.chip:hover{color:var(--paper)}
+.chip[aria-pressed="true"]{background:var(--paper);border-color:var(--paper);color:var(--ink)}
+.chip i{font-style:normal;opacity:.6;margin-left:6px;font-variant-numeric:tabular-nums}
+.libbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:22px 0 14px}
+.libbar h3{font-size:19px}
+.libbar select{font:500 14.5px var(--body);background:var(--ink-2);color:var(--paper);border:1px solid var(--line-2);border-radius:999px;padding:8px 12px}
+.grid-tall{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.grid-flat{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.card{min-width:0}
+.card .cap{font-size:13.5px;line-height:1.35;margin-top:8px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .by{font-size:12.5px;color:var(--faint);margin-top:3px}
+.more{display:flex;justify-content:center;margin-top:22px}
+.empty{color:var(--dim);padding:20px 0}
+
+/* player */
+dialog{border:0;padding:0;background:transparent;max-width:min(96vw,1000px);width:100%;color:var(--paper)}
+dialog::backdrop{background:rgba(5,8,16,.86)}
+.player{background:var(--ink-2);border:1px solid var(--line-2);border-radius:18px;overflow:hidden}
+.player .frame{background:#000;display:grid;place-items:center}
+.player iframe{display:block;border:0;width:100%;aspect-ratio:16/9;max-height:76vh}
+.player.tallp{max-width:420px;margin:0 auto}
+.player.tallp iframe{aspect-ratio:9/16}
+.player .bar{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:12px 16px}
+.player .bar p{font-size:14.5px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.player .bar div{display:flex;gap:8px;flex:0 0 auto}
+
+/* ads */
+.reels{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.reel{margin:0;min-width:0}
+.reel video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#000;border-radius:16px}
+.reel figcaption{padding-top:10px;font-size:14.5px}
+.reel figcaption span{display:block;color:var(--dim);font-size:13.5px}
+.reels.ten{grid-template-columns:repeat(5,1fr);gap:12px;margin-top:14px}
+.pair{display:grid;grid-template-columns:1.5fr 1fr;gap:14px;margin-top:14px;align-items:start}
+.pair figure{margin:0}
+.pair video{display:block;width:100%;border-radius:16px;background:#000}
+.pair .land video{aspect-ratio:16/9}
+.pair .port{display:grid;grid-template-columns:150px 1fr;gap:16px;align-items:center}
+.pair .port video{aspect-ratio:9/16;object-fit:cover}
+.pair figcaption{font-size:14.5px;padding-top:10px}
+.pair figcaption span{display:block;color:var(--dim);font-size:13.5px}
+.subhead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin:56px 0 4px}
+.subhead p{color:var(--dim);max-width:56ch;font-size:15.5px}
+.offer{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.pk{border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:12px;background:var(--ink-2)}
+.pk.pick{border-color:var(--lantern)}
+.pk .name{color:var(--dim);font-size:14.5px}
+.pk .name em{font-style:normal;color:var(--lantern);margin-left:8px}
+.pk h3{font-size:26px}
+.pk ul{list-style:none;margin:0;padding:12px 0 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:7px;font-size:15px;color:var(--dim)}
+.pk .btn{margin-top:auto}
+.steps{list-style:none;counter-reset:s;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:0;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.steps li{counter-increment:s;padding:20px;border-right:1px solid var(--line);font-size:14.5px;color:var(--dim)}
+.steps li:last-child{border-right:0}
+.steps li::before{content:counter(s);display:block;font:800 22px var(--display);color:var(--lantern);margin-bottom:8px}
+.steps b{display:block;color:var(--paper);font-weight:600;font-size:16px;margin-bottom:3px}
+
+/* visuals */
+.scenes{display:grid;grid-template-columns:repeat(5,1fr);grid-auto-flow:dense;gap:12px}
+.scenes img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px}
+.scenes .big{grid-column:span 2;grid-row:span 2}
+.scenes .big img{height:100%}
+.prints{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:14px}
+.prints figure{margin:0;border-radius:12px;padding:12px;background:#080b15;border:1px solid var(--line)}
+.prints figure.lt{background:#f1ede4;border-color:#f1ede4}
+.prints img{width:100%;height:150px;object-fit:contain}
+.prints figure:first-child{grid-column:span 2}
+
+/* apps */
+.apps{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.app{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--ink-2);display:flex;flex-direction:column}
+.app .shot{aspect-ratio:16/9;overflow:hidden;background:var(--ink-3);border-bottom:1px solid var(--line)}
+.app .shot img{width:100%;height:100%;object-fit:cover;object-position:top}
+.app .txt{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.app .state{font-size:13.5px;color:var(--dim)}
+.app .state.on{color:var(--lantern)}
+.app p{color:var(--dim);font-size:15.5px}
+.app .stack{font-size:13.5px;color:var(--faint)}
+.app .btn{align-self:flex-start;margin-top:auto}
+
+/* about */
+.about{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:start}
+.about h2{margin-bottom:22px}
+.about .txt p{color:var(--dim);max-width:60ch;font-size:18px}
+.about .txt p+p{margin-top:14px}
+.about .txt b{color:var(--paper);font-weight:600}
+.cv{border-top:1px solid var(--line)}
+.cv div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.cv span{color:var(--dim)}
+.cv b{font-weight:600;text-align:right}
+
+.faq{border-top:1px solid var(--line);margin-top:18px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;padding:16px 0;font-weight:600;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--faint);font-size:20px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding:0 0 16px;color:var(--dim);max-width:68ch;font-size:15.5px}
+
+.close{background:var(--lantern);color:var(--lantern-ink);border-radius:28px;padding:56px;display:grid;grid-template-columns:1.3fr auto;gap:32px;align-items:center}
+.close h2{font-size:clamp(32px,5vw,60px)}
+.close p{margin-top:12px;max-width:48ch;font-size:18px}
+.close .btn{background:var(--ink);border-color:var(--ink);color:var(--paper);font-size:16px;padding:15px 26px}
+footer{padding-block:34px 48px;color:var(--faint);font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media (max-width:980px){
+  .intro,.hero .sub,.about,.pair,.close{grid-template-columns:1fr}
+  .hero .cta{justify-content:flex-start}
+  .ch{grid-template-columns:1fr;gap:20px}
+  .tally{grid-template-columns:1fr 1fr}
+  .grid-tall{grid-template-columns:repeat(4,1fr)}
+  .grid-flat{grid-template-columns:repeat(2,1fr)}
+  .reels{grid-template-columns:1fr 1fr}
+  .reels.ten{grid-template-columns:repeat(3,1fr)}
+  .offer,.apps{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .steps li{border-right:0;border-bottom:1px solid var(--line)}
+  .steps li:last-child{border-bottom:0}
+  .scenes{grid-template-columns:repeat(3,1fr)}
+  .prints{grid-template-columns:repeat(4,1fr)}
+  .nav ul{display:none}
+  .close{padding:36px}
+}
+@media (max-width:560px){
+  body{font-size:16px}
+  .band{padding-block:64px}
+  .hero{padding-block:52px 32px}
+  .wall a{width:132px}
+  .grid-tall{grid-template-columns:repeat(2,1fr)}
+  .grid-flat{grid-template-columns:1fr}
+  .ch .who{grid-template-columns:56px 1fr;gap:14px}
+  .ch .av{width:56px;height:56px}
+  .reels.ten{grid-template-columns:1fr 1fr}
+  .scenes{grid-template-columns:1fr 1fr}
+  .prints{grid-template-columns:repeat(3,1fr)}
+  .prints img{height:96px}
+  .pair .port{grid-template-columns:110px 1fr}
+  .close{padding:26px;border-radius:20px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .wall{overflow-x:auto}.wall .track{animation:none}
+  .tile img{transition:none}
+}
+</style>
+</head>
+<body>
+
+<div class="nav"><div class="wrap">
+  <a class="brand" href="#top">Behlul Ozkul</a>
+  <ul>
+    <li><a href="#channels">Channels</a></li>
+    <li><a href="#library">Library</a></li>
+    <li><a href="#ads">Video ads</a></li>
+    <li><a href="#design">Design</a></li>
+    <li><a href="#apps">Apps</a></li>
+    <li><a href="#about">About</a></li>
+  </ul>
+  <a class="btn go sm" href="https://www.fiverr.com/behlulozk" target="_blank" rel="noopener">Hire me on Fiverr</a>
+</div></div>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <h1>Films, live games and ads, made with AI.</h1>
+    <div class="sub">
+      <p>I'm Behlul. I write, produce and publish everything on this page myself: <b>__NCH__ channels</b>, <b>__NITEMS__ videos</b> and the apps behind them. Scroll the wall, or open the full library.</p>
+      <div class="cta">
+        <a class="btn go" href="#library">Browse the library</a>
+        <a class="btn" href="#ads">Video ads for your shop</a>
+      </div>
+    </div>
+  </div>
+  <div class="wall" aria-label="Most watched videos"><div class="track" id="wall"></div></div>
+  <div class="wrap">
+    <div class="tally">
+      <div><b class="num">__VIEWS__</b><span>views across all channels</span></div>
+      <div><b class="num">__TOP__</b><span>views on the most watched reel</span></div>
+      <div><b class="num">__NITEMS__</b><span>videos published</span></div>
+      <div><b class="num">__NCH__</b><span>channels and pages</span></div>
+    </div>
+    <p class="asof">__ASOF__</p>
+  </div>
+</header>
+
+<section class="band" id="channels"><div class="wrap">
+  <div class="intro">
+    <h2>The channel guide</h2>
+    <p>Each channel has its own audience, format and look. I build the characters, write the scripts, generate and edit the footage, and run the accounts.</p>
+  </div>
+  <div class="guide" id="guide"></div>
+</div></section>
+
+<section class="band" id="library"><div class="wrap">
+  <div class="intro">
+    <h2>The full library</h2>
+    <p>Every published video, short, reel and live stream. Filter by channel, then press one to watch it here.</p>
+  </div>
+  <div class="filters" id="filters" role="group" aria-label="Filter by channel"></div>
+  <div id="flatwrap">
+    <div class="libbar"><h3 id="flathead">Long videos and live streams</h3></div>
+    <div class="grid-flat" id="gridflat"></div>
+    <div class="more"><button class="btn sm" id="moreflat" type="button">Show all</button></div>
+  </div>
+  <div class="libbar">
+    <h3 id="tallhead">Shorts and reels</h3>
+    <label class="dim" style="font-size:14.5px">Sort by <select id="sort"><option value="v">Most watched</option><option value="n">By channel, newest first</option></select></label>
+  </div>
+  <div class="grid-tall" id="gridtall"></div>
+  <div class="more"><button class="btn sm" id="moretall" type="button">Show all</button></div>
+</div></section>
+
+<section class="band" id="ads"><div class="wrap">
+  <div class="intro">
+    <h2>Video ads for online shops</h2>
+    <p>The same skills, pointed at a product. I turn 2 to 4 of your product photos into short ads for TikTok, Reels, Facebook, Shopify, Amazon and Etsy. Nothing to ship, nothing to film. These ones sell t-shirts from my own Etsy shop.</p>
+  </div>
+  <div class="reels">
+    <figure class="reel"><video controls playsinline preload="metadata" poster="media/ghost-poster.jpg" src="media/ghost.mp4"></video><figcaption>The ghost reveal<span>Reveal hook, 14 s, 5 cuts</span></figcaption></figure>
+    <figure class="reel"><video controls playsinline preload="metadata" poster="media/reel1-poster.jpg" src="media/reel1.mp4"></video><figcaption>"Yes, I'm judging you"<span>Straight to camera, 10 s</span></figcaption></figure>
+    <figure class="reel"><video controls playsinline preload="metadata" poster="media/reel2-poster.jpg" src="media/reel2.mp4"></video><figcaption>The text message<span>Curiosity hook, 10 s</span></figcaption></figure>
+    <figure class="reel"><video controls playsinline preload="metadata" poster="media/reel3-poster.jpg" src="media/reel3.mp4"></video><figcaption>Open mic night<span>Story hook, 10 s</span></figcaption></figure>
+  </div>
+  <div class="pair">
+    <figure class="land"><video controls playsinline preload="metadata" poster="media/etsy-poster.jpg" src="media/etsy.mp4"></video><figcaption>Listing video for Etsy and Shopify<span>16:9, for the product page gallery</span></figcaption></figure>
+    <figure class="port"><video controls playsinline preload="metadata" poster="media/knock1-poster.jpg" src="media/knock1.mp4"></video><figcaption>Knock Twice, episode 1<span>An 18-second mini-series with the same AI model. It ends on a cliffhanger and asks viewers to guess, so each episode brings people back for the next.</span></figcaption></figure>
+  </div>
+
+  <div class="subhead"><h3>One product, ten opening seconds</h3><p>The first second decides whether anyone watches. Here is one t-shirt with ten different openers, ready to test against each other.</p></div>
+  <div class="reels ten" id="ten"></div>
+
+  <div class="subhead"><h3>Packages</h3><p>Prices are on Fiverr. Every ad comes with script, captions, licensed music and a logo end card, as a 9:16 MP4.</p></div>
+  <div class="offer">
+    <div class="pk"><span class="name">Basic</span><h3>1 video ad</h3><ul><li>15 seconds</li><li>One hook, written for your product</li></ul><a class="btn" href="https://www.fiverr.com/behlulozk" target="_blank" rel="noopener">See Basic on Fiverr</a></div>
+    <div class="pk pick"><span class="name">Standard<em>Best for testing</em></span><h3>3 video ads</h3><ul><li>3 different hooks</li><li>Built to run against each other</li></ul><a class="btn go" href="https://www.fiverr.com/behlulozk" target="_blank" rel="noopener">See Standard on Fiverr</a></div>
+    <div class="pk"><span class="name">Premium</span><h3>5 video ads</h3><ul><li>3 extra hook variants</li><li>2 lengths and 2 formats</li></ul><a class="btn" href="https://www.fiverr.com/behlulozk" target="_blank" rel="noopener">See Premium on Fiverr</a></div>
+  </div>
+  <ol class="steps">
+    <li><b>Order</b>Pick a package on Fiverr.</li>
+    <li><b>Send your product</b>A link and 2 to 4 photos.</li>
+    <li><b>Get a draft</b>Hooks, script and a first cut.</li>
+    <li><b>Give feedback</b>Hook, scene, caption or music.</li>
+    <li><b>Receive the videos</b>MP4s, ready to upload.</li>
+  </ol>
+  <div class="faq">
+    <details><summary>Do I need to ship you my product?</summary><p>No. Clear photos and your product link are enough. I build every scene from those.</p></details>
+    <details><summary>Will it look like my real product?</summary><p>Yes. Shape, colour, print and logo stay the same. Only the setting and the person using it change.</p></details>
+    <details><summary>Is the music safe to use in paid ads?</summary><p>Yes. Every ad uses licensed music.</p></details>
+    <details><summary>Can I see an idea before I pay?</summary><p>Yes. Message me on Fiverr with your product and I'll tell you the first hook I would test.</p></details>
+  </div>
+</div></section>
+
+<section class="band" id="design"><div class="wrap">
+  <div class="intro">
+    <h2>Product photos and print designs</h2>
+    <p>For my Etsy shop, UgoCreativeStudio, I design every print and make the listing photos without a photoshoot. One flat design becomes a set of scenes for different buyers.</p>
+  </div>
+  <div class="scenes">
+    <figure class="big" style="margin:0"><img src="media/m-couch.jpg" alt="Couple on a couch wearing matching printed t-shirts" loading="lazy"></figure>
+    <img src="media/m-fall.jpg" alt="Sweatshirt worn on an autumn walk" loading="lazy">
+    <img src="media/m-navy.jpg" alt="Navy t-shirt worn in a park" loading="lazy">
+    <img src="media/m-xmas.jpg" alt="Holiday sweatshirt flat-lay" loading="lazy">
+    <img src="media/m-run.jpg" alt="Grey sweatshirt close-up" loading="lazy">
+    <img src="media/m-man.jpg" alt="Man wearing a printed t-shirt in a city street" loading="lazy">
+    <img src="media/m-navy-flat.jpg" alt="Navy sweatshirt print detail" loading="lazy">
+  </div>
+  <div class="subhead"><h3>__NPRINT__ print-ready designs</h3><p>Transparent artwork at print resolution, drawn for fan niches: cop-show quotes, hockey romance, retro badges.</p></div>
+  <div class="prints" id="prints"></div>
+</div></section>
+
+<section class="band" id="apps"><div class="wrap">
+  <div class="intro">
+    <h2>Apps I've built</h2>
+    <p>I'm a full-stack developer, so when a channel or a shop needs a tool, I write it.</p>
+  </div>
+  <div class="apps">
+    <article class="app">
+      <div class="shot"><img src="media/app-tabirci.webp" alt="Tabirci home page" loading="lazy"></div>
+      <div class="txt"><span class="state on">Live</span><h3>Tabirci</h3><p>An AI dream-interpretation service in Turkish and English. Sign-up, paid readings and subscriptions, an admin dashboard, and around 300 search pages in two languages.</p><span class="stack">Next.js, Supabase, Stripe, Claude API, Vercel</span><a class="btn sm" href="https://www.tabirci.net" target="_blank" rel="noopener">Open tabirci.net</a></div>
+    </article>
+    <article class="app">
+      <div class="shot"><img src="media/lib/aqKQrapw9es.webp" alt="Snake Rush Live stream" loading="lazy"></div>
+      <div class="txt"><span class="state on">Live on YouTube</span><h3>Snake Rush Live</h3><p>Games that play themselves until the chat takes over. Viewers type a command to pick a side, drop a bomb or rain apples. Four game modes so far: Snake Battle, Tug of War, Last Country Standing and Marble Race.</p><span class="stack">Browser game engine driven by YouTube live chat</span><button class="btn sm" type="button" data-jump="snake">See the streams</button></div>
+    </article>
+    <article class="app">
+      <div class="shot"><img src="media/app-meta.webp" alt="KOBİ Reklam Ortağım demo" loading="lazy"></div>
+      <div class="txt"><span class="state">Prototype</span><h3>KOBİ Reklam Ortağım</h3><p>A Turkish Meta Ads assistant for small businesses. A five-step wizard sets up a campaign, then one screen tells the owner the single next thing to do. A rules engine checks every AI suggestion before it is shown.</p><span class="stack">Next.js, TypeScript, Tailwind, Vitest, about 750 tests</span></div>
+    </article>
+    <article class="app">
+      <div class="shot"><img src="media/app-prompt.webp" alt="Reels Prompt Lab" loading="lazy"></div>
+      <div class="txt"><span class="state">Open source</span><h3>Reels Prompt Lab</h3><p>A one-page tool for Reels creators. Fill in your niche, audience and goal once, and it completes seven strategy prompts you can copy and run.</p><span class="stack">One HTML file, no build step</span><a class="btn sm" href="https://github.com/BehlulOz/PromptGeneratorApp" target="_blank" rel="noopener">View the code</a></div>
+    </article>
+  </div>
+</div></section>
+
+<section class="band" id="about"><div class="wrap">
+  <div class="about">
+    <div class="txt">
+      <h2>About me</h2>
+      <p>After finishing my PhD in Mechanical Engineering I turned to software and e-commerce. Today I'm a <b>full-stack developer and founder</b> who builds his own projects from the first idea to the published result.</p>
+      <p>I run <b>UgoCreativeStudio</b>, an Etsy shop where I design every product myself. I built <b>tabirci.net</b> from scratch. And I write, produce and manage the channels on this page, from Turkish story films to live games and history shorts.</p>
+      <p>What I like most is moving between design, code and content, and taking something from nothing to a thing people actually watch or use.</p>
+    </div>
+    <div class="cv">
+      <div><span>Education</span><b>PhD, Mechanical Engineering</b></div>
+      <div><span>Work</span><b>Full-stack developer, founder</b></div>
+      <div><span>Shop</span><b>UgoCreativeStudio on Etsy</b></div>
+      <div><span>Tools</span><b>Next.js, Supabase, Stripe, Claude, Veo, Higgsfield, ElevenLabs</b></div>
+      <div><span>Languages</span><b>English, Turkish</b></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="contact" style="border-top:0;padding-top:0"><div class="wrap">
+  <div class="close">
+    <div><h2>Have a product or a channel idea?</h2><p>Message me on Fiverr with a link. I'll reply with the first hook I would test.</p></div>
+    <a class="btn" href="https://www.fiverr.com/behlulozk" target="_blank" rel="noopener">Message me on Fiverr</a>
+  </div>
+  <footer><span>© 2026 Behlul Ozkul</span><span>Everything on this page was made by me, with AI tools.</span></footer>
+</div></section>
+
+<dialog id="dlg" aria-label="Video player">
+  <div class="player" id="player">
+    <div class="frame" id="frame"></div>
+    <div class="bar"><p id="ptitle"></p><div><a class="btn sm" id="pext" target="_blank" rel="noopener">Open on YouTube</a><button class="btn sm go" id="pclose" type="button">Close</button></div></div>
+  </div>
+</dialog>
+
+<script>
+const DATA=/*DATA*/;
+const CH=DATA.ch, ITEMS=DATA.items, byKey=Object.fromEntries(CH.map(c=>[c.key,c]));
+const fmt=n=>n>=1e6?(n/1e6).toFixed(n>=1e7?0:2).replace(/\.?0+$/,'')+'M':n>=1e3?(n/1e3).toFixed(n>=1e5?0:1).replace(/\.0$/,'')+'K':String(n);
+const esc=s=>s.replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+const thumb=i=>'media/lib/'+(i.s==='ig'?'ig-':'')+i.id+'.webp';
+const href=i=>i.s==='ig'?'https://www.instagram.com/'+(i.k==='post'?'p':'reel')+'/'+i.id+'/':(i.k==='short'?'https://www.youtube.com/shorts/':'https://www.youtube.com/watch?v=')+i.id;
+const shape=i=>i.k==='post'?'post':(i.k==='video'||i.k==='live')?'flat':'tall';
+const idx=new Map(ITEMS.map((i,n)=>[i.id,n]));
+function tile(i,cls){
+  const badge=(i.k==='live'?'<span class="live">Live stream</span>':'')+(i.v?'<span class="v num">'+fmt(i.v)+' views</span>':'');
+  const img='<img src="'+thumb(i)+'" alt="" loading="lazy">';
+  if(i.s==='ig') return '<a class="tile '+(cls||shape(i))+'" href="'+href(i)+'" target="_blank" rel="noopener" aria-label="'+esc(i.t)+', opens Instagram">'+img+badge+'</a>';
+  return '<button class="tile '+(cls||shape(i))+'" type="button" data-play="'+i.id+'" aria-label="Play: '+esc(i.t)+'">'+img+badge+'</button>';
+}
+// wall
+(function(){const top=ITEMS.filter(i=>shape(i)==='tall').sort((a,b)=>b.v-a.v).slice(0,14);
+  const h=top.map(i=>'<a href="'+href(i)+'" target="_blank" rel="noopener" aria-label="'+esc(i.t)+'"><img src="'+thumb(i)+'" alt=""><span class="v num">'+fmt(i.v)+'</span></a>').join('');
+  document.getElementById('wall').innerHTML=h+h.replace(/<a /g,'<a aria-hidden="true" tabindex="-1" ');})();
+// guide
+const plane='<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M21 3 3 10.5l7 2.5 2.5 7L21 3Z"/><path d="m10 13 4-4"/></svg>';
+document.getElementById('guide').innerHTML=CH.map(c=>{
+  const mine=ITEMS.filter(i=>i.c===c.key), tall=mine.filter(i=>shape(i)!=='flat').sort((a,b)=>b.v-a.v), flat=mine.filter(i=>shape(i)==='flat').sort((a,b)=>b.v-a.v);
+  const useFlat=tall.length<2, top=(useFlat?flat.slice(0,2):tall.slice(0,4));
+  const views=mine.reduce((s,i)=>s+i.v,0);
+  const facts=c.facts.map(f=>'<span><b class="num">'+f[0]+'</b> '+f[1]+'</span>').join('')+'<span><b class="num">'+mine.length+'</b> published</span>'+(views>999?'<span><b class="num">'+fmt(views)+'</b> views</span>':'');
+  const av=c.av?'<img class="av" src="media/lib/'+c.av+'" alt="" loading="lazy">':'<div class="av svg">'+plane+'</div>';
+  return '<article class="ch"><div class="who">'+av+'<div><h3>'+esc(c.name)+'</h3><p class="what">'+esc(c.what)+'</p><div class="facts">'+facts+'</div><div class="links"><button class="btn sm" type="button" data-jump="'+c.key+'">See all '+mine.length+'</button>'+c.links.map(l=>'<a class="btn sm" href="'+l[1]+'" target="_blank" rel="noopener">'+l[0]+'</a>').join('')+'</div></div></div><div class="top'+(useFlat?' wide4':'')+'">'+top.map(i=>tile(i,useFlat?'flat':(c.key==='sorti'?'post':'tall'))).join('')+'</div></article>';
+}).join('');
+// library
+let cur='all', sort='v', allTall=false, allFlat=false; const LT=12, LF=4;
+const fl=document.getElementById('filters');
+fl.innerHTML='<button class="chip" data-c="all" aria-pressed="true">All<i>'+ITEMS.length+'</i></button>'+CH.map(c=>'<button class="chip" data-c="'+c.key+'" aria-pressed="false">'+esc(c.name)+'<i>'+ITEMS.filter(i=>i.c===c.key).length+'</i></button>').join('');
+function card(i){return '<div class="card">'+tile(i,shape(i)==='flat'?'flat':'tall')+'<p class="cap">'+esc(i.t)+'</p><p class="by">'+esc(byKey[i.c].name)+'</p></div>';}
+function draw(){
+  const set=ITEMS.filter(i=>cur==='all'||i.c===cur);
+  const ord=a=>a.slice().sort(sort==='v'?(x,y)=>y.v-x.v:(x,y)=>idx.get(x.id)-idx.get(y.id));
+  const tall=ord(set.filter(i=>shape(i)!=='flat')), flat=ord(set.filter(i=>shape(i)==='flat'));
+  document.getElementById('flatwrap').hidden=!flat.length;
+  document.getElementById('flathead').textContent='Long videos and live streams ('+flat.length+')';
+  document.getElementById('tallhead').textContent='Shorts, reels and posts ('+tall.length+')';
+  document.getElementById('gridflat').innerHTML=(allFlat?flat:flat.slice(0,LF)).map(card).join('');
+  document.getElementById('gridtall').innerHTML=tall.length?(allTall?tall:tall.slice(0,LT)).map(card).join(''):'<p class="empty">This channel has no shorts yet.</p>';
+  const mf=document.getElementById('moreflat'), mt=document.getElementById('moretall');
+  mf.hidden=allFlat||flat.length<=LF; mf.textContent='Show all '+flat.length;
+  mt.hidden=allTall||tall.length<=LT; mt.textContent='Show all '+tall.length;
+}
+function pick(k){cur=k;allTall=allFlat=false;fl.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===k));draw();}
+fl.addEventListener('click',e=>{const b=e.target.closest('.chip');if(b)pick(b.dataset.c);});
+document.getElementById('sort').addEventListener('change',e=>{sort=e.target.value;draw();});
+document.getElementById('moretall').addEventListener('click',()=>{allTall=true;draw();});
+document.getElementById('moreflat').addEventListener('click',()=>{allFlat=true;draw();});
+draw();
+// player
+const dlg=document.getElementById('dlg'), frame=document.getElementById('frame');
+function stop(){frame.innerHTML='';}
+document.addEventListener('click',e=>{
+  const j=e.target.closest('[data-jump]'); if(j){pick(j.dataset.jump);document.getElementById('library').scrollIntoView();return;}
+  const p=e.target.closest('[data-play]'); if(!p)return;
+  const i=ITEMS[idx.get(p.dataset.play)];
+  document.getElementById('player').className='player'+(i.k==='short'?' tallp':'');
+  frame.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+i.id+'?autoplay=1&rel=0" title="'+esc(i.t)+'" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+  document.getElementById('ptitle').textContent=i.t; document.getElementById('pext').href=href(i);
+  if(dlg.showModal)dlg.showModal();else window.open(href(i),'_blank');
+});
+document.getElementById('pclose').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('close',stop);
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close();});
+// ads: ten hooks, prints
+document.getElementById('ten').innerHTML=DATA.ten.map((t,n)=>'<figure class="reel"><video controls playsinline preload="none" poster="media/v'+(n+1)+'-poster.jpg" src="media/v'+(n+1)+'.mp4"></video><figcaption>'+t[0]+'<span>'+t[1]+'</span></figcaption></figure>').join('');
+document.getElementById('prints').innerHTML=DATA.prints.map(p=>'<figure'+(p[1]?' class="lt"':'')+'><img src="media/'+p[0]+'.webp" alt="'+esc(p[2])+'" loading="lazy"></figure>').join('');
+// one sound at a time
+document.addEventListener('play',e=>{document.querySelectorAll('video').forEach(v=>{if(v!==e.target)v.pause();});},true);
+</script>
+</body>
+</html>

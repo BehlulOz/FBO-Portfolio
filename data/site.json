@@ -1,0 +1,433 @@
+{
+ "order": [
+  "story",
+  "huzur",
+  "snake",
+  "noor",
+  "simple",
+  "declass",
+  "sorti",
+  "hearth"
+ ],
+ "ch": [
+  {
+   "key": "story",
+   "name": "Bir Gece Bir Hikâye",
+   "av": "av-storytim_ai.webp",
+   "what": "Emotional animated short films in Turkish, one story every night. Grandmothers, letters, the love nobody said out loud.",
+   "facts": [],
+   "links": [
+    [
+     "Instagram",
+     "https://www.instagram.com/storytimai/"
+    ],
+    [
+     "YouTube",
+     "https://www.youtube.com/@storytim_ai"
+    ]
+   ],
+   "yt": "storytim_ai",
+   "ig_followers": 9131
+  },
+  {
+   "key": "huzur",
+   "name": "Huzur Kandili",
+   "av": "av-HuzurKandiliHikayeler.webp",
+   "what": "Moral parables and half-forgotten Anatolian stories, told as cinematic Shorts in Turkish and English.",
+   "facts": [],
+   "links": [
+    [
+     "YouTube",
+     "https://www.youtube.com/@HuzurKandiliHikayeler"
+    ]
+   ],
+   "yt": "HuzurKandiliHikayeler"
+  },
+  {
+   "key": "snake",
+   "name": "Snake Rush Live",
+   "av": "av-SnakeRushLive.webp",
+   "what": "Live games the chat controls. Two snakes race to fill the board while viewers type commands to bomb, freeze or boost them.",
+   "facts": [],
+   "links": [
+    [
+     "YouTube",
+     "https://www.youtube.com/@SnakeRushLive"
+    ]
+   ],
+   "yt": "SnakeRushLive"
+  },
+  {
+   "key": "noor",
+   "name": "Noor Finds a Way",
+   "av": "av-NoorFindsAWay.webp",
+   "what": "Wordless animated films about Noor, a young Muslim woman in an emerald hijab. One everyday problem, one clever way through it.",
+   "facts": [],
+   "links": [
+    [
+     "YouTube",
+     "https://www.youtube.com/@NoorFindsAWay"
+    ]
+   ],
+   "yt": "NoorFindsAWay"
+  },
+  {
+   "key": "simple",
+   "name": "Simple Man Films",
+   "av": "av-SimpleManFilms.webp",
+   "what": "Wordless animated shorts about the fight everyone has with themselves: the phone, the comfort, the excuses.",
+   "facts": [],
+   "links": [
+    [
+     "YouTube",
+     "https://www.youtube.com/@SimpleManFilms"
+    ]
+   ],
+   "yt": "SimpleManFilms"
+  },
+  {
+   "key": "declass",
+   "name": "Declassified Explained",
+   "av": "av-Declassified.Explained.webp",
+   "what": "True stories from the secret files of World War 2 and the Cold War, rebuilt in 3D from declassified documents.",
+   "facts": [],
+   "links": [
+    [
+     "YouTube",
+     "https://www.youtube.com/@Declassified.Explained"
+    ]
+   ],
+   "yt": "Declassified.Explained"
+  },
+  {
+   "key": "sorti",
+   "name": "Sorti Mektup Kulübü",
+   "av": "",
+   "what": "A monthly mail club about Turkish military aviation: a letter, stickers and a collector card in every envelope. First issue in January 2027.",
+   "facts": [],
+   "links": [
+    [
+     "Instagram",
+     "https://www.instagram.com/sortikulubu/"
+    ]
+   ],
+   "yt": null
+  },
+  {
+   "key": "hearth",
+   "name": "HearthFlow Beats",
+   "av": "av-HearthFlowBeats.webp",
+   "what": "Long focus-music sessions set in a snowed-in cabin, for deep work, coding and study.",
+   "facts": [],
+   "links": [
+    [
+     "YouTube",
+     "https://www.youtube.com/@HearthFlowBeats"
+    ]
+   ],
+   "yt": "HearthFlowBeats"
+  }
+ ],
+ "ig": [
+  {
+   "c": "story",
+   "id": "DgaWG6wNINe",
+   "t": "Zengin ağa bedava yemek istedi…",
+   "v": 34500,
+   "k": "reel"
+  },
+  {
+   "c": "story",
+   "id": "DgX4upXtz-m",
+   "t": "1931. Vecihi Hürkuş kendi uçağını yaptı ama kendi ülkesinde belge alamadı",
+   "v": 2971,
+   "k": "reel"
+  },
+  {
+   "c": "story",
+   "id": "DgS4nZhOCnc",
+   "t": "Yetim çocuk ilk kazancını dağıttı… Sabah kapıda ne buldu?",
+   "v": 214000,
+   "k": "reel"
+  },
+  {
+   "c": "story",
+   "id": "DgIUUPxOR7w",
+   "t": "Yetim çocuğa açık kasa bıraktılar… Sabah gördükleri herkesi utandırdı",
+   "v": 278000,
+   "k": "reel"
+  },
+  {
+   "c": "story",
+   "id": "Dfxyzi1OpNo",
+   "t": "Adı bile yoktu… ama bir adamın tek ailesiydi",
+   "v": 2380,
+   "k": "reel"
+  },
+  {
+   "c": "story",
+   "id": "DfcqGoGRtwR",
+   "t": "65.000 kişi ayağa kalktı… sonuncu gelen bir koşucu için",
+   "v": 2809,
+   "k": "reel"
+  },
+  {
+   "c": "story",
+   "id": "Dfb6b7TxoWN",
+   "t": "Babası 4 yıl önce öldü. Bu gece onun numarası aradı",
+   "v": 2266,
+   "k": "reel"
+  },
+  {
+   "c": "story",
+   "id": "DfU1x0tR30l",
+   "t": "Peygamberi hiç görmedi… ama Peygamber onu biliyordu",
+   "v": 20700,
+   "k": "reel"
+  },
+  {
+   "c": "story",
+   "id": "DfSMpK2NbL0",
+   "t": "31 yıl boyunca her cuma iki bilet…",
+   "v": 5864,
+   "k": "reel"
+  },
+  {
+   "c": "story",
+   "id": "DfPqCxatyDd",
+   "t": "Bir zamanlar kışlar başkaydı…",
+   "v": 12900,
+   "k": "reel"
+  },
+  {
+   "c": "story",
+   "id": "DfM_KDqtd1p",
+   "t": "Ona silah doğrultmuşlardı… Bir Türk askeri",
+   "v": 109000,
+   "k": "reel"
+  },
+  {
+   "c": "story",
+   "id": "DfKeY2NttZp",
+   "t": "Bir çocuğa “asla” dedi. Ve 19 yıl boyunca boş bir durakta durdu",
+   "v": 957000,
+   "k": "reel"
+  },
+  {
+   "c": "story",
+   "id": "DfIFMDaRsXz",
+   "t": "72 yaşında okuma yazma öğrendi… dedemin mektuplarını okumak için",
+   "v": 12600,
+   "k": "reel"
+  },
+  {
+   "c": "sorti",
+   "id": "DgfvZFpOpAd",
+   "t": "Bir pilot, kanatlarını takmadan önce bu üç filodan geçer",
+   "v": 0,
+   "k": "reel"
+  },
+  {
+   "c": "sorti",
+   "id": "DgdC1MZOACc",
+   "t": "Kurdeleyi kestik, ilk sorti başladı",
+   "v": 0,
+   "k": "reel"
+  },
+  {
+   "c": "sorti",
+   "id": "Dgal0__DaN-",
+   "t": "İlk Sorti’ye biniş başladı",
+   "v": 0,
+   "k": "post"
+  },
+  {
+   "c": "sorti",
+   "id": "DgSw4myjQAd",
+   "t": "Pilotlar adını böyle söyler",
+   "v": 0,
+   "k": "post"
+  },
+  {
+   "c": "sorti",
+   "id": "DgQURvYGnZy",
+   "t": "Her ay bir kart. Arkasında hikâyesi",
+   "v": 0,
+   "k": "post"
+  },
+  {
+   "c": "sorti",
+   "id": "DgNlVpHNCBx",
+   "t": "Her ay bir uçak. Her ay bir sorti",
+   "v": 0,
+   "k": "reel"
+  },
+  {
+   "c": "sorti",
+   "id": "DgIg0dBjS6c",
+   "t": "İlk sorti kalkışa hazır",
+   "v": 0,
+   "k": "post"
+  }
+ ],
+ "ten": [
+  [
+   "Tip jar",
+   "Workplace hook, 5 s"
+  ],
+  [
+   "Morning coffee",
+   "Confession hook, 10 s"
+  ],
+  [
+   "Walk-in",
+   "Entrance hook, 6 s"
+  ],
+  [
+   "Laundry day",
+   "Relatable hook, 6 s"
+  ],
+  [
+   "Night rain",
+   "Cinematic hook, 6 s"
+  ],
+  [
+   "Phone reveal",
+   "Text-message hook, 6 s"
+  ],
+  [
+   "The stare",
+   "Deadpan hook, 6 s"
+  ],
+  [
+   "Pizza break",
+   "Snack hook, 6 s"
+  ],
+  [
+   "Eyes closed",
+   "Mood hook, 6 s"
+  ],
+  [
+   "Mirror check",
+   "Selfie hook, 6 s"
+  ]
+ ],
+ "prints": [
+  [
+   "r-certified-grumpy-cop-cliptalk",
+   0,
+   "certified grumpy cop cliptalk design"
+  ],
+  [
+   "r-cop-cuties-cute-on-duty",
+   0,
+   "cop cuties cute on duty design"
+  ],
+  [
+   "r-detective-nyla-harper-heart-beat",
+   0,
+   "detective nyla harper heart beat design"
+  ],
+  [
+   "d-1",
+   1,
+   "print design"
+  ],
+  [
+   "r-hellare-we-supposed-to-snuggle",
+   0,
+   "hellare we supposed to snuggle design"
+  ],
+  [
+   "r-interrogation-room-rule1",
+   0,
+   "interrogation room rule1 design"
+  ],
+  [
+   "r-juice-box",
+   0,
+   "juice box design"
+  ],
+  [
+   "d-2",
+   1,
+   "print design"
+  ],
+  [
+   "r-king-of-canines-chew-toys",
+   0,
+   "king of canines chew toys design"
+  ],
+  [
+   "r-mid-wilshire-breakfast-club-tim-bradford",
+   0,
+   "mid wilshire breakfast club tim bradford design"
+  ],
+  [
+   "r-mid-wilshire-tim-test-survivor",
+   0,
+   "mid wilshire tim test survivor design"
+  ],
+  [
+   "d-3",
+   1,
+   "print design"
+  ],
+  [
+   "r-not-now-name-tag",
+   0,
+   "not now name tag design"
+  ],
+  [
+   "r-officer-nolan-hey-kids",
+   0,
+   "officer nolan hey kids design"
+  ],
+  [
+   "r-officially-not-boot-anymore-class-2026",
+   0,
+   "officially not boot anymore class 2026 design"
+  ],
+  [
+   "d-4",
+   1,
+   "print design"
+  ],
+  [
+   "r-patrol-tour-baton-pocket",
+   0,
+   "patrol tour baton pocket design"
+  ],
+  [
+   "r-skip-tracer-bounty-hunter-randy",
+   0,
+   "skip tracer bounty hunter randy design"
+  ],
+  [
+   "r-smitty-4am",
+   0,
+   "smitty 4am design"
+  ],
+  [
+   "d-5",
+   1,
+   "print design"
+  ],
+  [
+   "r-tim-bradford-sit-down-german",
+   0,
+   "tim bradford sit down german design"
+  ],
+  [
+   "r-triple-d-mid-wilshire-glare",
+   0,
+   "triple d mid wilshire glare design"
+  ],
+  [
+   "d-6",
+   1,
+   "print design"
+  ]
+ ],
+ "ig_counted": "2026-12-04"
+}
