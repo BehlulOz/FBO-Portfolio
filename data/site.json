@@ -27,7 +27,7 @@
     ]
    ],
    "yt": "storytim_ai",
-   "ig_followers": 9131
+   "ig_followers": 11400
   },
   {
    "key": "huzur",
@@ -111,7 +111,8 @@
      "https://www.instagram.com/sortikulubu/"
     ]
    ],
-   "yt": null
+   "yt": null,
+   "ig_followers": 301
   },
   {
    "key": "hearth",
@@ -131,94 +132,227 @@
  "ig": [
   {
    "c": "story",
-   "id": "DgaWG6wNINe",
-   "t": "Zengin ağa bedava yemek istedi…",
-   "v": 34500,
+   "id": "Dg2420xRP0O",
+   "t": "Komşular güldü: gelin kızın kolunda tek bilezik yok…",
+   "v": 254000,
    "k": "reel"
   },
   {
    "c": "story",
-   "id": "DgX4upXtz-m",
-   "t": "1931. Vecihi Hürkuş kendi uçağını yaptı ama kendi ülkesinde belge alamadı",
-   "v": 2971,
+   "id": "DgvEYFNuNsh",
+   "t": "Rakibinin katırını sakatlattı… “Vardır bir hayır” dedi, hayatı kurtuldu",
+   "v": 55200,
+   "k": "reel"
+  },
+  {
+   "c": "story",
+   "id": "DgsnhNiOG5T",
+   "t": "Yetim çocuğa “hırsız” dediler… Ama un her şeyi ortaya çıkardı",
+   "v": 119000,
+   "k": "reel"
+  },
+  {
+   "c": "story",
+   "id": "DgiF-wbOXKj",
+   "t": "Kırk yıldır “şaşmaz” denen terazi… Bir yetim hileyi yakaladı",
+   "v": 135000,
+   "k": "reel"
+  },
+  {
+   "c": "story",
+   "id": "DgaWG6wNINe",
+   "t": "Zengin ağa bedava yemek istedi…",
+   "v": 46100,
    "k": "reel"
   },
   {
    "c": "story",
    "id": "DgS4nZhOCnc",
    "t": "Yetim çocuk ilk kazancını dağıttı… Sabah kapıda ne buldu?",
-   "v": 214000,
+   "v": 336000,
    "k": "reel"
   },
   {
    "c": "story",
    "id": "DgIUUPxOR7w",
    "t": "Yetim çocuğa açık kasa bıraktılar… Sabah gördükleri herkesi utandırdı",
-   "v": 278000,
+   "v": 360000,
    "k": "reel"
   },
   {
    "c": "story",
    "id": "Dfxyzi1OpNo",
    "t": "Adı bile yoktu… ama bir adamın tek ailesiydi",
-   "v": 2380,
+   "v": 16000,
    "k": "reel"
   },
   {
    "c": "story",
    "id": "DfcqGoGRtwR",
    "t": "65.000 kişi ayağa kalktı… sonuncu gelen bir koşucu için",
-   "v": 2809,
+   "v": 4542,
    "k": "reel"
   },
   {
    "c": "story",
    "id": "Dfb6b7TxoWN",
    "t": "Babası 4 yıl önce öldü. Bu gece onun numarası aradı",
-   "v": 2266,
+   "v": 3727,
    "k": "reel"
   },
   {
    "c": "story",
    "id": "DfU1x0tR30l",
    "t": "Peygamberi hiç görmedi… ama Peygamber onu biliyordu",
-   "v": 20700,
+   "v": 22600,
    "k": "reel"
   },
   {
    "c": "story",
    "id": "DfSMpK2NbL0",
    "t": "31 yıl boyunca her cuma iki bilet…",
-   "v": 5864,
+   "v": 7066,
    "k": "reel"
   },
   {
    "c": "story",
    "id": "DfPqCxatyDd",
    "t": "Bir zamanlar kışlar başkaydı…",
-   "v": 12900,
+   "v": 14100,
    "k": "reel"
   },
   {
    "c": "story",
    "id": "DfM_KDqtd1p",
    "t": "Ona silah doğrultmuşlardı… Bir Türk askeri",
-   "v": 109000,
+   "v": 153000,
    "k": "reel"
   },
   {
    "c": "story",
    "id": "DfKeY2NttZp",
    "t": "Bir çocuğa “asla” dedi. Ve 19 yıl boyunca boş bir durakta durdu",
-   "v": 957000,
+   "v": 987000,
    "k": "reel"
   },
   {
    "c": "story",
    "id": "DfIFMDaRsXz",
    "t": "72 yaşında okuma yazma öğrendi… dedemin mektuplarını okumak için",
-   "v": 12600,
+   "v": 14000,
    "k": "reel"
+  },
+  {
+   "c": "sorti",
+   "id": "DhIDg3ytshk",
+   "t": "Biz Sorti’yiz: her ay bir hava aracı, bir mektup",
+   "v": 0,
+   "k": "reel"
+  },
+  {
+   "c": "sorti",
+   "id": "DhQlaZutVby",
+   "t": "KIZILELMA, 48 km öteden bir F-16’yı kendi radarıyla buldu",
+   "v": 0,
+   "k": "reel"
+  },
+  {
+   "c": "sorti",
+   "id": "DhPu8r8NMhG",
+   "t": "İstanbul’da Baykar ile",
+   "v": 0,
+   "k": "post"
+  },
+  {
+   "c": "sorti",
+   "id": "DhLb7LntuCI",
+   "t": "F-16’yı hepimiz tanıyoruz ama rakamları pek bilinmiyor",
+   "v": 0,
+   "k": "reel"
+  },
+  {
+   "c": "sorti",
+   "id": "DhK8it2tGYT",
+   "t": "Sorti Radar, 20 Aralık 2026",
+   "v": 0,
+   "k": "post"
+  },
+  {
+   "c": "sorti",
+   "id": "DhGTCarN5Bw",
+   "t": "Bugünkü adıyla Personel Kurtarma: bir düzeltme",
+   "v": 0,
+   "k": "reel"
+  },
+  {
+   "c": "sorti",
+   "id": "DhFhAIBNSta",
+   "t": "Türk F-16’ları Romanya’da",
+   "v": 0,
+   "k": "post"
+  },
+  {
+   "c": "sorti",
+   "id": "Dg-nfuaNBxv",
+   "t": "9G’de pilotun başı 45 kilo",
+   "v": 0,
+   "k": "reel"
+  },
+  {
+   "c": "sorti",
+   "id": "Dg5RRNKDSOy",
+   "t": "Hürkuş hakkında 5 bilgi",
+   "v": 0,
+   "k": "post"
+  },
+  {
+   "c": "sorti",
+   "id": "Dg20m1JNnmF",
+   "t": "Geriye döndü, hedefi vurdu: TOLUN F",
+   "v": 0,
+   "k": "post"
+  },
+  {
+   "c": "sorti",
+   "id": "DgzGk82t639",
+   "t": "Barut kokar papatyam",
+   "v": 0,
+   "k": "reel"
+  },
+  {
+   "c": "sorti",
+   "id": "DgvIlvOtacy",
+   "t": "ANKA’lar Endonezya’da",
+   "v": 0,
+   "k": "post"
+  },
+  {
+   "c": "sorti",
+   "id": "Dgsl5VCOlJH",
+   "t": "Bir Sorti zarfı nasıl hazırlanır",
+   "v": 0,
+   "k": "reel"
+  },
+  {
+   "c": "sorti",
+   "id": "DgqQpbzuBjo",
+   "t": "Sorti Radar, 7 Aralık 2026",
+   "v": 0,
+   "k": "post"
+  },
+  {
+   "c": "sorti",
+   "id": "DgnOnodOV5z",
+   "t": "2026, Çiğli",
+   "v": 0,
+   "k": "reel"
+  },
+  {
+   "c": "sorti",
+   "id": "Dgkz276jRXv",
+   "t": "Ocak zarfının içinden: 3 ayraç, 3 hikâye",
+   "v": 0,
+   "k": "post"
   },
   {
    "c": "sorti",
@@ -240,6 +374,13 @@
    "t": "İlk Sorti’ye biniş başladı",
    "v": 0,
    "k": "post"
+  },
+  {
+   "c": "sorti",
+   "id": "DgX4upXtz-m",
+   "t": "1931. Vecihi Hürkuş kendi uçağını yaptı ama kendi ülkesinde belge alamadı",
+   "v": 7014,
+   "k": "reel"
   },
   {
    "c": "sorti",
@@ -429,5 +570,5 @@
    "print design"
   ]
  ],
- "ig_counted": "2026-12-04"
+ "ig_counted": "2026-12-22"
 }

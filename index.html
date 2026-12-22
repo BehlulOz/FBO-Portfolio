@@ -3,495 +3,527 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Behlul Ozkul</title>
-<meta name="description" content="Behlul Ozkul makes AI films, live games and video ads. 8 channels, 200 published videos, 1.6M+ views.">
+<title>Behlul Ozkul · AI films, live games and video ads</title>
+<meta name="description" content="Behlul Ozkul makes AI films, live chat games and video ads. 8 channels, 221 published videos, 4.3M+ views.">
 <meta property="og:title" content="Behlul Ozkul · AI films, live games and video ads">
-<meta property="og:description" content="8 channels, 200 published videos, 1.6M+ views. Browse all of it.">
+<meta property="og:description" content="8 channels, 221 published videos, 4.3M+ views.">
 <meta property="og:image" content="https://behluloz.github.io/FBO-Portfolio/media/og.jpg">
 <meta property="og:url" content="https://behluloz.github.io/FBO-Portfolio/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="theme-color" content="#0c1222">
+<meta name="theme-color" content="#f3f3e9">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@500;700&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
 <style>
-/* Concept: a channel guide for a one-person studio. Night-blue ground, paper-white type, lantern yellow for the one thing to press, red only for "live".
-   Layout: left-aligned, 1180px column; a full-bleed moving wall of real thumbnails is the single loud element, everything else is rows and grids. */
+/* Paper, ink and one red. Huge condensed headlines, a handwritten line, mono labels.
+   Layout: 1320px column, left aligned; case files alternate image and text. */
 :root{
-  --ink:#0c1222; --ink-2:#121a30; --ink-3:#19233f; --line:#27324f; --line-2:#36446b;
-  --paper:#f3eee4; --dim:#a3acc2; --faint:#73809f;
-  --lantern:#f6b93b; --lantern-ink:#241800; --live:#ff5d52;
-  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
-  --body:"Hanken Grotesk",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
-  color-scheme:dark;
+  --paper:#f3f3e9; --paper-2:#e9e8dc; --ink:#1c1b1a; --ink-2:#4a4743; --mute:#7a766e; --rule:#1c1b1a;
+  --red:#e5352b; --red-ink:#fff;
+  --display:"Anton",Impact,"Arial Narrow",sans-serif;
+  --hand:"Caveat","Comic Sans MS",cursive;
+  --body:"Geist","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --mono:"Geist Mono","SF Mono",Menlo,monospace;
+  color-scheme:light;
   padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;overflow-x:clip;scroll-padding-top:76px}
-body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--body);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;overflow-x:clip;scroll-padding-top:70px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
 [hidden]{display:none!important}
 a{color:inherit}
 p{margin:0}
-h1,h2,h3{font-family:var(--display);margin:0;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
-h2{font-size:clamp(30px,4.2vw,52px);font-weight:800}
-h3{font-size:21px;font-weight:700;letter-spacing:-.01em}
-.wrap{max-width:1180px;margin:0 auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
-.dim{color:var(--dim)}
-.num{font-variant-numeric:tabular-nums}
-:focus-visible{outline:2px solid var(--lantern);outline-offset:3px;border-radius:6px}
-.band{padding-block:96px;border-top:1px solid var(--line)}
-.intro{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:end;margin-bottom:44px}
-.intro p{max-width:54ch;color:var(--dim)}
+h1,h2,h3{margin:0;font-family:var(--display);font-weight:400;line-height:.92;text-transform:uppercase;letter-spacing:0;text-wrap:balance}
+.wrap{max-width:1320px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.red{color:var(--red)}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.band{padding-block:120px}
 
-/* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 15px var(--body);padding:12px 20px;border-radius:999px;border:1px solid var(--line-2);background:transparent;color:var(--paper);text-decoration:none;cursor:pointer}
-.btn:hover{border-color:var(--paper)}
-.btn.go{background:var(--lantern);border-color:var(--lantern);color:var(--lantern-ink)}
-.btn.go:hover{filter:brightness(1.07)}
-.btn.sm{padding:8px 14px;font-size:14px}
+/* buttons: grey slab with an ink arrow, red mono text */
+.btn{display:inline-flex;align-items:center;gap:12px;font:500 13px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--red);background:var(--paper-2);border:0;border-radius:4px;padding:12px 18px;text-decoration:none;cursor:pointer}
+.btn svg{width:20px;height:14px;flex:0 0 auto;color:var(--ink);transition:transform .2s}
+.btn:hover svg{transform:translateX(4px)}
+.btn.ink{background:var(--paper);color:var(--ink)}
+.btn.line{background:transparent;border:1px solid currentColor}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.btn.ghost:hover{background:var(--paper-2)}
 
-/* nav */
-.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--ink) 86%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:62px}
-.brand{font:800 19px var(--display);text-decoration:none;letter-spacing:-.02em}
-.nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:0}
-.nav ul a{text-decoration:none;font-size:15px;color:var(--dim);padding:7px 12px;border-radius:999px}
-.nav ul a:hover{color:var(--paper);background:var(--ink-3)}
+/* ticker */
+.ticker{background:var(--ink);color:var(--paper);overflow:hidden;white-space:nowrap;font:500 11.5px var(--mono);letter-spacing:.06em;text-transform:uppercase;height:30px;display:flex;align-items:center}
+.ticker .run{display:inline-flex;gap:18px;padding-right:18px;animation:tick 60s linear infinite}
+.ticker i{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--red);vertical-align:1px;margin-right:18px}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* header */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid rgba(28,27,26,.12)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:58px;gap:16px}
+.logo{font:700 30px/1 var(--hand);color:var(--red);text-decoration:none;letter-spacing:-.01em}
+.note{font:400 12px var(--mono);color:var(--ink-2);display:flex;align-items:center;gap:8px}
+.note b{width:7px;height:7px;border-radius:50%;background:var(--red);animation:blink 2.4s ease-in-out infinite}
+@keyframes blink{50%{opacity:.25}}
+.menu-btn{width:40px;height:40px;border:0;background:transparent;cursor:pointer;display:grid;grid-template-columns:repeat(3,8px);gap:4px;place-content:center;padding:0}
+.menu-btn span{width:8px;height:8px;background:var(--red);border-radius:1px;transition:transform .25s}
+.menu-btn[aria-expanded="true"] span:nth-child(odd){transform:scale(.4)}
+.menu{position:fixed;inset:88px max(20px,env(safe-area-inset-right,0px)) auto auto;z-index:40;background:var(--ink);color:var(--paper);border-radius:6px;padding:18px 22px;min-width:240px;box-shadow:0 24px 60px rgba(28,27,26,.25)}
+.menu a{display:flex;justify-content:space-between;gap:24px;font:400 30px/1.15 var(--display);text-transform:uppercase;text-decoration:none;padding:4px 0}
+.menu a span{font:500 11px var(--mono);color:var(--red);align-self:center}
+.menu a:hover{color:var(--red)}
 
 /* hero */
-.hero{padding-block:84px 44px}
-.hero h1{font-size:clamp(44px,8.2vw,112px);font-weight:800;letter-spacing:-.045em;line-height:.94;max-width:13ch}
-.hero .sub{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:end;margin-top:34px}
-.hero .sub p{font-size:20px;color:var(--dim);max-width:46ch}
-.hero .sub p b{color:var(--paper);font-weight:600}
-.hero .cta{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
-.wall{overflow:hidden;padding-block:8px 0;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
-.wall .track{display:flex;gap:14px;width:max-content;animation:slide 90s linear infinite}
-.wall:hover .track{animation-play-state:paused}
-@keyframes slide{to{transform:translateX(-50%)}}
-.wall a{position:relative;flex:0 0 auto;width:188px;aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:var(--ink-3);text-decoration:none}
-.wall a:nth-child(even){margin-top:34px}
-.wall img{width:100%;height:100%;object-fit:cover}
-.wall .v{position:absolute;left:10px;bottom:10px;font:700 14px var(--body);background:rgba(8,12,24,.78);padding:4px 9px;border-radius:999px}
-.tally{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:56px;border-top:1px solid var(--line)}
-.tally div{padding:22px 20px 0 0}
-.tally b{display:block;font:800 clamp(30px,4vw,46px)/1 var(--display);letter-spacing:-.03em}
-.tally span{color:var(--dim);font-size:15px}
-.asof{margin-top:18px;font-size:13.5px;color:var(--faint)}
+.hero{padding-block:28px 40px;text-align:center;overflow:hidden}
+.hero h1{font-size:clamp(50px,13.4vw,206px);line-height:.88;letter-spacing:-.005em;white-space:nowrap}
+.hero .mid{display:grid;grid-template-columns:1fr minmax(240px,440px) 1fr;align-items:center;gap:28px;margin:-1.4vw 0 -2.6vw;position:relative;z-index:1}
+.hero .mid p{font:400 12px/1.6 var(--mono);text-transform:uppercase;letter-spacing:.05em;color:var(--ink-2)}
+.hero .mid p:first-child{text-align:right;align-self:start;margin-top:16%}
+.hero .mid p:last-child{text-align:left;align-self:end;margin-bottom:16%}
+.hero .mid p b{color:var(--ink);font-weight:500}
+.portrait{width:100%;height:auto;aspect-ratio:1;object-fit:contain}
+.hero h1.second{position:relative;z-index:3}
+.quote{font:500 clamp(34px,4.6vw,66px)/1.12 var(--hand);color:var(--red);text-align:center;max-width:18em;margin:110px auto 0;text-wrap:balance}
 
-/* channel guide */
-.guide{border-top:1px solid var(--line)}
-.ch{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1.2fr);gap:36px;padding:30px 0;border-bottom:1px solid var(--line);align-items:center}
-.ch .who{display:grid;grid-template-columns:72px 1fr;gap:18px;align-items:start}
-.ch .av{width:72px;height:72px;border-radius:50%;object-fit:cover;background:var(--ink-3)}
-.ch .av.svg{display:grid;place-items:center;background:#1b2a4a;color:var(--paper)}
-.ch h3{font-size:26px}
-.ch .what{color:var(--dim);font-size:15.5px;margin-top:6px;max-width:48ch}
-.ch .facts{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:14.5px}
-.ch .facts b{font-weight:700}
-.ch .facts span{color:var(--dim)}
-.ch .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.ch .top{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
-.ch .top.wide4{grid-template-columns:repeat(2,1fr)}
-.tile{position:relative;display:block;border-radius:12px;overflow:hidden;background:var(--ink-3);text-decoration:none;border:0;padding:0;cursor:pointer;color:inherit;font:inherit;text-align:left;width:100%}
-.tile img{width:100%;height:100%;object-fit:cover}
-.tile.tall{aspect-ratio:9/16}
-.tile.flat{aspect-ratio:16/9}
-.tile.post{aspect-ratio:4/5}
-.tile .v{position:absolute;left:8px;bottom:8px;font:700 12.5px var(--body);background:rgba(8,12,24,.8);padding:3px 8px;border-radius:999px}
-.tile .live{position:absolute;left:8px;top:8px;font:700 11.5px var(--body);background:var(--live);color:#fff;padding:2px 7px;border-radius:5px}
-.tile:hover img{transform:scale(1.04)}
-.tile img{transition:transform .35s}
+/* doesn't stop at the screen */
+.scope{display:grid;grid-template-columns:1fr 1.15fr;gap:48px;align-items:start}
+.scope .say{text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:22px;position:sticky;top:110px}
+.scope h2{font-size:clamp(48px,6.2vw,92px);color:var(--red)}
+.scope .say p{max-width:46ch;color:var(--ink-2)}
+.outline{list-style:none;margin:0;padding:0}
+.outline li{font:400 clamp(44px,6.6vw,96px)/1.04 var(--display);text-transform:uppercase;color:transparent;-webkit-text-stroke:1.2px var(--ink);transition:color .25s,-webkit-text-stroke-color .25s;cursor:default}
+.outline li:hover{color:var(--red);-webkit-text-stroke-color:var(--red)}
+@supports not (-webkit-text-stroke:1px black){.outline li{color:var(--ink)}}
+
+/* case files */
+.proud{font-size:clamp(52px,7vw,104px);color:var(--red);text-align:center;margin-bottom:96px}
+.case{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center;margin-bottom:140px}
+.case.flip{grid-template-columns:1fr 1.25fr}
+.case.flip .media{order:2}
+.case .txt{max-width:440px}
+.case h3{font-size:clamp(36px,3.8vw,54px);line-height:1;color:var(--red)}
+.case .no{margin-top:10px;color:var(--mute)}
+.case .no b{color:var(--red);font-weight:500;margin-right:6px}
+.case .lbl{margin-top:22px;color:var(--red)}
+.case .txt p{margin-top:6px;font-size:16.5px}
+.case .stats{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:18px;font:500 12px var(--mono);text-transform:uppercase;letter-spacing:.05em}
+.case .stats span{border-top:1px solid var(--ink);padding-top:6px}
+.case .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.media{position:relative;min-width:0}
+.media img,.media video{width:100%;border-radius:2px;background:var(--paper-2)}
+.fan{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:end}
+.fan a{display:block;position:relative;text-decoration:none}
+.fan a:nth-child(2){transform:translateY(-36px)}
+.fan img{aspect-ratio:9/16;object-fit:cover}
+.fan .v{position:absolute;left:8px;bottom:8px;font:500 11px var(--mono);background:var(--paper);color:var(--ink);padding:3px 7px;border-radius:2px}
+.duo{display:grid;grid-template-columns:1.7fr 1fr;gap:14px;align-items:end}
+.duo img.flat{aspect-ratio:16/9;object-fit:cover}
+.duo img.tall{aspect-ratio:9/16;object-fit:cover}
+.phone{max-width:300px;margin:0 auto;border:10px solid var(--ink);border-radius:30px;overflow:hidden;background:var(--ink)}
+.phone video{aspect-ratio:9/16;object-fit:cover;border-radius:20px;display:block}
+.phones{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:center}
+.phones .phone{border-width:7px;border-radius:22px}
+.phones .phone:nth-child(2){transform:scale(1.08)}
+.shot{aspect-ratio:16/10;object-fit:cover;object-position:top;border:1px solid rgba(28,27,26,.15)}
+.shop{display:grid;grid-template-columns:1.3fr 1fr;gap:14px}
+.shop .big{grid-row:span 2;aspect-ratio:1;object-fit:cover;height:100%}
+.shop .pr{aspect-ratio:1;object-fit:contain;background:var(--paper-2);padding:12px}
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.posts img{aspect-ratio:4/5;object-fit:cover}
+.also{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;border-top:1px solid var(--rule);padding-top:28px}
+.also article{display:grid;grid-template-columns:200px 1fr;gap:20px;align-items:start}
+.also img{aspect-ratio:16/10;object-fit:cover;object-position:top;border:1px solid rgba(28,27,26,.15)}
+.also h3{font-size:30px}
+.also p{font-size:15px;color:var(--ink-2);margin-top:6px}
+.also .mono{color:var(--red);margin-bottom:6px}
 
 /* library */
-.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
-.chip{font:600 14.5px var(--body);padding:8px 14px;border-radius:999px;border:1px solid var(--line-2);background:transparent;color:var(--dim);cursor:pointer}
-.chip:hover{color:var(--paper)}
-.chip[aria-pressed="true"]{background:var(--paper);border-color:var(--paper);color:var(--ink)}
-.chip i{font-style:normal;opacity:.6;margin-left:6px;font-variant-numeric:tabular-nums}
-.libbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:22px 0 14px}
-.libbar h3{font-size:19px}
-.libbar select{font:500 14.5px var(--body);background:var(--ink-2);color:var(--paper);border:1px solid var(--line-2);border-radius:999px;padding:8px 12px}
-.grid-tall{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
-.grid-flat{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.lib-head{display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap;margin-bottom:34px}
+.lib-head h2{font-size:clamp(52px,7vw,104px)}
+.lib-head p{max-width:44ch;color:var(--ink-2)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.chip{font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;padding:7px 12px;border-radius:999px;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.chip i{font-style:normal;color:var(--mute);margin-left:6px}
+.chip:hover{background:var(--paper-2)}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.chip[aria-pressed="true"] i{color:var(--red)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-top:1px solid var(--rule);padding-top:14px;margin:30px 0 16px}
+.bar h3{font-size:30px}
+.bar select{font:500 12px var(--mono);text-transform:uppercase;letter-spacing:.05em;background:var(--paper);color:var(--ink);border:1px solid var(--ink);border-radius:999px;padding:7px 12px}
+.grid-tall{display:grid;grid-template-columns:repeat(6,1fr);gap:14px 12px}
+.grid-flat{display:grid;grid-template-columns:repeat(4,1fr);gap:14px 12px}
 .card{min-width:0}
-.card .cap{font-size:13.5px;line-height:1.35;margin-top:8px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.card .by{font-size:12.5px;color:var(--faint);margin-top:3px}
-.more{display:flex;justify-content:center;margin-top:22px}
-.empty{color:var(--dim);padding:20px 0}
+.tile{position:relative;display:block;width:100%;padding:0;border:0;background:var(--paper-2);cursor:pointer;overflow:hidden;border-radius:2px;text-decoration:none;color:inherit}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.tile:hover img{transform:scale(1.04)}
+.tile.tall{aspect-ratio:9/16}.tile.flat{aspect-ratio:16/9}.tile.post{aspect-ratio:4/5}
+.tile .v{position:absolute;left:6px;bottom:6px;font:500 10.5px var(--mono);background:var(--paper);color:var(--ink);padding:2px 6px;border-radius:2px}
+.tile .live{position:absolute;left:6px;top:6px;font:500 10.5px var(--mono);text-transform:uppercase;background:var(--red);color:#fff;padding:2px 6px;border-radius:2px}
+.card .cap{font-size:13px;line-height:1.35;margin-top:8px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .by{font:400 10.5px var(--mono);text-transform:uppercase;letter-spacing:.05em;color:var(--mute);margin-top:4px}
+.more{display:flex;justify-content:center;margin-top:24px}
 
 /* player */
-dialog{border:0;padding:0;background:transparent;max-width:min(96vw,1000px);width:100%;color:var(--paper)}
-dialog::backdrop{background:rgba(5,8,16,.86)}
-.player{background:var(--ink-2);border:1px solid var(--line-2);border-radius:18px;overflow:hidden}
-.player .frame{background:#000;display:grid;place-items:center}
-.player iframe{display:block;border:0;width:100%;aspect-ratio:16/9;max-height:76vh}
+dialog{border:0;padding:0;background:transparent;max-width:min(96vw,1000px);width:100%}
+dialog::backdrop{background:rgba(28,27,26,.88)}
+.player{background:var(--paper);border-radius:4px;overflow:hidden}
+.player iframe{display:block;border:0;width:100%;aspect-ratio:16/9;max-height:78vh;background:#000}
 .player.tallp{max-width:420px;margin:0 auto}
 .player.tallp iframe{aspect-ratio:9/16}
-.player .bar{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:12px 16px}
-.player .bar p{font-size:14.5px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.player .bar div{display:flex;gap:8px;flex:0 0 auto}
+.player .pbar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 12px}
+.player .pbar p{font-size:14px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.player .pbar div{display:flex;gap:8px;flex:0 0 auto}
 
-/* ads */
-.reels{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.reel{margin:0;min-width:0}
-.reel video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#000;border-radius:16px}
-.reel figcaption{padding-top:10px;font-size:14.5px}
-.reel figcaption span{display:block;color:var(--dim);font-size:13.5px}
-.reels.ten{grid-template-columns:repeat(5,1fr);gap:12px;margin-top:14px}
-.pair{display:grid;grid-template-columns:1.5fr 1fr;gap:14px;margin-top:14px;align-items:start}
-.pair figure{margin:0}
-.pair video{display:block;width:100%;border-radius:16px;background:#000}
-.pair .land video{aspect-ratio:16/9}
-.pair .port{display:grid;grid-template-columns:150px 1fr;gap:16px;align-items:center}
-.pair .port video{aspect-ratio:9/16;object-fit:cover}
-.pair figcaption{font-size:14.5px;padding-top:10px}
-.pair figcaption span{display:block;color:var(--dim);font-size:13.5px}
-.subhead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin:56px 0 4px}
-.subhead p{color:var(--dim);max-width:56ch;font-size:15.5px}
-.offer{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
-.pk{border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:12px;background:var(--ink-2)}
-.pk.pick{border-color:var(--lantern)}
-.pk .name{color:var(--dim);font-size:14.5px}
-.pk .name em{font-style:normal;color:var(--lantern);margin-left:8px}
-.pk h3{font-size:26px}
-.pk ul{list-style:none;margin:0;padding:12px 0 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:7px;font-size:15px;color:var(--dim)}
-.pk .btn{margin-top:auto}
-.steps{list-style:none;counter-reset:s;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:0;border:1px solid var(--line);border-radius:18px;overflow:hidden}
-.steps li{counter-increment:s;padding:20px;border-right:1px solid var(--line);font-size:14.5px;color:var(--dim)}
-.steps li:last-child{border-right:0}
-.steps li::before{content:counter(s);display:block;font:800 22px var(--display);color:var(--lantern);margin-bottom:8px}
-.steps b{display:block;color:var(--paper);font-weight:600;font-size:16px;margin-bottom:3px}
+/* hooks + packages */
+.hooks{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.hooks figure{margin:0}
+.hooks video{width:100%;aspect-ratio:9/16;object-fit:cover;background:var(--ink);border-radius:2px}
+.hooks figcaption{margin-top:8px;font-size:14px}
+.hooks figcaption span{display:block;font:400 10.5px var(--mono);text-transform:uppercase;letter-spacing:.05em;color:var(--mute)}
+.packs{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--rule);margin-top:60px}
+.pack{padding:26px 26px 30px 0;display:flex;flex-direction:column;gap:12px}
+.pack+.pack{padding-left:26px;border-left:1px solid var(--rule)}
+.pack h3{font-size:44px}
+.pack .mono{color:var(--mute)}
+.pack.pick .mono{color:var(--red)}
+.pack ul{margin:0;padding-left:18px;color:var(--ink-2)}
+.pack .btn{align-self:flex-start;margin-top:auto}
 
-/* visuals */
-.scenes{display:grid;grid-template-columns:repeat(5,1fr);grid-auto-flow:dense;gap:12px}
-.scenes img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px}
-.scenes .big{grid-column:span 2;grid-row:span 2}
-.scenes .big img{height:100%}
-.prints{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:14px}
-.prints figure{margin:0;border-radius:12px;padding:12px;background:#080b15;border:1px solid var(--line)}
-.prints figure.lt{background:#f1ede4;border-color:#f1ede4}
-.prints img{width:100%;height:150px;object-fit:contain}
-.prints figure:first-child{grid-column:span 2}
+/* faq */
+.ask{display:grid;grid-template-columns:.8fr 1fr 1fr;gap:28px 48px}
+.ask h2{font-size:clamp(52px,6.4vw,96px);color:var(--red);grid-row:span 3}
+.ask article .mono{color:var(--red)}
+.ask h3{font-size:clamp(28px,2.6vw,38px);margin:4px 0 10px}
+.ask article p{color:var(--ink-2);font-size:15.5px;max-width:46ch}
 
-/* apps */
-.apps{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
-.app{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--ink-2);display:flex;flex-direction:column}
-.app .shot{aspect-ratio:16/9;overflow:hidden;background:var(--ink-3);border-bottom:1px solid var(--line)}
-.app .shot img{width:100%;height:100%;object-fit:cover;object-position:top}
-.app .txt{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
-.app .state{font-size:13.5px;color:var(--dim)}
-.app .state.on{color:var(--lantern)}
-.app p{color:var(--dim);font-size:15.5px}
-.app .stack{font-size:13.5px;color:var(--faint)}
-.app .btn{align-self:flex-start;margin-top:auto}
+/* process */
+.proc h2{font-size:clamp(46px,6vw,88px);color:var(--red);max-width:16em}
+.step{border-top:1px solid var(--rule);padding:22px 0 54px;display:grid;grid-template-columns:1fr 320px;gap:40px;align-items:start}
+.step:first-of-type{margin-top:12px}
+.step .n{display:flex;align-items:baseline;gap:14px}
+.step .n b{font:400 clamp(48px,5vw,72px)/.9 var(--display);color:var(--red);font-weight:400}
+.step h3{font-size:clamp(30px,3vw,42px)}
+.step p{margin-top:10px;max-width:52ch;color:var(--ink-2)}
+.tag{display:inline-block;margin-top:14px;font:500 11px var(--mono);text-transform:uppercase;letter-spacing:.05em;border:1px solid var(--ink);border-radius:999px;padding:4px 10px}
+.step svg{width:100%;height:auto;color:var(--ink)}
 
-/* about */
-.about{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:start}
-.about h2{margin-bottom:22px}
-.about .txt p{color:var(--dim);max-width:60ch;font-size:18px}
-.about .txt p+p{margin-top:14px}
-.about .txt b{color:var(--paper);font-weight:600}
-.cv{border-top:1px solid var(--line)}
-.cv div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15.5px}
-.cv span{color:var(--dim)}
-.cv b{font-weight:600;text-align:right}
+/* drawers */
+.drawers h2{font-size:clamp(46px,6vw,88px);color:var(--red);margin-bottom:28px}
+.drawer{border-top:1px solid var(--rule)}
+.drawer:last-child{border-bottom:1px solid var(--rule)}
+.drawer summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:60px 1fr auto 26px;align-items:center;gap:12px;padding:18px 0}
+.drawer summary::-webkit-details-marker{display:none}
+.drawer summary .mono{color:var(--red)}
+.drawer summary h3{font-size:clamp(30px,3.4vw,46px)}
+.drawer summary .cnt{color:var(--mute)}
+.drawer summary::after{content:"";width:18px;height:2px;background:var(--red);justify-self:end;transition:transform .2s}
+.drawer:not([open]) summary::after{box-shadow:none;background:linear-gradient(var(--red),var(--red)) center/2px 18px no-repeat,linear-gradient(var(--red),var(--red)) center/18px 2px no-repeat;height:18px}
+.drawer .tags{display:flex;flex-wrap:wrap;gap:8px;padding:0 0 24px 72px}
+.drawer .tags span{font:500 11.5px var(--mono);text-transform:uppercase;letter-spacing:.05em;border:1px solid var(--ink);border-radius:999px;padding:5px 11px}
 
-.faq{border-top:1px solid var(--line);margin-top:18px}
-.faq details{border-bottom:1px solid var(--line)}
-.faq summary{cursor:pointer;list-style:none;padding:16px 0;font-weight:600;display:flex;justify-content:space-between;gap:16px}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";color:var(--faint);font-size:20px;line-height:1}
-.faq details[open] summary::after{content:"–"}
-.faq details p{padding:0 0 16px;color:var(--dim);max-width:68ch;font-size:15.5px}
+/* closing */
+.end{background:var(--ink);color:var(--paper);border-radius:2px;padding:64px 56px 56px;position:relative;overflow:hidden;
+  background-image:radial-gradient(rgba(243,243,233,.09) 1px,transparent 1.2px);background-size:18px 18px;background-position:right top}
+.end::before{content:"";position:absolute;left:56px;top:0;width:48px;height:4px;background:var(--red)}
+.end .avail{display:inline-flex;align-items:center;gap:10px;font:500 11.5px var(--mono);text-transform:uppercase;letter-spacing:.06em;border:1px solid rgba(243,243,233,.3);padding:6px 12px}
+.end .avail b{width:7px;height:7px;background:var(--red)}
+.end h2{font-size:clamp(52px,8vw,124px);margin-top:28px}
+.end h2 span{display:block;color:var(--red);text-align:right}
+.end .row{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;border-top:1px solid rgba(243,243,233,.2);margin-top:34px;padding-top:28px}
+.end .row p{max-width:36ch;font-size:17px;color:#d7d5ca}
+.end .row div{display:flex;gap:10px;flex-wrap:wrap}
+.end .btn.line{color:var(--paper)}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-block:34px 44px}
+footer p{font:400 11.5px var(--mono);color:var(--mute);text-transform:uppercase;letter-spacing:.04em;max-width:70ch}
 
-.close{background:var(--lantern);color:var(--lantern-ink);border-radius:28px;padding:56px;display:grid;grid-template-columns:1.3fr auto;gap:32px;align-items:center}
-.close h2{font-size:clamp(32px,5vw,60px)}
-.close p{margin-top:12px;max-width:48ch;font-size:18px}
-.close .btn{background:var(--ink);border-color:var(--ink);color:var(--paper);font-size:16px;padding:15px 26px}
-footer{padding-block:34px 48px;color:var(--faint);font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-
-@media (max-width:980px){
-  .intro,.hero .sub,.about,.pair,.close{grid-template-columns:1fr}
-  .hero .cta{justify-content:flex-start}
-  .ch{grid-template-columns:1fr;gap:20px}
-  .tally{grid-template-columns:1fr 1fr}
+@media (max-width:1000px){
+  .band{padding-block:84px}
+  .scope,.case,.case.flip,.also,.ask{grid-template-columns:1fr}
+  .scope .say{position:static;text-align:left;align-items:flex-start}
+  .case.flip .media{order:0}
+  .case{margin-bottom:96px;gap:30px}
   .grid-tall{grid-template-columns:repeat(4,1fr)}
   .grid-flat{grid-template-columns:repeat(2,1fr)}
-  .reels{grid-template-columns:1fr 1fr}
-  .reels.ten{grid-template-columns:repeat(3,1fr)}
-  .offer,.apps{grid-template-columns:1fr}
-  .steps{grid-template-columns:1fr}
-  .steps li{border-right:0;border-bottom:1px solid var(--line)}
-  .steps li:last-child{border-bottom:0}
-  .scenes{grid-template-columns:repeat(3,1fr)}
-  .prints{grid-template-columns:repeat(4,1fr)}
-  .nav ul{display:none}
-  .close{padding:36px}
+  .hooks{grid-template-columns:repeat(3,1fr)}
+  .packs{grid-template-columns:1fr}
+  .pack+.pack{padding-left:0;border-left:0;border-top:1px solid var(--rule)}
+  .step{grid-template-columns:1fr}
+  .step svg{max-width:340px}
+  .ask h2{grid-row:auto}
+  .note{display:none}
 }
-@media (max-width:560px){
-  body{font-size:16px}
-  .band{padding-block:64px}
-  .hero{padding-block:52px 32px}
-  .wall a{width:132px}
+@media (max-width:620px){
+  .hero .mid{grid-template-columns:1fr;margin:14px 0 10px;gap:14px}
+  .hero .mid p:first-child,.hero .mid p:last-child{text-align:center;margin:0}
+  .hero .mid p:first-child{order:2}.hero .mid p:last-child{order:3}
+  .portrait{max-width:280px;margin:0 auto}
+  .quote{margin-top:70px}
   .grid-tall{grid-template-columns:repeat(2,1fr)}
   .grid-flat{grid-template-columns:1fr}
-  .ch .who{grid-template-columns:56px 1fr;gap:14px}
-  .ch .av{width:56px;height:56px}
-  .reels.ten{grid-template-columns:1fr 1fr}
-  .scenes{grid-template-columns:1fr 1fr}
-  .prints{grid-template-columns:repeat(3,1fr)}
-  .prints img{height:96px}
-  .pair .port{grid-template-columns:110px 1fr}
-  .close{padding:26px;border-radius:20px}
+  .hooks{grid-template-columns:repeat(2,1fr)}
+  .also article{grid-template-columns:1fr}
+  .drawer summary{grid-template-columns:36px 1fr 26px}
+  .drawer summary .cnt{display:none}
+  .drawer .tags{padding-left:0}
+  .end{padding:48px 24px 34px}
+  .end::before{left:24px}
+  .phones{grid-template-columns:1fr 1fr}
+  .phones .phone:nth-child(3){display:none}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .wall{overflow-x:auto}.wall .track{animation:none}
-  .tile img{transition:none}
+  .ticker .run,.note b{animation:none}
+  .tile img,.btn svg,.outline li{transition:none}
 }
 </style>
 </head>
 <body>
 
-<div class="nav"><div class="wrap">
-  <a class="brand" href="#top">Behlul Ozkul</a>
-  <ul>
-    <li><a href="#channels">Channels</a></li>
-    <li><a href="#library">Library</a></li>
-    <li><a href="#ads">Video ads</a></li>
-    <li><a href="#design">Design</a></li>
-    <li><a href="#apps">Apps</a></li>
-    <li><a href="#about">About</a></li>
+<div class="ticker" aria-hidden="true"><div class="run" id="ticker"></div></div>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Behlul Ozkul, home">Behlul</a>
+  <p class="note"><b></b>a new story goes out every night. feel free to explore.</p>
+  <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></button>
+</div></header>
+<nav class="menu" id="menu" hidden aria-label="Sections">
+  <a href="#work">Work <span>01</span></a>
+  <a href="#library">Library <span>02</span></a>
+  <a href="#ads">Video ads <span>03</span></a>
+  <a href="#ask">Questions <span>04</span></a>
+  <a href="#process">Process <span>05</span></a>
+  <a href="#hire">Hire me <span>06</span></a>
+</nav>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+  <h1>Hello frame,</h1>
+  <div class="mid">
+    <p>An AI filmmaker,<br>full-stack developer,</p>
+    <img class="portrait" src="media/behlul-sketch.webp" alt="Pencil sketch of Behlul Ozkul in a jacket and red turtleneck" width="900" height="900">
+    <p>and e-commerce seller with<br><b>8 channels</b> and <b>4.3M+ views.</b></p>
+  </div>
+  <h1 class="second">Meet <span class="red">Behlul</span></h1>
+  <p class="quote">“I write the story, direct the frames and, sometimes, build the game.”</p>
+</div></section>
+
+<section class="band"><div class="wrap scope">
+  <div class="say">
+    <h2>My work doesn’t stop at the screen.</h2>
+    <p>I make story films, animated series and live games, then the ads and product photos that sell. Every channel and shop on this page is mine, from the first line of the script to the published video and the code behind it.</p>
+    <a class="btn" href="#work"><svg viewBox="0 0 20 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 7h18M12 1l6 6-6 6"/></svg>See the work</a>
+  </div>
+  <ul class="outline">
+    <li>AI short films</li><li>Animated series</li><li>Live chat games</li><li>AI video ads</li><li>Product photos</li><li>Print design</li><li>Web apps</li><li>AI workflows</li>
   </ul>
-  <a class="btn go sm" href="https://www.fiverr.com/behlulozk" target="_blank" rel="noopener">Hire me on Fiverr</a>
-</div></div>
+</div></section>
 
-<header class="hero" id="top">
-  <div class="wrap">
-    <h1>Films, live games and ads, made with AI.</h1>
-    <div class="sub">
-      <p>I'm Behlul. I write, produce and publish everything on this page myself: <b>8 channels</b>, <b>200 videos</b> and the apps behind them. Scroll the wall, or open the full library.</p>
-      <div class="cta">
-        <a class="btn go" href="#library">Browse the library</a>
-        <a class="btn" href="#ads">Video ads for your shop</a>
-      </div>
-    </div>
+<section class="band" id="work" style="padding-top:40px"><div class="wrap">
+  <h2 class="proud">Work I’m super proud of.</h2>
+  <div id="cases"></div>
+  <div class="also">
+    <article><img src="media/app-meta.webp" alt="KOBİ Reklam Ortağım demo screen" loading="lazy"><div><p class="mono">Prototype · Next.js</p><h3 lang="tr">KOBİ Reklam Ortağım</h3><p>A Turkish Meta Ads assistant for small businesses. A five-step wizard sets up the campaign, then one screen shows the owner the single next thing to do. About 750 tests.</p></div></article>
+    <article><img src="media/app-prompt.webp" alt="Reels Prompt Lab screen" loading="lazy"><div><p class="mono">Open source · one HTML file</p><h3>Reels Prompt Lab</h3><p>Fill in your niche, audience and goal once and it completes seven Reels strategy prompts you can copy and run.</p><p style="margin-top:12px"><a class="btn" href="https://github.com/BehlulOz/PromptGeneratorApp" target="_blank" rel="noopener"><svg viewBox="0 0 20 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 7h18M12 1l6 6-6 6"/></svg>View the code</a></p></div></article>
   </div>
-  <div class="wall" aria-label="Most watched videos"><div class="track" id="wall"></div></div>
-  <div class="wrap">
-    <div class="tally">
-      <div><b class="num">1.6M+</b><span>views across all channels</span></div>
-      <div><b class="num">957K</b><span>views on the most watched reel</span></div>
-      <div><b class="num">200</b><span>videos published</span></div>
-      <div><b class="num">8</b><span>channels and pages</span></div>
-    </div>
-    <p class="asof">Public view counts. YouTube updates every day, last on 22 December 2026. Instagram last counted on 4 December 2026.</p>
-  </div>
-</header>
-
-<section class="band" id="channels"><div class="wrap">
-  <div class="intro">
-    <h2>The channel guide</h2>
-    <p>Each channel has its own audience, format and look. I build the characters, write the scripts, generate and edit the footage, and run the accounts.</p>
-  </div>
-  <div class="guide" id="guide"></div>
 </div></section>
 
 <section class="band" id="library"><div class="wrap">
-  <div class="intro">
-    <h2>The full library</h2>
-    <p>Every published video, short, reel and live stream. Filter by channel, then press one to watch it here.</p>
+  <div class="lib-head">
+    <h2>Every frame, <span class="red">one drawer.</span></h2>
+    <p>All 221 published videos, shorts, reels and posts. Pick a channel, then press a video to watch it here.</p>
   </div>
-  <div class="filters" id="filters" role="group" aria-label="Filter by channel"></div>
+  <div class="chips" id="chips" role="group" aria-label="Filter by channel"></div>
   <div id="flatwrap">
-    <div class="libbar"><h3 id="flathead">Long videos and live streams</h3></div>
+    <div class="bar"><h3 id="flathead">Long videos</h3></div>
     <div class="grid-flat" id="gridflat"></div>
-    <div class="more"><button class="btn sm" id="moreflat" type="button">Show all</button></div>
+    <div class="more"><button class="btn" id="moreflat" type="button">Show all</button></div>
   </div>
-  <div class="libbar">
-    <h3 id="tallhead">Shorts and reels</h3>
-    <label class="dim" style="font-size:14.5px">Sort by <select id="sort"><option value="v">Most watched</option><option value="n">By channel, newest first</option></select></label>
-  </div>
+  <div class="bar"><h3 id="tallhead">Shorts and reels</h3>
+    <label class="mono" for="sort">Sort <select id="sort"><option value="v">Most watched</option><option value="n">By channel, newest first</option></select></label></div>
   <div class="grid-tall" id="gridtall"></div>
-  <div class="more"><button class="btn sm" id="moretall" type="button">Show all</button></div>
+  <div class="more"><button class="btn" id="moretall" type="button">Show all</button></div>
 </div></section>
 
-<section class="band" id="ads"><div class="wrap">
-  <div class="intro">
-    <h2>Video ads for online shops</h2>
-    <p>The same skills, pointed at a product. I turn 2 to 4 of your product photos into short ads for TikTok, Reels, Facebook, Shopify, Amazon and Etsy. Nothing to ship, nothing to film. These ones sell t-shirts from my own Etsy shop.</p>
+<section class="band" id="ads" style="background:var(--paper-2)"><div class="wrap">
+  <div class="lib-head">
+    <h2>One product. <span class="red">Ten first seconds.</span></h2>
+    <p>The first second decides whether anyone watches. For online shops I turn 2 to 4 product photos into short ads for TikTok, Reels, Facebook, Shopify, Amazon and Etsy, each opening on a different hook so you can test them.</p>
   </div>
-  <div class="reels">
-    <figure class="reel"><video controls playsinline preload="metadata" poster="media/ghost-poster.jpg" src="media/ghost.mp4"></video><figcaption>The ghost reveal<span>Reveal hook, 14 s, 5 cuts</span></figcaption></figure>
-    <figure class="reel"><video controls playsinline preload="metadata" poster="media/reel1-poster.jpg" src="media/reel1.mp4"></video><figcaption>"Yes, I'm judging you"<span>Straight to camera, 10 s</span></figcaption></figure>
-    <figure class="reel"><video controls playsinline preload="metadata" poster="media/reel2-poster.jpg" src="media/reel2.mp4"></video><figcaption>The text message<span>Curiosity hook, 10 s</span></figcaption></figure>
-    <figure class="reel"><video controls playsinline preload="metadata" poster="media/reel3-poster.jpg" src="media/reel3.mp4"></video><figcaption>Open mic night<span>Story hook, 10 s</span></figcaption></figure>
-  </div>
-  <div class="pair">
-    <figure class="land"><video controls playsinline preload="metadata" poster="media/etsy-poster.jpg" src="media/etsy.mp4"></video><figcaption>Listing video for Etsy and Shopify<span>16:9, for the product page gallery</span></figcaption></figure>
-    <figure class="port"><video controls playsinline preload="metadata" poster="media/knock1-poster.jpg" src="media/knock1.mp4"></video><figcaption>Knock Twice, episode 1<span>An 18-second mini-series with the same AI model. It ends on a cliffhanger and asks viewers to guess, so each episode brings people back for the next.</span></figcaption></figure>
-  </div>
-
-  <div class="subhead"><h3>One product, ten opening seconds</h3><p>The first second decides whether anyone watches. Here is one t-shirt with ten different openers, ready to test against each other.</p></div>
-  <div class="reels ten" id="ten"></div>
-
-  <div class="subhead"><h3>Packages</h3><p>Prices are on Fiverr. Every ad comes with script, captions, licensed music and a logo end card, as a 9:16 MP4.</p></div>
-  <div class="offer">
-    <div class="pk"><span class="name">Basic</span><h3>1 video ad</h3><ul><li>15 seconds</li><li>One hook, written for your product</li></ul><a class="btn" href="https://www.fiverr.com/behlulozk/create-realistic-ai-product-video-ads-and-ugc-commercials" target="_blank" rel="noopener">See Basic on Fiverr</a></div>
-    <div class="pk pick"><span class="name">Standard<em>Best for testing</em></span><h3>3 video ads</h3><ul><li>3 different hooks</li><li>Built to run against each other</li></ul><a class="btn go" href="https://www.fiverr.com/behlulozk/create-realistic-ai-product-video-ads-and-ugc-commercials" target="_blank" rel="noopener">See Standard on Fiverr</a></div>
-    <div class="pk"><span class="name">Premium</span><h3>5 video ads</h3><ul><li>3 extra hook variants</li><li>2 lengths and 2 formats</li></ul><a class="btn" href="https://www.fiverr.com/behlulozk/create-realistic-ai-product-video-ads-and-ugc-commercials" target="_blank" rel="noopener">See Premium on Fiverr</a></div>
-  </div>
-  <ol class="steps">
-    <li><b>Order</b>Pick a package on Fiverr.</li>
-    <li><b>Send your product</b>A link and 2 to 4 photos.</li>
-    <li><b>Get a draft</b>Hooks, script and a first cut.</li>
-    <li><b>Give feedback</b>Hook, scene, caption or music.</li>
-    <li><b>Receive the videos</b>MP4s, ready to upload.</li>
-  </ol>
-  <div class="faq">
-    <details><summary>Do I need to ship you my product?</summary><p>No. Clear photos and your product link are enough. I build every scene from those.</p></details>
-    <details><summary>Will it look like my real product?</summary><p>Yes. Shape, colour, print and logo stay the same. Only the setting and the person using it change.</p></details>
-    <details><summary>Is the music safe to use in paid ads?</summary><p>Yes. Every ad uses licensed music.</p></details>
-    <details><summary>Can I see an idea before I pay?</summary><p>Yes. Message me on Fiverr with your product and I'll tell you the first hook I would test.</p></details>
+  <div class="hooks" id="hooks"></div>
+  <div class="packs">
+    <div class="pack"><span class="mono">Basic</span><h3>1 video ad</h3><ul><li>15 seconds</li><li>One hook, written for your product</li></ul><a class="btn" href="https://www.fiverr.com/behlulozk/create-realistic-ai-product-video-ads-and-ugc-commercials" target="_blank" rel="noopener"><svg viewBox="0 0 20 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 7h18M12 1l6 6-6 6"/></svg>See Basic on Fiverr</a></div>
+    <div class="pack pick"><span class="mono">Standard · best for testing</span><h3>3 video ads</h3><ul><li>3 different hooks</li><li>Built to run against each other</li></ul><a class="btn" href="https://www.fiverr.com/behlulozk/create-realistic-ai-product-video-ads-and-ugc-commercials" target="_blank" rel="noopener"><svg viewBox="0 0 20 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 7h18M12 1l6 6-6 6"/></svg>See Standard on Fiverr</a></div>
+    <div class="pack"><span class="mono">Premium</span><h3>5 video ads</h3><ul><li>3 extra hook variants</li><li>2 lengths and 2 formats</li></ul><a class="btn" href="https://www.fiverr.com/behlulozk/create-realistic-ai-product-video-ads-and-ugc-commercials" target="_blank" rel="noopener"><svg viewBox="0 0 20 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 7h18M12 1l6 6-6 6"/></svg>See Premium on Fiverr</a></div>
   </div>
 </div></section>
 
-<section class="band" id="design"><div class="wrap">
-  <div class="intro">
-    <h2>Product photos and print designs</h2>
-    <p>For my Etsy shop, UgoCreativeStudio, I design every print and make the listing photos without a photoshoot. One flat design becomes a set of scenes for different buyers.</p>
-  </div>
-  <div class="scenes">
-    <figure class="big" style="margin:0"><img src="media/m-couch.jpg" alt="Couple on a couch wearing matching printed t-shirts" loading="lazy"></figure>
-    <img src="media/m-fall.jpg" alt="Sweatshirt worn on an autumn walk" loading="lazy">
-    <img src="media/m-navy.jpg" alt="Navy t-shirt worn in a park" loading="lazy">
-    <img src="media/m-xmas.jpg" alt="Holiday sweatshirt flat-lay" loading="lazy">
-    <img src="media/m-run.jpg" alt="Grey sweatshirt close-up" loading="lazy">
-    <img src="media/m-man.jpg" alt="Man wearing a printed t-shirt in a city street" loading="lazy">
-    <img src="media/m-navy-flat.jpg" alt="Navy sweatshirt print detail" loading="lazy">
-  </div>
-  <div class="subhead"><h3>23 print-ready designs</h3><p>Transparent artwork at print resolution, drawn for fan niches: cop-show quotes, hockey romance, retro badges.</p></div>
-  <div class="prints" id="prints"></div>
+<section class="band" id="ask"><div class="wrap ask">
+  <h2>Before you ask…</h2>
+  <article><p class="mono">01</p><h3>What do you actually make?</h3><p>Story films and animated series in Turkish and English, live games the YouTube chat controls, video ads and product photos for shops, and the web apps that hold it together.</p></article>
+  <article><p class="mono">04</p><h3>How do you use AI?</h3><p>Veo and Google Flow, Higgsfield, Kling and Seedance for footage, ElevenLabs for voice, Claude for research and code. The story, the casting and the final cut stay my decisions.</p></article>
+  <article><p class="mono">02</p><h3>What’s your background?</h3><p>A PhD in Mechanical Engineering first. Then I moved into software through a full-stack bootcamp, and into e-commerce with my own Etsy shop, UgoCreativeStudio.</p></article>
+  <article><p class="mono">05</p><h3>How did you learn?</h3><p>By publishing. One story every night teaches more than any course: what holds people in the first second, and what makes them leave at the third.</p></article>
+  <article><p class="mono">03</p><h3>What are you doing now?</h3><p>Running 8 channels and pages, launching Sorti, a monthly mail club about Turkish military aviation, and making video ads for other sellers.</p></article>
+  <article><p class="mono">06</p><h3>Do I need to ship you my product?</h3><p>No. Clear photos and a product link are enough. Shape, colour, print and logo stay exactly as they are; only the setting changes.</p></article>
 </div></section>
 
-<section class="band" id="apps"><div class="wrap">
-  <div class="intro">
-    <h2>Apps I've built</h2>
-    <p>I'm a full-stack developer, so when a channel or a shop needs a tool, I write it.</p>
-  </div>
-  <div class="apps">
-    <article class="app">
-      <div class="shot"><img src="media/app-tabirci.webp" alt="Tabirci home page" loading="lazy"></div>
-      <div class="txt"><span class="state on">Live</span><h3>Tabirci</h3><p>An AI dream-interpretation service in Turkish and English. Sign-up, paid readings and subscriptions, an admin dashboard, and around 300 search pages in two languages.</p><span class="stack">Next.js, Supabase, Stripe, Claude API, Vercel</span><a class="btn sm" href="https://www.tabirci.net" target="_blank" rel="noopener">Open tabirci.net</a></div>
-    </article>
-    <article class="app">
-      <div class="shot"><img src="media/lib/aqKQrapw9es.webp" alt="Snake Rush Live stream" loading="lazy"></div>
-      <div class="txt"><span class="state on">Live on YouTube</span><h3>Snake Rush Live</h3><p>Games that play themselves until the chat takes over. Viewers type a command to pick a side, drop a bomb or rain apples. Four game modes so far: Snake Battle, Tug of War, Last Country Standing and Marble Race.</p><span class="stack">Browser game engine driven by YouTube live chat</span><button class="btn sm" type="button" data-jump="snake">See the streams</button></div>
-    </article>
-    <article class="app">
-      <div class="shot"><img src="media/app-meta.webp" alt="KOBİ Reklam Ortağım demo" loading="lazy"></div>
-      <div class="txt"><span class="state">Prototype</span><h3>KOBİ Reklam Ortağım</h3><p>A Turkish Meta Ads assistant for small businesses. A five-step wizard sets up a campaign, then one screen tells the owner the single next thing to do. A rules engine checks every AI suggestion before it is shown.</p><span class="stack">Next.js, TypeScript, Tailwind, Vitest, about 750 tests</span></div>
-    </article>
-    <article class="app">
-      <div class="shot"><img src="media/app-prompt.webp" alt="Reels Prompt Lab" loading="lazy"></div>
-      <div class="txt"><span class="state">Open source</span><h3>Reels Prompt Lab</h3><p>A one-page tool for Reels creators. Fill in your niche, audience and goal once, and it completes seven strategy prompts you can copy and run.</p><span class="stack">One HTML file, no build step</span><a class="btn sm" href="https://github.com/BehlulOz/PromptGeneratorApp" target="_blank" rel="noopener">View the code</a></div>
-    </article>
-  </div>
+<section class="band proc" id="process"><div class="wrap">
+  <h2>Start with the story. Then keep every frame consistent.</h2>
+  <div class="step"><div><div class="n"><b>01</b><h3>Find the story</h3></div><p>A real moment people already feel something about: a grandmother’s letter, an orphan’s first wage, a pilot without a licence.</p><span class="tag">Research · true stories first</span></div>
+    <svg viewBox="0 0 320 150" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="120" cy="75" r="56"/><circle cx="200" cy="75" r="56"/><path d="M160 36a56 56 0 0 1 0 78a56 56 0 0 1 0-78Z" fill="#e5352b" fill-opacity=".18" stroke="none"/><circle cx="160" cy="75" r="6" fill="#e5352b" stroke="none"/><text x="86" y="79" font-family="Geist Mono,monospace" font-size="8" fill="currentColor" stroke="none">TRUE</text><text x="210" y="79" font-family="Geist Mono,monospace" font-size="8" fill="currentColor" stroke="none">MOVING</text></svg></div>
+  <div class="step"><div><div class="n"><b>02</b><h3>Write the first second</h3></div><p>The hook comes first, then the script is cut to fit it. Every line has to earn the next three seconds.</p><span class="tag">Hook · script · captions</span></div>
+    <svg viewBox="0 0 320 110" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M20 60h280"/><path d="M20 52v16M300 52v16M90 55v10M160 55v10M230 55v10"/><rect x="20" y="30" width="34" height="14" fill="#e5352b" stroke="none"/><text x="20" y="88" font-family="Geist Mono,monospace" font-size="8" fill="currentColor" stroke="none">0:01 HOOK</text><text x="140" y="88" font-family="Geist Mono,monospace" font-size="8" fill="currentColor" stroke="none">STORY</text><text x="262" y="88" font-family="Geist Mono,monospace" font-size="8" fill="currentColor" stroke="none">PAYOFF</text></svg></div>
+  <div class="step"><div><div class="n"><b>03</b><h3>Cast the characters</h3></div><p>Each character gets a reference sheet, so the same face, clothes and light carry through every shot and every episode.</p><span class="tag">Character sheets · references</span></div>
+    <svg viewBox="0 0 320 120" fill="none" stroke="currentColor" stroke-width="1.2"><g><circle cx="70" cy="45" r="18"/><path d="M42 100c4-22 18-32 28-32s24 10 28 32"/></g><g><circle cx="160" cy="45" r="18"/><path d="M132 100c4-22 18-32 28-32s24 10 28 32"/></g><g><circle cx="250" cy="45" r="18" fill="#e5352b" fill-opacity=".2"/><path d="M222 100c4-22 18-32 28-32s24 10 28 32"/></g><text x="112" y="116" font-family="Geist Mono,monospace" font-size="8" fill="currentColor" stroke="none">SAME FACE, EVERY SHOT</text></svg></div>
+  <div class="step"><div><div class="n"><b>04</b><h3>Generate and direct</h3></div><p>Shot by shot, with the first clip checked before the rest are made. Bad takes are thrown out, not fixed in the edit.</p><span class="tag">Veo · Flow · Higgsfield · Kling</span></div>
+    <svg viewBox="0 0 320 110" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="16" y="22" width="76" height="56"/><rect x="122" y="22" width="76" height="56"/><rect x="228" y="22" width="76" height="56" fill="#1c1b1a"/><path d="M240 50l12 12 22-24" stroke="#e5352b" stroke-width="2"/><path d="M96 50h22M202 50h22" stroke="#e5352b"/><path d="M26 30l56 40M26 50l30 22M136 32l48 36" stroke-width=".8"/><text x="16" y="96" font-family="Geist Mono,monospace" font-size="8" fill="currentColor" stroke="none">SHOT 1</text><text x="122" y="96" font-family="Geist Mono,monospace" font-size="8" fill="currentColor" stroke="none">SHOT 2</text><text x="228" y="96" font-family="Geist Mono,monospace" font-size="8" fill="currentColor" stroke="none">APPROVED</text></svg></div>
+  <div class="step"><div><div class="n"><b>05</b><h3>Voice, sound and edit</h3></div><p>A voice that fits the story, sound effects under every cut, captions timed to the word.</p><span class="tag">ElevenLabs · sound design · captions</span></div>
+    <svg viewBox="0 0 320 100" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path id="w" d="M20 50v0M32 40v20M44 30v40M56 44v12M68 22v56M80 36v28M92 46v8M104 26v48M116 40v20M128 18v64M140 34v32M152 44v12M164 28v44M176 40v20M188 46v8M200 30v40M212 22v56M224 38v24M236 46v8M248 32v36M260 42v16M272 48v4M284 40v20M296 46v8"/><path d="M128 10v80" stroke="#e5352b" stroke-width="1.2"/></svg></div>
+  <div class="step"><div><div class="n"><b>06</b><h3>Publish and measure</h3></div><p>Every night, then read the numbers: where people stopped watching, which hook held. The next story starts there.</p><span class="tag">Daily publishing · retention</span></div>
+    <svg viewBox="0 0 320 120" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M20 100h280M20 100V14"/><rect x="40" y="76" width="26" height="24"/><rect x="88" y="62" width="26" height="38"/><rect x="136" y="66" width="26" height="34"/><rect x="184" y="44" width="26" height="56"/><rect x="232" y="20" width="26" height="80" fill="#e5352b" stroke="none"/></svg></div>
 </div></section>
 
-<section class="band" id="about"><div class="wrap">
-  <div class="about">
-    <div class="txt">
-      <h2>About me</h2>
-      <p>After finishing my PhD in Mechanical Engineering I turned to software and e-commerce. Today I'm a <b>full-stack developer and founder</b> who builds his own projects from the first idea to the published result.</p>
-      <p>I run <b>UgoCreativeStudio</b>, an Etsy shop where I design every product myself. I built <b>tabirci.net</b> from scratch. And I write, produce and manage the channels on this page, from Turkish story films to live games and history shorts.</p>
-      <p>What I like most is moving between design, code and content, and taking something from nothing to a thing people actually watch or use.</p>
-    </div>
-    <div class="cv">
-      <div><span>Education</span><b>PhD, Mechanical Engineering</b></div>
-      <div><span>Work</span><b>Full-stack developer, founder</b></div>
-      <div><span>Shop</span><b>UgoCreativeStudio on Etsy</b></div>
-      <div><span>Tools</span><b>Next.js, Supabase, Stripe, Claude, Veo, Higgsfield, ElevenLabs</b></div>
-      <div><span>Languages</span><b>English, Turkish</b></div>
+<section class="band drawers" id="tools" style="padding-top:20px"><div class="wrap">
+  <h2>Five drawers of things I use.</h2>
+  <div id="drawers"></div>
+</div></section>
+
+<section class="band" id="hire" style="padding-top:0"><div class="wrap">
+  <div class="end">
+    <span class="avail"><b></b>Available for new projects</span>
+    <h2>You bring the product. <span>I’ll bring the frames.</span></h2>
+    <div class="row">
+      <p>A product to sell, a channel to start, or a game for your live stream? Message me on Fiverr with a link.</p>
+      <div>
+        <a class="btn ink" href="https://www.fiverr.com/behlulozk" target="_blank" rel="noopener"><svg viewBox="0 0 20 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 7h18M12 1l6 6-6 6"/></svg>Hire me on Fiverr</a>
+        <a class="btn line" href="https://www.fiverr.com/behlulozk/create-realistic-ai-product-video-ads-and-ugc-commercials" target="_blank" rel="noopener">See the video ad gig</a>
+      </div>
     </div>
   </div>
 </div></section>
+</main>
 
-<section class="band" id="contact" style="border-top:0;padding-top:0"><div class="wrap">
-  <div class="close">
-    <div><h2>Have a product or a channel idea?</h2><p>Message me on Fiverr with a link. I'll reply with the first hook I would test.</p></div>
-    <a class="btn" href="https://www.fiverr.com/behlulozk" target="_blank" rel="noopener">Message me on Fiverr</a>
-  </div>
-  <footer><span>© 2026 Behlul Ozkul</span><span>Everything on this page was made by me, with AI tools.</span></footer>
-</div></section>
+<footer><div class="wrap">
+  <p>© 2026 Behlul Ozkul. Everything here was made by me, with AI tools. Public view counts from YouTube and Instagram, counted on 22 December 2026.</p>
+  <a class="btn" href="#top"><svg viewBox="0 0 20 14" fill="none" stroke="currentColor" stroke-width="2" style="transform:rotate(-90deg)"><path d="M0 7h18M12 1l6 6-6 6"/></svg>Back to top</a>
+</div></footer>
 
 <dialog id="dlg" aria-label="Video player">
   <div class="player" id="player">
-    <div class="frame" id="frame"></div>
-    <div class="bar"><p id="ptitle"></p><div><a class="btn sm" id="pext" target="_blank" rel="noopener">Open on YouTube</a><button class="btn sm go" id="pclose" type="button">Close</button></div></div>
+    <div id="frame"></div>
+    <div class="pbar"><p id="ptitle"></p><div><a class="btn" id="pext" target="_blank" rel="noopener">Open on YouTube</a><button class="btn ink" id="pclose" type="button">Close</button></div></div>
   </div>
 </dialog>
 
 <script>
-const DATA={"ch":[{"key":"story","name":"Bir Gece Bir Hikâye","av":"av-storytim_ai.webp","what":"Emotional animated short films in Turkish, one story every night. Grandmothers, letters, the love nobody said out loud.","facts":[["9,131","Instagram followers"]],"links":[["Instagram","https://www.instagram.com/storytimai/"],["YouTube","https://www.youtube.com/@storytim_ai"]]},{"key":"huzur","name":"Huzur Kandili","av":"av-HuzurKandiliHikayeler.webp","what":"Moral parables and half-forgotten Anatolian stories, told as cinematic Shorts in Turkish and English.","facts":[["1,890","subscribers"]],"links":[["YouTube","https://www.youtube.com/@HuzurKandiliHikayeler"]]},{"key":"snake","name":"Snake Rush Live","av":"av-SnakeRushLive.webp","what":"Live games the chat controls. Two snakes race to fill the board while viewers type commands to bomb, freeze or boost them.","facts":[["14","live streams"]],"links":[["YouTube","https://www.youtube.com/@SnakeRushLive"]]},{"key":"noor","name":"Noor Finds a Way","av":"av-NoorFindsAWay.webp","what":"Wordless animated films about Noor, a young Muslim woman in an emerald hijab. One everyday problem, one clever way through it.","facts":[],"links":[["YouTube","https://www.youtube.com/@NoorFindsAWay"]]},{"key":"simple","name":"Simple Man Films","av":"av-SimpleManFilms.webp","what":"Wordless animated shorts about the fight everyone has with themselves: the phone, the comfort, the excuses.","facts":[],"links":[["YouTube","https://www.youtube.com/@SimpleManFilms"]]},{"key":"declass","name":"Declassified Explained","av":"av-Declassified.Explained.webp","what":"True stories from the secret files of World War 2 and the Cold War, rebuilt in 3D from declassified documents.","facts":[],"links":[["YouTube","https://www.youtube.com/@Declassified.Explained"]]},{"key":"sorti","name":"Sorti Mektup Kulübü","av":"","what":"A monthly mail club about Turkish military aviation: a letter, stickers and a collector card in every envelope. First issue in January 2027.","facts":[],"links":[["Instagram","https://www.instagram.com/sortikulubu/"]]},{"key":"hearth","name":"HearthFlow Beats","av":"av-HearthFlowBeats.webp","what":"Long focus-music sessions set in a snowed-in cabin, for deep work, coding and study.","facts":[],"links":[["YouTube","https://www.youtube.com/@HearthFlowBeats"]]}],"items":[{"c":"story","s":"ig","id":"DgaWG6wNINe","t":"Zengin ağa bedava yemek istedi…","v":34500,"k":"reel"},{"c":"story","s":"ig","id":"DgX4upXtz-m","t":"1931. Vecihi Hürkuş kendi uçağını yaptı ama kendi ülkesinde belge alamadı","v":2971,"k":"reel"},{"c":"story","s":"ig","id":"DgS4nZhOCnc","t":"Yetim çocuk ilk kazancını dağıttı… Sabah kapıda ne buldu?","v":214000,"k":"reel"},{"c":"story","s":"ig","id":"DgIUUPxOR7w","t":"Yetim çocuğa açık kasa bıraktılar… Sabah gördükleri herkesi utandırdı","v":278000,"k":"reel"},{"c":"story","s":"ig","id":"Dfxyzi1OpNo","t":"Adı bile yoktu… ama bir adamın tek ailesiydi","v":2380,"k":"reel"},{"c":"story","s":"ig","id":"DfcqGoGRtwR","t":"65.000 kişi ayağa kalktı… sonuncu gelen bir koşucu için","v":2809,"k":"reel"},{"c":"story","s":"ig","id":"Dfb6b7TxoWN","t":"Babası 4 yıl önce öldü. Bu gece onun numarası aradı","v":2266,"k":"reel"},{"c":"story","s":"ig","id":"DfU1x0tR30l","t":"Peygamberi hiç görmedi… ama Peygamber onu biliyordu","v":20700,"k":"reel"},{"c":"story","s":"ig","id":"DfSMpK2NbL0","t":"31 yıl boyunca her cuma iki bilet…","v":5864,"k":"reel"},{"c":"story","s":"ig","id":"DfPqCxatyDd","t":"Bir zamanlar kışlar başkaydı…","v":12900,"k":"reel"},{"c":"story","s":"ig","id":"DfM_KDqtd1p","t":"Ona silah doğrultmuşlardı… Bir Türk askeri","v":109000,"k":"reel"},{"c":"story","s":"ig","id":"DfKeY2NttZp","t":"Bir çocuğa “asla” dedi. Ve 19 yıl boyunca boş bir durakta durdu","v":957000,"k":"reel"},{"c":"story","s":"ig","id":"DfIFMDaRsXz","t":"72 yaşında okuma yazma öğrendi… dedemin mektuplarını okumak için","v":12600,"k":"reel"},{"c":"story","s":"yt","id":"-8znrFJG8Z4","t":"Adı Bile Yoktu… Ama Bir Adamın Tek Ailesiydi 🐾 | Gerçek Bir Olaydan Uyarlandı","v":0,"k":"video"},{"c":"story","s":"yt","id":"utpMt1SlXIg","t":"Dad Always Stood at the Door 🚪 | A Short Film About a Father's Love","v":0,"k":"video"},{"c":"story","s":"yt","id":"3MK5F8NakVw","t":"19 Yıl Boyunca Boş Bir Durakta Durdu… Sebebi Ağlattı 🚌💔","v":0,"k":"short"},{"c":"huzur","s":"yt","id":"O0l2sFYqVm0","t":"They Poured Wine on the 'Poor' Seamstress… By Monday She Owned Them | The Seamstress Ep 1","v":0,"k":"video"},{"c":"huzur","s":"yt","id":"8X08zI9FpYo","t":"He Framed an Orphan, Then Fell Into His Own Trap… His Daughter's Letter Made Dad Cry | Moral Story","v":0,"k":"video"},{"c":"huzur","s":"yt","id":"hGXgGxQRatg","t":"An Orphan Boy Exposed a Rich Merchant’s 40-Year Fraud With One Question | A Moral Story","v":0,"k":"video"},{"c":"huzur","s":"yt","id":"hgSI1qRQ6k8","t":"Kimsenin İstemediği Kızla Evlendi… Sabah Kapıda Yaşanan Mucize | İbretlik Hikaye","v":0,"k":"video"},{"c":"huzur","s":"yt","id":"kfasdiVDMxg","t":"Hanı Elinden Alacak Senetleri Yakmadı… Sahibine Geri Verdi! | Emanet Hanı 8. Bölüm","v":0,"k":"short"},{"c":"huzur","s":"yt","id":"KSQePs2y1FU","t":"\"Bu Gece 12 Rekat Özel Namaz mı Kılacağız?\" Selim Bey'in Cevabı Herkesi Düşündürdü | Regaip Kandili","v":0,"k":"short"},{"c":"huzur","s":"yt","id":"WnE1mXCNO1M","t":"Yetim Çocuk Hanın Son Yağını Verdi… Regaip Gecesi Kapıya Gelen Kervan Herkesi Susturdu!","v":0,"k":"short"},{"c":"huzur","s":"yt","id":"kjz0j0H_VDk","t":"Gelin Kızın Kolunda Bilezik Yoktu… Mektubu Okuyan Baba Ağladı! | Emanet Hanı 7. Bölüm","v":0,"k":"short"},{"c":"huzur","s":"yt","id":"FnNotW_oAks","t":"He Crippled His Rival's Mule… 3 Delays Saved His Life! | Emanet Hanı Ep. 6","v":0,"k":"short"},{"c":"huzur","s":"yt","id":"fvOCFfJ1uM8","t":"Yetim Çocuğa Hırsız Dediler… Elindeki Un Her Şeyi Ortaya Çıkardı! | Emanet Hanı 5. Bölüm","v":0,"k":"short"},{"c":"huzur","s":"yt","id":"rI9b23dyXt0","t":"Rüyadaki Adrese Gitti, Kapıyı Çaldı… Yaşlı Adamın Cevabı Herkesi Ağlattı","v":0,"k":"short"},{"c":"huzur","s":"yt","id":"qR9ezAaBZWc","t":"Yetim Çocuk Terazideki Hileyi Yakaladı… Kırk Yıllık Oyun Bozuldu! | Emanet Hanı 4. Bölüm","v":0,"k":"short"},{"c":"huzur","s":"yt","id":"wOYirYcM-nA","t":"Askerde Rüyasında Bir İlan Okudu… Adres Gerçek Çıktı!","v":0,"k":"short"},{"c":"huzur","s":"yt","id":"vUnMvBaI-ts","t":"Elif-Ba Bilmeyen Genç Düğün Gecesi Hafız Oldu!","v":0,"k":"short"},{"c":"huzur","s":"yt","id":"mHCtKiNEx0o","t":"Rich Agha Wanted Free Food… He Got Written in the Ledger of the Poor! | Emanet Hanı Ep. 3","v":0,"k":"short"},{"c":"huzur","s":"yt","id":"k8gNqp8AadU","t":"Yetim Çocuk İlk Kazancını Dağıttı… Sabah Kapıda Ne Buldu? | Emanet Hanı 2. Bölüm","v":0,"k":"short"},{"c":"huzur","s":"yt","id":"HfZyGkOmRbE","t":"Yetim Çocuğa Açık Kasa Bıraktılar… Sabah Gördükleri Herkesi Utandırdı! | Emanet Hanı 1. Bölüm","v":0,"k":"short"},{"c":"snake","s":"yt","id":"-RjhpA_fmU0","t":"19-19 TIE-BREAKER!! GIRLS SMASH TO 100% FOR THE LEAD!! 💖⚡","v":0,"k":"short"},{"c":"snake","s":"yt","id":"hQROwBtgUKw","t":"GIRLS UP 16-15… THEN BOYS TIE IT AT 98%!! 🔥🐍","v":0,"k":"short"},{"c":"snake","s":"yt","id":"F1BZJ-KyL-8","t":"GIRLS AT 85% vs BOYS AT 98%… INSANE ROUND 27 STEAL!! ⚡🐍","v":0,"k":"short"},{"c":"snake","s":"yt","id":"GieqYejPK6o","t":"SHE FARTED ON BOYS AT 91%… INSTANT REVENGE FART!! 💨😂","v":0,"k":"short"},{"c":"snake","s":"yt","id":"0quSnsi0K2s","t":"BOYS ACTIVATED TURBO AT 78%… WATCH THAT FINISH!! ⚡😱","v":0,"k":"short"},{"c":"snake","s":"yt","id":"AZdPI0C75p4","t":"HE FARTED ON GIRLS + RAINBOW SNAKE — WHO WON?! 💨🌈","v":0,"k":"short"},{"c":"snake","s":"yt","id":"Bb6TEak37vw","t":"BOYS WERE DOWN 83% TO 66%… THEN BOMBED GIRLS!! 💣😱","v":0,"k":"short"},{"c":"snake","s":"yt","id":"caAlknAJgLE","t":"HE FARTED AT 87% + TURBO TO STEAL ROUND 65!! 💨⚡","v":0,"k":"short"},{"c":"snake","s":"yt","id":"q1a9z41LOfo","t":"3 GOLDEN APPLES DROPPED… COULD BOYS CATCH UP?! 🍎⚡","v":0,"k":"short"},{"c":"snake","s":"yt","id":"lmTHqjhrfVw","t":"86% vs 95% NECK & NECK… WHO WINS ROUND 60?! ⚡🐍","v":0,"k":"short"},{"c":"snake","s":"yt","id":"TM-CwAZbgeE","t":"HE FARTED ON GIRLS AT 95%… DID IT STOP THEM?! 💨😱","v":0,"k":"short"},{"c":"snake","s":"yt","id":"TvWgIyuIVEw","t":"SHE RESET BOYS FROM 85% TO 2% WITH RAINBOW SNAKE!! 🌈🔥","v":0,"k":"short"},{"c":"snake","s":"yt","id":"1AslKHF2KjY","t":"APPLE RAIN +10 AT 96%… WATCH BOYS STEAL ROUND 3! 🍎💙","v":0,"k":"short"},{"c":"snake","s":"yt","id":"k6YJDVXh2HQ","t":"The Coziest Night Market Build 🏮✨","v":0,"k":"short"},{"c":"snake","s":"yt","id":"xPdRSEahO8Q","t":"BOYS AT 89% WITH TURBO + FART… THEN ONE BOMB DROPPED 💣⚡","v":0,"k":"short"},{"c":"snake","s":"yt","id":"3_3zFK3fZrk","t":"Why You ALWAYS Buy the Conveyor First ⚙️🐟","v":0,"k":"short"},{"c":"snake","s":"yt","id":"pYF1jEyGuUk","t":"94% vs 95%… ONE APPLE DECIDES THE WHOLE ROUND 🍎😱","v":0,"k":"short"},{"c":"snake","s":"yt","id":"6mFcsGIhn4I","t":"BOYS HIT 92%… THEN GOT BOMBED TWICE IN 1 ROUND 💣💀","v":0,"k":"short"},{"c":"snake","s":"yt","id":"YiYDGLWs78A","t":"BOMBED AT 85%… THEN TIED 87% vs 87% WITH APPLE RAIN! 💣🍎","v":0,"k":"short"},{"c":"snake","s":"yt","id":"gmn0HiFMlvI","t":"Wait for the Satisfying Coin Sweep! 🪙✨","v":0,"k":"short"},{"c":"snake","s":"yt","id":"kL2TM1hV0Xc","t":"92% vs 90%… LAST-SECOND FART ATTACK! WHO WINS? 💨😱","v":0,"k":"short"},{"c":"snake","s":"yt","id":"VPUJj4viK8E","t":"81% vs 85%… GIRLS GOT RESET — WATCH THIS COMEBACK ATTEMPT 💀😱","v":0,"k":"short"},{"c":"snake","s":"yt","id":"YvgSUqKqP4Q","t":"GIRLS AT 95%… BOMBED BACK TO 74% — WHO WINS?! 💣😱","v":0,"k":"short"},{"c":"snake","s":"yt","id":"ju4yjvCBTK4","t":"Empty Room to Beach Burger Resort! 🍔🏖️","v":0,"k":"short"},{"c":"snake","s":"yt","id":"6p3Fw5_xu34","t":"GIRLS AT 88%… WATCH THIS RAINBOW SNAKE COMEBACK 🌈⚡","v":0,"k":"short"},{"c":"snake","s":"yt","id":"1mMk3SNuozo","t":"BOMB + APPLE RAIN… CAN ONE FART AT 94% STOP THEM? 💣💨","v":0,"k":"short"},{"c":"snake","s":"yt","id":"5KiP5cXeva8","t":"85% vs 81%… FART ATTACK THEN TURBO FINISH ⚡💨","v":0,"k":"short"},{"c":"snake","s":"yt","id":"a6ZgPGWdiCg","t":"Solo Fisher vs Full 6-Fisher Crew! 🎣🔥","v":0,"k":"short"},{"c":"snake","s":"yt","id":"vr54V8bB8TM","t":"TIED 90% vs 90%… THEN APPLE RAIN DROPPED 🍎😱","v":0,"k":"short"},{"c":"snake","s":"yt","id":"kJJvdD_wKzk","t":"86% vs 97%… THEN SOMEONE HIT RESET 💀😱","v":0,"k":"short"},{"c":"snake","s":"yt","id":"uCe78L9k1Ok","t":"BOYS AT 95%… THEN A DOUBLE BOMB WAR STARTED 💣😈","v":0,"k":"short"},{"c":"snake","s":"yt","id":"AiKIKBsR9ZY","t":"From 1 Harpoon to an Automated Fish Market 🎣⚙️","v":0,"k":"short"},{"c":"snake","s":"yt","id":"eF1ynTsKeMM","t":"BOYS AT 92%… THEN ONE BOMB CHANGED EVERYTHING 💣😱","v":0,"k":"short"},{"c":"snake","s":"yt","id":"_imv_g9IxZQ","t":"FREEZE + FART AT 83%… WHO GRABS THE LAST APPLE? 🧊😱","v":0,"k":"short"},{"c":"snake","s":"yt","id":"nAqqcfI-Lgo","t":"75% vs 78%… WHO BREAKS THE TIE? 🐍","v":0,"k":"short"},{"c":"snake","s":"yt","id":"CWJyc_XUiyc","t":"EMPTY BOARD vs FULL BOARD… WHO WINS THIS ONE? 🍎","v":0,"k":"short"},{"c":"snake","s":"yt","id":"SZPeBbXY89U","t":"BOYS AT 86%… DO THE GIRLS HAVE ONE LAST TRICK? 😱","v":0,"k":"short"},{"c":"snake","s":"yt","id":"fFlP5q29X5o","t":"113 vs 128… CAN TURBO SAVE THE GIRLS? ⚡💖","v":0,"k":"short"},{"c":"snake","s":"yt","id":"s86avtqZwoE","t":"ROUND 227… FIRST TO 100% WINS. WHO WILL IT BE? 🐍","v":0,"k":"short"},{"c":"snake","s":"yt","id":"wBQqSsvoo_s","t":"THE GIRLS TYPED !fart… WATCH THE BOYS' SNAKE 💨😂","v":0,"k":"short"},{"c":"snake","s":"yt","id":"E23i29ep4tI","t":"84 vs 100… WHO FILLS THE BOARD FIRST? 🐍","v":0,"k":"short"},{"c":"snake","s":"yt","id":"FF5ZPpzdcLU","t":"APPLE RAIN AT 79-96… WHO TAKES THIS ROUND? 🍎🐍","v":0,"k":"short"},{"c":"snake","s":"yt","id":"15E5b1Nt0lk","t":"WHAT HAPPENS WHEN A SNAKE GOES TURBO? ⚡🐍","v":0,"k":"short"},{"c":"snake","s":"yt","id":"wyYfUcCxqvE","t":"66 vs 81… CAN THE GIRLS STILL COME BACK? 💖🐍","v":0,"k":"short"},{"c":"snake","s":"yt","id":"5EbvOwtvDyY","t":"BOYS AT 85%… WILL THE GIRLS FIND A BOMB IN TIME? 💣","v":0,"k":"short"},{"c":"snake","s":"yt","id":"DCy1ZLEoS6I","t":"SOMEONE TYPED !fart… WATCH THE RIVAL SNAKE 💨🐍","v":0,"k":"short"},{"c":"snake","s":"yt","id":"vkU8Vap5pFo","t":"A BOARD FULL OF APPLES… WHO EATS THEM FIRST? 🍎🐍","v":0,"k":"short"},{"c":"snake","s":"yt","id":"QMhu8UMe8Q4","t":"35-31… IS IT OVER FOR THE GIRLS? 💖🐍","v":0,"k":"short"},{"c":"snake","s":"yt","id":"9Q-IhIEc6S0","t":"🔴 GIRLS vs BOYS Snake Battle 💖💙 YOU Control It! Type !girls or !boys","v":0,"k":"live"},{"c":"snake","s":"yt","id":"sj-38VN8LeE","t":"🔴 GIRLS vs BOYS Snake Battle 💖💙 YOU control it! Type !girls or !boys","v":0,"k":"live"},{"c":"snake","s":"yt","id":"aqKQrapw9es","t":"🔴 GIRLS vs BOYS Tug of War 💖💙 YOU Pull the Rope! Type !girls or !boys","v":0,"k":"live"},{"c":"snake","s":"yt","id":"JoVQaSwIVz4","t":"🔴 GIRLS vs BOYS Tug of War 💖💙 YOU Pull the Rope! Type !girls or !boys","v":0,"k":"live"},{"c":"snake","s":"yt","id":"bKPTsrWIj_8","t":"🔴 GIRLS vs BOYS Snake Battle 💖💙 YOU control it! Type !girls or !boys","v":0,"k":"live"},{"c":"snake","s":"yt","id":"mTNh1NhQpZo","t":"🔴 MARBLE RACE LIVE 🏁 Type Your Country & Bet on the Winner!","v":0,"k":"live"},{"c":"snake","s":"yt","id":"-CoHrf7VQcc","t":"🔴 LAST COUNTRY STANDING 🌍 Type YOUR Country to Join! Battle Royale LIVE","v":0,"k":"live"},{"c":"snake","s":"yt","id":"pe1e06zXvY0","t":"🔴 LAST COUNTRY STANDING 🌍 Type YOUR Country to Join! Battle Royale LIVE","v":0,"k":"live"},{"c":"snake","s":"yt","id":"icsZCtL7Evk","t":"🔴 LAST COUNTRY STANDING 🌍 Type YOUR Country to Join! Battle Royale LIVE","v":0,"k":"live"},{"c":"snake","s":"yt","id":"T7me21hMb68","t":"🔴 LAST COUNTRY STANDING 🌍 Type YOUR Country to Join! Battle Royale LIVE","v":0,"k":"live"},{"c":"snake","s":"yt","id":"hSPCeLnjhS0","t":"🔴 GIRLS vs BOYS Snake Battle 💖💙 YOU control it! Type !girls or !boys","v":0,"k":"live"},{"c":"snake","s":"yt","id":"77YDSuUTCgU","t":"🔴 GIRLS vs BOYS Snake Battle 💖💙 YOU control it! Type !girls or !boys","v":0,"k":"live"},{"c":"snake","s":"yt","id":"ZsuhFPiK6Vo","t":"🔴 GIRLS vs BOYS Snake Battle 💖💙 YOU control it! Type !girls or !boys","v":0,"k":"live"},{"c":"snake","s":"yt","id":"LXCA6hhMeeE","t":"🔴 GIRLS vs BOYS Snake Battle 💖💙 YOU control it! Type !girls or !boys","v":0,"k":"live"},{"c":"noor","s":"yt","id":"oFaLzjnyHfw","t":"My Hijab Pin Snapped 15 Mins Before My Job Interview 😳","v":0,"k":"video"},{"c":"noor","s":"yt","id":"2ODB-QQBwy0","t":"Asr Prayer Was Ending & I Couldn't Find a Place to Pray Outside","v":0,"k":"video"},{"c":"noor","s":"yt","id":"jn0ja6THy8c","t":"Going to Target for ONE $2 Hijab Pin… Leaving With $87 🛒😭😂","v":0,"k":"short"},{"c":"noor","s":"yt","id":"7US0lZ3RB5A","t":"When Your Mom Texts 'Call Me Right Now' (Muslim Girl Edition) 📱😱😂","v":0,"k":"short"},{"c":"noor","s":"yt","id":"jhygxQNZBCY","t":"Car Mirror Hijab vs Home Mirror Hijab (Every Target Run) 🧕🪞😂","v":0,"k":"short"},{"c":"noor","s":"yt","id":"alfM9TOcxjo","t":"Fresh Wudu vs The Ultimate Sneeze Boss 🤧💧😂","v":0,"k":"short"},{"c":"noor","s":"yt","id":"qrYdBE6EGo0","t":"The 2-Hour Muslim \"We're Leaving!\" Goodbye 🚪😅😂","v":0,"k":"short"},{"c":"noor","s":"yt","id":"V7AIBejfKLU","t":"When Your Phone Rings on MAX Volume in the Masjid 📱😱","v":0,"k":"short"},{"c":"noor","s":"yt","id":"H8QiNwKpuwU","t":"Picking ONE Hijab From 12 \"Totally Different\" Beiges 🧕🎨😂","v":0,"k":"short"},{"c":"noor","s":"yt","id":"smhpX3TpAao","t":"First Sip of Water at Iftar (Expectation vs Reality) 💧✨😂","v":0,"k":"short"},{"c":"noor","s":"yt","id":"THr5pQUZGIY","t":"Trying Not to Laugh When Your Sibling Makes Faces in Prayer 😂🙏","v":0,"k":"short"},{"c":"noor","s":"yt","id":"9PMBsAXiwos","t":"Where Do All Our Hijab Pins Disappear?! (Wait for It) 📌😂","v":0,"k":"short"},{"c":"noor","s":"yt","id":"W11zQRtFYyQ","t":"When Guests Say \"We're 2 Minutes Away!\" 🧹😱😂","v":0,"k":"short"},{"c":"noor","s":"yt","id":"xPyP-fDrdNY","t":"5 AM Winter Wudu With Freezing Water Be Like... 🥶💧","v":0,"k":"short"},{"c":"noor","s":"yt","id":"L83DV-9ZwnI","t":"5 Minutes Before Eid Prayer Be Like... ⏰🧕😂","v":0,"k":"short"},{"c":"noor","s":"yt","id":"1MD7cuikwcQ","t":"Memory Test: Which Cup Hides Noor's Gold Star? ⭐👀","v":0,"k":"short"},{"c":"noor","s":"yt","id":"c6yvty4urqc","t":"2 Minutes Before Fajr Be Like... ⏰💧😂","v":0,"k":"short"},{"c":"noor","s":"yt","id":"s1_4_CxaGxc","t":"Spot the ODD Noor in 5 Seconds! 👀🔥 (99% Miss Round 3)","v":0,"k":"short"},{"c":"noor","s":"yt","id":"FyIWVZERApo","t":"White Shoes vs Rainstorm 🌧️👟 (0% Mud Hack!)","v":0,"k":"short"},{"c":"noor","s":"yt","id":"iJSEMusxuG8","t":"Find Noor's Gold Star in 5 Seconds! ⭐👀 (99% Miss Round 3)","v":0,"k":"short"},{"c":"noor","s":"yt","id":"xHRjnxpevkU","t":"10 Seconds Before Iftar Be Like... 🌙⏰😂","v":0,"k":"short"},{"c":"noor","s":"yt","id":"bpIJpYoVTHU","t":"Hijab vs 150 km/h Wind 💨🧕 (Wait for the Hack!)","v":0,"k":"short"},{"c":"noor","s":"yt","id":"oJ2nafQvHPc","t":"Keeping Wudu for 8 Hours Straight: Level Impossible 💧😅","v":0,"k":"short"},{"c":"noor","s":"yt","id":"VWYNV0MUI70","t":"Maghrib at 30,000 Feet and the Seatbelt Sign Is ON ✈️","v":0,"k":"short"},{"c":"noor","s":"yt","id":"GGPfH3qfXZY","t":"Asr Ends in 9 Minutes and There's No Water on the Mountain 💧","v":0,"k":"short"},{"c":"noor","s":"yt","id":"4P1vs2lgN1Q","t":"100 Identical Shoes After Friday Prayer. Which Pair Is Hers? 👟","v":0,"k":"short"},{"c":"noor","s":"yt","id":"XpRG6JmPMqU","t":"She Hid Her Alarm Across The Room 😅","v":0,"k":"short"},{"c":"noor","s":"yt","id":"jEFucvGZroI","t":"She Snoozed Fajr 3 Times 😴","v":0,"k":"short"},{"c":"noor","s":"yt","id":"4bkS3n_ZfWw","t":"Fajr. She Missed It Once. Never Again. (Full Film)","v":0,"k":"short"},{"c":"noor","s":"yt","id":"2LIJrsRApZs","t":"Nowhere To Pray At The Mall... So She Did This","v":0,"k":"short"},{"c":"noor","s":"yt","id":"gcv2vrLSFVM","t":"Her Last Pin Snapped Before Her Interview","v":0,"k":"short"},{"c":"noor","s":"yt","id":"ul_B25COu8Y","t":"Wudu In A Mall Sink Went Wrong 😳","v":0,"k":"short"},{"c":"simple","s":"yt","id":"D9wTReYKa8E","t":"\"Just 5 More Minutes\" — How Procrastination Steals Your 20s (Short Film)","v":0,"k":"video"},{"c":"simple","s":"yt","id":"fKNP_stpZxY","t":"What Phone Addiction Quietly Does to Your Mind (Animated Short Film)","v":0,"k":"video"},{"c":"simple","s":"yt","id":"4AwjV4HIOg0","t":"The 5-Second Rule That Kills Procrastination ⏱️🚀","v":0,"k":"short"},{"c":"simple","s":"yt","id":"K4fzh022Tss","t":"Same Boiling Water: Potato, Egg, or Coffee Bean? ☕🔥","v":0,"k":"short"},{"c":"simple","s":"yt","id":"-qaxfWRlcc8","t":"Why a Lobster Feels Crushed Right Before It Grows 🦞🔥","v":0,"k":"short"},{"c":"simple","s":"yt","id":"EPqJ1zZQU3o","t":"Your Phone Is 100%. Why Are YOU at 1%? 🔋⚡","v":0,"k":"short"},{"c":"simple","s":"yt","id":"tWPUtwOmOcs","t":"100 Perfect Plans vs 1 Messy Step (Perfectionism Trap) 🌉🔥","v":0,"k":"short"},{"c":"simple","s":"yt","id":"3JkptC_0CPo","t":"Pain of Discipline vs Pain of Regret (Age 20 to 60) 💪⏳","v":0,"k":"short"},{"c":"simple","s":"yt","id":"orq6YEg4iPc","t":"Working Hard With Zero Results? Fix the Leaky Bucket 🪣🔥","v":0,"k":"short"},{"c":"simple","s":"yt","id":"217pCwxHdlc","t":"Wait Until He Pulls Off the Monster's Mask... 😱🪞","v":0,"k":"short"},{"c":"simple","s":"yt","id":"b9WyIDFDgD8","t":"Stop Watching Their Grass. Water Your Own Seed. 🌳🔥","v":0,"k":"short"},{"c":"simple","s":"yt","id":"nA7ndOsGXks","t":"1 Tiny Domino Can Knock Down a 100-Foot Wall 💥","v":0,"k":"short"},{"c":"simple","s":"yt","id":"3dnEj6nWEYI","t":"Rocks First vs Sand First (Why You Never Have Time) 🪨⏳","v":0,"k":"short"},{"c":"simple","s":"yt","id":"yp2D6EXGDlM","t":"Why You're Always Exhausted (Drop the Invisible Backpack) 🎒🔥","v":0,"k":"short"},{"c":"simple","s":"yt","id":"AJjY50Zo0A8","t":"Why Nothing Grows for 4 Years… Then Explodes (Bamboo Rule) 🌱🚀","v":0,"k":"short"},{"c":"simple","s":"yt","id":"0dXuqxl7Da0","t":"Small Steps vs Giant Leaps (Why You Always Burn Out) 🪜🔥","v":0,"k":"short"},{"c":"simple","s":"yt","id":"WXMFiK90-hA","t":"4 Hours a Day on Your Phone = 12 YEARS Gone 📱⏳","v":0,"k":"short"},{"c":"simple","s":"yt","id":"ujTHZrN1oFs","t":"Why Nothing Happens Until 32° (The Ice Cube Rule) 🧊🔥","v":0,"k":"short"},{"c":"simple","s":"yt","id":"T4qgaInFtM4","t":"5 Goals = 0% vs 1 Goal = 100% 🎯⚡","v":0,"k":"short"},{"c":"simple","s":"yt","id":"AbBpCpXAWXE","t":"99% Quit One Inch Before Everything Changes ⛏️💎","v":0,"k":"short"},{"c":"simple","s":"yt","id":"tkugiBmTCcw","t":"$1,000,000 NOW vs $0.01 Doubled for 30 Days 💰🔥","v":0,"k":"short"},{"c":"simple","s":"yt","id":"ubP7qgJ4TmI","t":"-1% vs +1% Every Day for 365 Days 📈🔥","v":0,"k":"short"},{"c":"simple","s":"yt","id":"dwKFJJq581k","t":"1 Scroll = 1 Minute. Wait Until the End. ⏰","v":0,"k":"short"},{"c":"simple","s":"yt","id":"sbhBhBp6Jzs","t":"Everyone Slept Through Winter. He Went Outside at 5 AM","v":0,"k":"short"},{"c":"simple","s":"yt","id":"odBSUHFOWX8","t":"He Pressed the EASY Button 300 Times a Day","v":0,"k":"short"},{"c":"simple","s":"yt","id":"UFdRV_45V3Y","t":"It's 3 AM and His Thoughts Built a Wall","v":0,"k":"short"},{"c":"simple","s":"yt","id":"q-sz_zGMSKI","t":"He wasted ten years. Then he picked it up.","v":0,"k":"short"},{"c":"simple","s":"yt","id":"iF9VPZ4c6VY","t":"Your Comfort Zone Is a Slow Cage | COMFORT","v":0,"k":"short"},{"c":"simple","s":"yt","id":"mnT_ryR-2xc","t":"What Happens When You Lock Your Phone Away for 90 Days","v":0,"k":"short"},{"c":"simple","s":"yt","id":"A0ACet0YTZY","t":"You'll start tomorrow, right?","v":0,"k":"short"},{"c":"simple","s":"yt","id":"IdhpOfGoq-c","t":"Your phone is stealing your life.","v":0,"k":"short"},{"c":"declass","s":"yt","id":"LpiPZifY1SM","t":"The Spy Who Fooled Hitler With 27 Fake Agents","v":0,"k":"video"},{"c":"declass","s":"yt","id":"EPzsBMNG7V4","t":"Operation Mincemeat: The Corpse That Fooled Hitler","v":0,"k":"video"},{"c":"declass","s":"yt","id":"rAxT6mNg_K8","t":"Why America Scrambled Nuclear Bombers Over ONE Tree (1976)","v":0,"k":"short"},{"c":"declass","s":"yt","id":"02n1cj3V2cY","t":"How the CIA Paid a Billionaire to Steal a Soviet Nuclear Sub","v":0,"k":"short"},{"c":"declass","s":"yt","id":"FHb8Lx_YgSc","t":"The Night America Fired 1,400 Shells at a UFO Over L.A. (1942)","v":0,"k":"short"},{"c":"declass","s":"yt","id":"3w1ZXpA4x8Q","t":"How the CIA Bought Soviet Metal to Spy on Moscow","v":0,"k":"short"},{"c":"declass","s":"yt","id":"4JhruEa1W1Q","t":"The One-Eyed Soldier Who Captured a City Alone","v":0,"k":"short"},{"c":"declass","s":"yt","id":"CSFg85UENKw","t":"The 1-Character Typo That Cost NASA $18.5 Million","v":0,"k":"short"},{"c":"declass","s":"yt","id":"gsxLKOqOxUY","t":"The Tiny Detail That Exposed KGB Spies in America","v":0,"k":"short"},{"c":"declass","s":"yt","id":"RUsOBfK4nAQ","t":"Why Nobody Dared Wake Hitler on D-Day Morning","v":0,"k":"short"},{"c":"declass","s":"yt","id":"KFoTZYqkZA0","t":"The Pilot Who Stole Russia's Most Secret Fighter Jet","v":0,"k":"short"},{"c":"declass","s":"yt","id":"opAh435-Xn8","t":"How America Hid a Bomber Factory Under a Fake Town","v":0,"k":"short"},{"c":"declass","s":"yt","id":"zAWerll6aFo","t":"How the Creator of James Bond Invented WW2's Strangest Hoax","v":0,"k":"short"},{"c":"declass","s":"yt","id":"3OROCjFowZw","t":"The One Man Who Said NO to Nuclear War","v":0,"k":"short"},{"c":"declass","s":"yt","id":"qY22F5VUMJU","t":"Why the CIA Spent $20 Million on a Spy Cat","v":0,"k":"short"},{"c":"declass","s":"yt","id":"IKGhcumBrD0","t":"How Britain Knew Hitler Opened Their Fake Secret Letters","v":0,"k":"short"},{"c":"declass","s":"yt","id":"5NHt5kNWFps","t":"How Britain Built a Fake Life for a Dead Man","v":0,"k":"short"},{"c":"declass","s":"yt","id":"ciPJzG6JSQk","t":"Why Britain's Best Spy Warned Hitler About D-Day","v":0,"k":"short"},{"c":"declass","s":"yt","id":"M6imYrTxJL4","t":"What Was Hidden Inside This Gift From Soviet Children?","v":0,"k":"short"},{"c":"declass","s":"yt","id":"bl25dfrOc20","t":"Why Both Sides Wanted to Thank This Spy","v":0,"k":"short"},{"c":"declass","s":"yt","id":"zYfOXmoTOBY","t":"Hitler's Best Spy Sent Him One Message","v":0,"k":"short"},{"c":"declass","s":"yt","id":"9rdhOyz2HL4","t":"Why Did the Polish Army Give a Bear a Rank?","v":0,"k":"short"},{"c":"declass","s":"yt","id":"755y57GFjYo","t":"MI5 Faked a Funeral for a Spy Who Never Existed","v":0,"k":"short"},{"c":"declass","s":"yt","id":"-s_PeOL1Jw8","t":"8 People, 1 Homemade Balloon, the Deadliest Border in Europe","v":0,"k":"short"},{"c":"declass","s":"yt","id":"7vrzOO0fiAs","t":"How He Spied on Britain Without Ever Going There","v":0,"k":"short"},{"c":"declass","s":"yt","id":"a4M-ICPgHj8","t":"The Soldier Who Never Heard the War Was Over","v":0,"k":"short"},{"c":"declass","s":"yt","id":"JAPJjo61cdw","t":"Why the US Army Took Balloons to War","v":0,"k":"short"},{"c":"declass","s":"yt","id":"YV0Rl5ELHY4","t":"Soviet Satellites Detected 5 US Nukes. Why Did This Man Do Nothing?","v":0,"k":"short"},{"c":"declass","s":"yt","id":"YDRUnqYMKTM","t":"One Spy Invented 27 Fake Spies to Fool Hitler","v":0,"k":"short"},{"c":"declass","s":"yt","id":"Qh46STq9ThA","t":"The Dead Man Who Fooled Hitler","v":0,"k":"short"},{"c":"declass","s":"yt","id":"NUqolZ9ny5g","t":"How Britain Used a Dead Homeless Man to Trick Hitler","v":0,"k":"short"},{"c":"sorti","s":"ig","id":"DgfvZFpOpAd","t":"Bir pilot, kanatlarını takmadan önce bu üç filodan geçer","v":0,"k":"reel"},{"c":"sorti","s":"ig","id":"DgdC1MZOACc","t":"Kurdeleyi kestik, ilk sorti başladı","v":0,"k":"reel"},{"c":"sorti","s":"ig","id":"Dgal0__DaN-","t":"İlk Sorti’ye biniş başladı","v":0,"k":"post"},{"c":"sorti","s":"ig","id":"DgSw4myjQAd","t":"Pilotlar adını böyle söyler","v":0,"k":"post"},{"c":"sorti","s":"ig","id":"DgQURvYGnZy","t":"Her ay bir kart. Arkasında hikâyesi","v":0,"k":"post"},{"c":"sorti","s":"ig","id":"DgNlVpHNCBx","t":"Her ay bir uçak. Her ay bir sorti","v":0,"k":"reel"},{"c":"sorti","s":"ig","id":"DgIg0dBjS6c","t":"İlk sorti kalkışa hazır","v":0,"k":"post"},{"c":"hearth","s":"yt","id":"rr-BOb_6UHM","t":"Deep Work Music — Calm Cozy Study & Ambient Focus Music for Reading, Coding & Concentration (4K)","v":0,"k":"video"},{"c":"hearth","s":"yt","id":"25Uv_P6nLaE","t":"Cozy Christmas Cabin Fireplace Ambience ❄️ Snowfall Outside, Crackling Fire & Sleeping Puppy (4K)","v":0,"k":"video"},{"c":"hearth","s":"yt","id":"3F7JDxkT9UQ","t":"Cozy Winter Chalet Fireplace Ambience ❄️ Snowfall Outside, Crackling Fire & Peaceful Music (4K)","v":0,"k":"video"},{"c":"hearth","s":"yt","id":"J3r_N_Mpdd8","t":"Deep Work Music In A Cozy Winter Cabin | Chillstep & Ambient Focus Beats for Coding & Productivity","v":0,"k":"video"}],"ten":[["Tip jar","Workplace hook, 5 s"],["Morning coffee","Confession hook, 10 s"],["Walk-in","Entrance hook, 6 s"],["Laundry day","Relatable hook, 6 s"],["Night rain","Cinematic hook, 6 s"],["Phone reveal","Text-message hook, 6 s"],["The stare","Deadpan hook, 6 s"],["Pizza break","Snack hook, 6 s"],["Eyes closed","Mood hook, 6 s"],["Mirror check","Selfie hook, 6 s"]],"prints":[["r-certified-grumpy-cop-cliptalk",0,"certified grumpy cop cliptalk design"],["r-cop-cuties-cute-on-duty",0,"cop cuties cute on duty design"],["r-detective-nyla-harper-heart-beat",0,"detective nyla harper heart beat design"],["d-1",1,"print design"],["r-hellare-we-supposed-to-snuggle",0,"hellare we supposed to snuggle design"],["r-interrogation-room-rule1",0,"interrogation room rule1 design"],["r-juice-box",0,"juice box design"],["d-2",1,"print design"],["r-king-of-canines-chew-toys",0,"king of canines chew toys design"],["r-mid-wilshire-breakfast-club-tim-bradford",0,"mid wilshire breakfast club tim bradford design"],["r-mid-wilshire-tim-test-survivor",0,"mid wilshire tim test survivor design"],["d-3",1,"print design"],["r-not-now-name-tag",0,"not now name tag design"],["r-officer-nolan-hey-kids",0,"officer nolan hey kids design"],["r-officially-not-boot-anymore-class-2026",0,"officially not boot anymore class 2026 design"],["d-4",1,"print design"],["r-patrol-tour-baton-pocket",0,"patrol tour baton pocket design"],["r-skip-tracer-bounty-hunter-randy",0,"skip tracer bounty hunter randy design"],["r-smitty-4am",0,"smitty 4am design"],["d-5",1,"print design"],["r-tim-bradford-sit-down-german",0,"tim bradford sit down german design"],["r-triple-d-mid-wilshire-glare",0,"triple d mid wilshire glare design"],["d-6",1,"print design"]]};
+const DATA={"ch":[{"key":"story","name":"Bir Gece Bir Hikâye","av":"av-storytim_ai.webp","what":"Emotional animated short films in Turkish, one story every night. Grandmothers, letters, the love nobody said out loud.","facts":[["11,400","Instagram followers"]],"links":[["Instagram","https://www.instagram.com/storytimai/"],["YouTube","https://www.youtube.com/@storytim_ai"]]},{"key":"huzur","name":"Huzur Kandili","av":"av-HuzurKandiliHikayeler.webp","what":"Moral parables and half-forgotten Anatolian stories, told as cinematic Shorts in Turkish and English.","facts":[["1,890","subscribers"]],"links":[["YouTube","https://www.youtube.com/@HuzurKandiliHikayeler"]]},{"key":"snake","name":"Snake Rush Live","av":"av-SnakeRushLive.webp","what":"Live games the chat controls. Two snakes race to fill the board while viewers type commands to bomb, freeze or boost them.","facts":[["14","live streams"]],"links":[["YouTube","https://www.youtube.com/@SnakeRushLive"]]},{"key":"noor","name":"Noor Finds a Way","av":"av-NoorFindsAWay.webp","what":"Wordless animated films about Noor, a young Muslim woman in an emerald hijab. One everyday problem, one clever way through it.","facts":[],"links":[["YouTube","https://www.youtube.com/@NoorFindsAWay"]]},{"key":"simple","name":"Simple Man Films","av":"av-SimpleManFilms.webp","what":"Wordless animated shorts about the fight everyone has with themselves: the phone, the comfort, the excuses.","facts":[],"links":[["YouTube","https://www.youtube.com/@SimpleManFilms"]]},{"key":"declass","name":"Declassified Explained","av":"av-Declassified.Explained.webp","what":"True stories from the secret files of World War 2 and the Cold War, rebuilt in 3D from declassified documents.","facts":[],"links":[["YouTube","https://www.youtube.com/@Declassified.Explained"]]},{"key":"sorti","name":"Sorti Mektup Kulübü","av":"","what":"A monthly mail club about Turkish military aviation: a letter, stickers and a collector card in every envelope. First issue in January 2027.","facts":[["301","Instagram followers"]],"links":[["Instagram","https://www.instagram.com/sortikulubu/"]]},{"key":"hearth","name":"HearthFlow Beats","av":"av-HearthFlowBeats.webp","what":"Long focus-music sessions set in a snowed-in cabin, for deep work, coding and study.","facts":[],"links":[["YouTube","https://www.youtube.com/@HearthFlowBeats"]]}],"items":[{"c":"story","s":"ig","id":"Dg2420xRP0O","t":"Komşular güldü: gelin kızın kolunda tek bilezik yok…","v":254000,"k":"reel"},{"c":"story","s":"ig","id":"DgvEYFNuNsh","t":"Rakibinin katırını sakatlattı… “Vardır bir hayır” dedi, hayatı kurtuldu","v":55200,"k":"reel"},{"c":"story","s":"ig","id":"DgsnhNiOG5T","t":"Yetim çocuğa “hırsız” dediler… Ama un her şeyi ortaya çıkardı","v":119000,"k":"reel"},{"c":"story","s":"ig","id":"DgiF-wbOXKj","t":"Kırk yıldır “şaşmaz” denen terazi… Bir yetim hileyi yakaladı","v":135000,"k":"reel"},{"c":"story","s":"ig","id":"DgaWG6wNINe","t":"Zengin ağa bedava yemek istedi…","v":46100,"k":"reel"},{"c":"story","s":"ig","id":"DgS4nZhOCnc","t":"Yetim çocuk ilk kazancını dağıttı… Sabah kapıda ne buldu?","v":336000,"k":"reel"},{"c":"story","s":"ig","id":"DgIUUPxOR7w","t":"Yetim çocuğa açık kasa bıraktılar… Sabah gördükleri herkesi utandırdı","v":360000,"k":"reel"},{"c":"story","s":"ig","id":"Dfxyzi1OpNo","t":"Adı bile yoktu… ama bir adamın tek ailesiydi","v":16000,"k":"reel"},{"c":"story","s":"ig","id":"DfcqGoGRtwR","t":"65.000 kişi ayağa kalktı… sonuncu gelen bir koşucu için","v":4542,"k":"reel"},{"c":"story","s":"ig","id":"Dfb6b7TxoWN","t":"Babası 4 yıl önce öldü. Bu gece onun numarası aradı","v":3727,"k":"reel"},{"c":"story","s":"ig","id":"DfU1x0tR30l","t":"Peygamberi hiç görmedi… ama Peygamber onu biliyordu","v":22600,"k":"reel"},{"c":"story","s":"ig","id":"DfSMpK2NbL0","t":"31 yıl boyunca her cuma iki bilet…","v":7066,"k":"reel"},{"c":"story","s":"ig","id":"DfPqCxatyDd","t":"Bir zamanlar kışlar başkaydı…","v":14100,"k":"reel"},{"c":"story","s":"ig","id":"DfM_KDqtd1p","t":"Ona silah doğrultmuşlardı… Bir Türk askeri","v":153000,"k":"reel"},{"c":"story","s":"ig","id":"DfKeY2NttZp","t":"Bir çocuğa “asla” dedi. Ve 19 yıl boyunca boş bir durakta durdu","v":987000,"k":"reel"},{"c":"story","s":"ig","id":"DfIFMDaRsXz","t":"72 yaşında okuma yazma öğrendi… dedemin mektuplarını okumak için","v":14000,"k":"reel"},{"c":"story","s":"yt","id":"-8znrFJG8Z4","t":"Adı Bile Yoktu… Ama Bir Adamın Tek Ailesiydi 🐾 | Gerçek Bir Olaydan Uyarlandı","v":1,"k":"video"},{"c":"story","s":"yt","id":"utpMt1SlXIg","t":"Dad Always Stood at the Door 🚪 | A Short Film About a Father's Love","v":9,"k":"video"},{"c":"story","s":"yt","id":"3MK5F8NakVw","t":"19 Yıl Boyunca Boş Bir Durakta Durdu… Sebebi Ağlattı 🚌💔","v":43,"k":"short"},{"c":"huzur","s":"yt","id":"O0l2sFYqVm0","t":"They Poured Wine on the 'Poor' Seamstress… By Monday She Owned Them | The Seamstress Ep 1","v":378,"k":"video"},{"c":"huzur","s":"yt","id":"8X08zI9FpYo","t":"He Framed an Orphan, Then Fell Into His Own Trap… His Daughter's Letter Made Dad Cry | Moral Story","v":12000,"k":"video"},{"c":"huzur","s":"yt","id":"hGXgGxQRatg","t":"An Orphan Boy Exposed a Rich Merchant’s 40-Year Fraud With One Question | A Moral Story","v":558000,"k":"video"},{"c":"huzur","s":"yt","id":"hgSI1qRQ6k8","t":"Kimsenin İstemediği Kızla Evlendi… Sabah Kapıda Yaşanan Mucize | İbretlik Hikaye","v":3500,"k":"video"},{"c":"huzur","s":"yt","id":"5VaSvwYFEGg","t":"\"Sandığı Aç, Hanın Kurtulsun\" Dediler… Cevabı Herkesi Susturdu! | Emanet Hanı 9. Bölüm","v":1600,"k":"short"},{"c":"huzur","s":"yt","id":"kfasdiVDMxg","t":"Hanı Elinden Alacak Senetleri Yakmadı… Sahibine Geri Verdi! | Emanet Hanı 8. Bölüm","v":16000,"k":"short"},{"c":"huzur","s":"yt","id":"KSQePs2y1FU","t":"\"Bu Gece 12 Rekat Özel Namaz mı Kılacağız?\" Selim Bey'in Cevabı Herkesi Düşündürdü | Regaip Kandili","v":14000,"k":"short"},{"c":"huzur","s":"yt","id":"WnE1mXCNO1M","t":"Yetim Çocuk Hanın Son Yağını Verdi… Regaip Gecesi Kapıya Gelen Kervan Herkesi Susturdu!","v":6800,"k":"short"},{"c":"huzur","s":"yt","id":"kjz0j0H_VDk","t":"Gelin Kızın Kolunda Bilezik Yoktu… Mektubu Okuyan Baba Ağladı! | Emanet Hanı 7. Bölüm","v":93000,"k":"short"},{"c":"huzur","s":"yt","id":"FnNotW_oAks","t":"He Crippled His Rival's Mule… 3 Delays Saved His Life! | Emanet Hanı Ep. 6","v":121000,"k":"short"},{"c":"huzur","s":"yt","id":"fvOCFfJ1uM8","t":"Yetim Çocuğa Hırsız Dediler… Elindeki Un Her Şeyi Ortaya Çıkardı! | Emanet Hanı 5. Bölüm","v":272000,"k":"short"},{"c":"huzur","s":"yt","id":"rI9b23dyXt0","t":"Rüyadaki Adrese Gitti, Kapıyı Çaldı… Yaşlı Adamın Cevabı Herkesi Ağlattı","v":87000,"k":"short"},{"c":"huzur","s":"yt","id":"qR9ezAaBZWc","t":"Yetim Çocuk Terazideki Hileyi Yakaladı… Kırk Yıllık Oyun Bozuldu! | Emanet Hanı 4. Bölüm","v":230000,"k":"short"},{"c":"huzur","s":"yt","id":"wOYirYcM-nA","t":"Askerde Rüyasında Bir İlan Okudu… Adres Gerçek Çıktı!","v":2300,"k":"short"},{"c":"huzur","s":"yt","id":"vUnMvBaI-ts","t":"Elif-Ba Bilmeyen Genç Düğün Gecesi Hafız Oldu!","v":23000,"k":"short"},{"c":"huzur","s":"yt","id":"mHCtKiNEx0o","t":"Rich Agha Wanted Free Food… He Got Written in the Ledger of the Poor! | Emanet Hanı Ep. 3","v":98000,"k":"short"},{"c":"huzur","s":"yt","id":"k8gNqp8AadU","t":"Yetim Çocuk İlk Kazancını Dağıttı… Sabah Kapıda Ne Buldu? | Emanet Hanı 2. Bölüm","v":114000,"k":"short"},{"c":"huzur","s":"yt","id":"HfZyGkOmRbE","t":"Yetim Çocuğa Açık Kasa Bıraktılar… Sabah Gördükleri Herkesi Utandırdı! | Emanet Hanı 1. Bölüm","v":112000,"k":"short"},{"c":"snake","s":"yt","id":"-RjhpA_fmU0","t":"19-19 TIE-BREAKER!! GIRLS SMASH TO 100% FOR THE LEAD!! 💖⚡","v":1300,"k":"short"},{"c":"snake","s":"yt","id":"hQROwBtgUKw","t":"GIRLS UP 16-15… THEN BOYS TIE IT AT 98%!! 🔥🐍","v":1200,"k":"short"},{"c":"snake","s":"yt","id":"F1BZJ-KyL-8","t":"GIRLS AT 85% vs BOYS AT 98%… INSANE ROUND 27 STEAL!! ⚡🐍","v":1200,"k":"short"},{"c":"snake","s":"yt","id":"GieqYejPK6o","t":"SHE FARTED ON BOYS AT 91%… INSTANT REVENGE FART!! 💨😂","v":859,"k":"short"},{"c":"snake","s":"yt","id":"0quSnsi0K2s","t":"BOYS ACTIVATED TURBO AT 78%… WATCH THAT FINISH!! ⚡😱","v":146,"k":"short"},{"c":"snake","s":"yt","id":"AZdPI0C75p4","t":"HE FARTED ON GIRLS + RAINBOW SNAKE — WHO WON?! 💨🌈","v":150,"k":"short"},{"c":"snake","s":"yt","id":"Bb6TEak37vw","t":"BOYS WERE DOWN 83% TO 66%… THEN BOMBED GIRLS!! 💣😱","v":81,"k":"short"},{"c":"snake","s":"yt","id":"caAlknAJgLE","t":"HE FARTED AT 87% + TURBO TO STEAL ROUND 65!! 💨⚡","v":157,"k":"short"},{"c":"snake","s":"yt","id":"q1a9z41LOfo","t":"3 GOLDEN APPLES DROPPED… COULD BOYS CATCH UP?! 🍎⚡","v":1300,"k":"short"},{"c":"snake","s":"yt","id":"lmTHqjhrfVw","t":"86% vs 95% NECK & NECK… WHO WINS ROUND 60?! ⚡🐍","v":8,"k":"short"},{"c":"snake","s":"yt","id":"TM-CwAZbgeE","t":"HE FARTED ON GIRLS AT 95%… DID IT STOP THEM?! 💨😱","v":42,"k":"short"},{"c":"snake","s":"yt","id":"TvWgIyuIVEw","t":"SHE RESET BOYS FROM 85% TO 2% WITH RAINBOW SNAKE!! 🌈🔥","v":107,"k":"short"},{"c":"snake","s":"yt","id":"1AslKHF2KjY","t":"APPLE RAIN +10 AT 96%… WATCH BOYS STEAL ROUND 3! 🍎💙","v":80,"k":"short"},{"c":"snake","s":"yt","id":"k6YJDVXh2HQ","t":"The Coziest Night Market Build 🏮✨","v":165,"k":"short"},{"c":"snake","s":"yt","id":"xPdRSEahO8Q","t":"BOYS AT 89% WITH TURBO + FART… THEN ONE BOMB DROPPED 💣⚡","v":207,"k":"short"},{"c":"snake","s":"yt","id":"3_3zFK3fZrk","t":"Why You ALWAYS Buy the Conveyor First ⚙️🐟","v":270,"k":"short"},{"c":"snake","s":"yt","id":"pYF1jEyGuUk","t":"94% vs 95%… ONE APPLE DECIDES THE WHOLE ROUND 🍎😱","v":308,"k":"short"},{"c":"snake","s":"yt","id":"6mFcsGIhn4I","t":"BOYS HIT 92%… THEN GOT BOMBED TWICE IN 1 ROUND 💣💀","v":72,"k":"short"},{"c":"snake","s":"yt","id":"YiYDGLWs78A","t":"BOMBED AT 85%… THEN TIED 87% vs 87% WITH APPLE RAIN! 💣🍎","v":96,"k":"short"},{"c":"snake","s":"yt","id":"gmn0HiFMlvI","t":"Wait for the Satisfying Coin Sweep! 🪙✨","v":231,"k":"short"},{"c":"snake","s":"yt","id":"kL2TM1hV0Xc","t":"92% vs 90%… LAST-SECOND FART ATTACK! WHO WINS? 💨😱","v":1200,"k":"short"},{"c":"snake","s":"yt","id":"VPUJj4viK8E","t":"81% vs 85%… GIRLS GOT RESET — WATCH THIS COMEBACK ATTEMPT 💀😱","v":140,"k":"short"},{"c":"snake","s":"yt","id":"YvgSUqKqP4Q","t":"GIRLS AT 95%… BOMBED BACK TO 74% — WHO WINS?! 💣😱","v":688,"k":"short"},{"c":"snake","s":"yt","id":"ju4yjvCBTK4","t":"Empty Room to Beach Burger Resort! 🍔🏖️","v":264,"k":"short"},{"c":"snake","s":"yt","id":"6p3Fw5_xu34","t":"GIRLS AT 88%… WATCH THIS RAINBOW SNAKE COMEBACK 🌈⚡","v":186,"k":"short"},{"c":"snake","s":"yt","id":"1mMk3SNuozo","t":"BOMB + APPLE RAIN… CAN ONE FART AT 94% STOP THEM? 💣💨","v":1100,"k":"short"},{"c":"snake","s":"yt","id":"5KiP5cXeva8","t":"85% vs 81%… FART ATTACK THEN TURBO FINISH ⚡💨","v":283,"k":"short"},{"c":"snake","s":"yt","id":"a6ZgPGWdiCg","t":"Solo Fisher vs Full 6-Fisher Crew! 🎣🔥","v":213,"k":"short"},{"c":"snake","s":"yt","id":"vr54V8bB8TM","t":"TIED 90% vs 90%… THEN APPLE RAIN DROPPED 🍎😱","v":460,"k":"short"},{"c":"snake","s":"yt","id":"kJJvdD_wKzk","t":"86% vs 97%… THEN SOMEONE HIT RESET 💀😱","v":75,"k":"short"},{"c":"snake","s":"yt","id":"uCe78L9k1Ok","t":"BOYS AT 95%… THEN A DOUBLE BOMB WAR STARTED 💣😈","v":76,"k":"short"},{"c":"snake","s":"yt","id":"AiKIKBsR9ZY","t":"From 1 Harpoon to an Automated Fish Market 🎣⚙️","v":69,"k":"short"},{"c":"snake","s":"yt","id":"eF1ynTsKeMM","t":"BOYS AT 92%… THEN ONE BOMB CHANGED EVERYTHING 💣😱","v":1000,"k":"short"},{"c":"snake","s":"yt","id":"_imv_g9IxZQ","t":"FREEZE + FART AT 83%… WHO GRABS THE LAST APPLE? 🧊😱","v":515,"k":"short"},{"c":"snake","s":"yt","id":"nAqqcfI-Lgo","t":"75% vs 78%… WHO BREAKS THE TIE? 🐍","v":403,"k":"short"},{"c":"snake","s":"yt","id":"CWJyc_XUiyc","t":"EMPTY BOARD vs FULL BOARD… WHO WINS THIS ONE? 🍎","v":609,"k":"short"},{"c":"snake","s":"yt","id":"SZPeBbXY89U","t":"BOYS AT 86%… DO THE GIRLS HAVE ONE LAST TRICK? 😱","v":610,"k":"short"},{"c":"snake","s":"yt","id":"fFlP5q29X5o","t":"113 vs 128… CAN TURBO SAVE THE GIRLS? ⚡💖","v":73,"k":"short"},{"c":"snake","s":"yt","id":"s86avtqZwoE","t":"ROUND 227… FIRST TO 100% WINS. WHO WILL IT BE? 🐍","v":83,"k":"short"},{"c":"snake","s":"yt","id":"wBQqSsvoo_s","t":"THE GIRLS TYPED !fart… WATCH THE BOYS' SNAKE 💨😂","v":323,"k":"short"},{"c":"snake","s":"yt","id":"E23i29ep4tI","t":"84 vs 100… WHO FILLS THE BOARD FIRST? 🐍","v":1000,"k":"short"},{"c":"snake","s":"yt","id":"FF5ZPpzdcLU","t":"APPLE RAIN AT 79-96… WHO TAKES THIS ROUND? 🍎🐍","v":1100,"k":"short"},{"c":"snake","s":"yt","id":"15E5b1Nt0lk","t":"WHAT HAPPENS WHEN A SNAKE GOES TURBO? ⚡🐍","v":200,"k":"short"},{"c":"snake","s":"yt","id":"wyYfUcCxqvE","t":"66 vs 81… CAN THE GIRLS STILL COME BACK? 💖🐍","v":143,"k":"short"},{"c":"snake","s":"yt","id":"5EbvOwtvDyY","t":"BOYS AT 85%… WILL THE GIRLS FIND A BOMB IN TIME? 💣","v":161,"k":"short"},{"c":"snake","s":"yt","id":"DCy1ZLEoS6I","t":"SOMEONE TYPED !fart… WATCH THE RIVAL SNAKE 💨🐍","v":263,"k":"short"},{"c":"snake","s":"yt","id":"vkU8Vap5pFo","t":"A BOARD FULL OF APPLES… WHO EATS THEM FIRST? 🍎🐍","v":812,"k":"short"},{"c":"snake","s":"yt","id":"QMhu8UMe8Q4","t":"35-31… IS IT OVER FOR THE GIRLS? 💖🐍","v":221,"k":"short"},{"c":"snake","s":"yt","id":"9Q-IhIEc6S0","t":"🔴 GIRLS vs BOYS Snake Battle 💖💙 YOU Control It! Type !girls or !boys","v":14,"k":"live"},{"c":"snake","s":"yt","id":"sj-38VN8LeE","t":"🔴 GIRLS vs BOYS Snake Battle 💖💙 YOU control it! Type !girls or !boys","v":26,"k":"live"},{"c":"snake","s":"yt","id":"aqKQrapw9es","t":"🔴 GIRLS vs BOYS Tug of War 💖💙 YOU Pull the Rope! Type !girls or !boys","v":22,"k":"live"},{"c":"snake","s":"yt","id":"JoVQaSwIVz4","t":"🔴 GIRLS vs BOYS Tug of War 💖💙 YOU Pull the Rope! Type !girls or !boys","v":12,"k":"live"},{"c":"snake","s":"yt","id":"bKPTsrWIj_8","t":"🔴 GIRLS vs BOYS Snake Battle 💖💙 YOU control it! Type !girls or !boys","v":5,"k":"live"},{"c":"snake","s":"yt","id":"mTNh1NhQpZo","t":"🔴 MARBLE RACE LIVE 🏁 Type Your Country & Bet on the Winner!","v":0,"k":"live"},{"c":"snake","s":"yt","id":"-CoHrf7VQcc","t":"🔴 LAST COUNTRY STANDING 🌍 Type YOUR Country to Join! Battle Royale LIVE","v":4,"k":"live"},{"c":"snake","s":"yt","id":"pe1e06zXvY0","t":"🔴 LAST COUNTRY STANDING 🌍 Type YOUR Country to Join! Battle Royale LIVE","v":1,"k":"live"},{"c":"snake","s":"yt","id":"icsZCtL7Evk","t":"🔴 LAST COUNTRY STANDING 🌍 Type YOUR Country to Join! Battle Royale LIVE","v":8,"k":"live"},{"c":"snake","s":"yt","id":"T7me21hMb68","t":"🔴 LAST COUNTRY STANDING 🌍 Type YOUR Country to Join! Battle Royale LIVE","v":3,"k":"live"},{"c":"snake","s":"yt","id":"hSPCeLnjhS0","t":"🔴 GIRLS vs BOYS Snake Battle 💖💙 YOU control it! Type !girls or !boys","v":14,"k":"live"},{"c":"snake","s":"yt","id":"77YDSuUTCgU","t":"🔴 GIRLS vs BOYS Snake Battle 💖💙 YOU control it! Type !girls or !boys","v":18,"k":"live"},{"c":"snake","s":"yt","id":"ZsuhFPiK6Vo","t":"🔴 GIRLS vs BOYS Snake Battle 💖💙 YOU control it! Type !girls or !boys","v":41,"k":"live"},{"c":"snake","s":"yt","id":"LXCA6hhMeeE","t":"🔴 GIRLS vs BOYS Snake Battle 💖💙 YOU control it! Type !girls or !boys","v":20,"k":"live"},{"c":"noor","s":"yt","id":"oFaLzjnyHfw","t":"My Hijab Pin Snapped 15 Mins Before My Job Interview 😳","v":41,"k":"video"},{"c":"noor","s":"yt","id":"2ODB-QQBwy0","t":"Asr Prayer Was Ending & I Couldn't Find a Place to Pray Outside","v":36,"k":"video"},{"c":"noor","s":"yt","id":"jn0ja6THy8c","t":"Going to Target for ONE $2 Hijab Pin… Leaving With $87 🛒😭😂","v":299,"k":"short"},{"c":"noor","s":"yt","id":"7US0lZ3RB5A","t":"When Your Mom Texts 'Call Me Right Now' (Muslim Girl Edition) 📱😱😂","v":1700,"k":"short"},{"c":"noor","s":"yt","id":"jhygxQNZBCY","t":"Car Mirror Hijab vs Home Mirror Hijab (Every Target Run) 🧕🪞😂","v":1100,"k":"short"},{"c":"noor","s":"yt","id":"alfM9TOcxjo","t":"Fresh Wudu vs The Ultimate Sneeze Boss 🤧💧😂","v":82,"k":"short"},{"c":"noor","s":"yt","id":"qrYdBE6EGo0","t":"The 2-Hour Muslim \"We're Leaving!\" Goodbye 🚪😅😂","v":1100,"k":"short"},{"c":"noor","s":"yt","id":"V7AIBejfKLU","t":"When Your Phone Rings on MAX Volume in the Masjid 📱😱","v":1200,"k":"short"},{"c":"noor","s":"yt","id":"H8QiNwKpuwU","t":"Picking ONE Hijab From 12 \"Totally Different\" Beiges 🧕🎨😂","v":1000,"k":"short"},{"c":"noor","s":"yt","id":"smhpX3TpAao","t":"First Sip of Water at Iftar (Expectation vs Reality) 💧✨😂","v":1300,"k":"short"},{"c":"noor","s":"yt","id":"THr5pQUZGIY","t":"Trying Not to Laugh When Your Sibling Makes Faces in Prayer 😂🙏","v":1200,"k":"short"},{"c":"noor","s":"yt","id":"9PMBsAXiwos","t":"Where Do All Our Hijab Pins Disappear?! (Wait for It) 📌😂","v":1000,"k":"short"},{"c":"noor","s":"yt","id":"W11zQRtFYyQ","t":"When Guests Say \"We're 2 Minutes Away!\" 🧹😱😂","v":1100,"k":"short"},{"c":"noor","s":"yt","id":"xPyP-fDrdNY","t":"5 AM Winter Wudu With Freezing Water Be Like... 🥶💧","v":1100,"k":"short"},{"c":"noor","s":"yt","id":"L83DV-9ZwnI","t":"5 Minutes Before Eid Prayer Be Like... ⏰🧕😂","v":1300,"k":"short"},{"c":"noor","s":"yt","id":"1MD7cuikwcQ","t":"Memory Test: Which Cup Hides Noor's Gold Star? ⭐👀","v":88,"k":"short"},{"c":"noor","s":"yt","id":"c6yvty4urqc","t":"2 Minutes Before Fajr Be Like... ⏰💧😂","v":1500,"k":"short"},{"c":"noor","s":"yt","id":"s1_4_CxaGxc","t":"Spot the ODD Noor in 5 Seconds! 👀🔥 (99% Miss Round 3)","v":113,"k":"short"},{"c":"noor","s":"yt","id":"FyIWVZERApo","t":"White Shoes vs Rainstorm 🌧️👟 (0% Mud Hack!)","v":568,"k":"short"},{"c":"noor","s":"yt","id":"iJSEMusxuG8","t":"Find Noor's Gold Star in 5 Seconds! ⭐👀 (99% Miss Round 3)","v":1200,"k":"short"},{"c":"noor","s":"yt","id":"xHRjnxpevkU","t":"10 Seconds Before Iftar Be Like... 🌙⏰😂","v":1700,"k":"short"},{"c":"noor","s":"yt","id":"bpIJpYoVTHU","t":"Hijab vs 150 km/h Wind 💨🧕 (Wait for the Hack!)","v":1300,"k":"short"},{"c":"noor","s":"yt","id":"oJ2nafQvHPc","t":"Keeping Wudu for 8 Hours Straight: Level Impossible 💧😅","v":1400,"k":"short"},{"c":"noor","s":"yt","id":"VWYNV0MUI70","t":"Maghrib at 30,000 Feet and the Seatbelt Sign Is ON ✈️","v":1300,"k":"short"},{"c":"noor","s":"yt","id":"GGPfH3qfXZY","t":"Asr Ends in 9 Minutes and There's No Water on the Mountain 💧","v":1100,"k":"short"},{"c":"noor","s":"yt","id":"4P1vs2lgN1Q","t":"100 Identical Shoes After Friday Prayer. Which Pair Is Hers? 👟","v":1200,"k":"short"},{"c":"noor","s":"yt","id":"XpRG6JmPMqU","t":"She Hid Her Alarm Across The Room 😅","v":1200,"k":"short"},{"c":"noor","s":"yt","id":"jEFucvGZroI","t":"She Snoozed Fajr 3 Times 😴","v":1300,"k":"short"},{"c":"noor","s":"yt","id":"4bkS3n_ZfWw","t":"Fajr. She Missed It Once. Never Again. (Full Film)","v":1200,"k":"short"},{"c":"noor","s":"yt","id":"2LIJrsRApZs","t":"Nowhere To Pray At The Mall... So She Did This","v":1300,"k":"short"},{"c":"noor","s":"yt","id":"gcv2vrLSFVM","t":"Her Last Pin Snapped Before Her Interview","v":106,"k":"short"},{"c":"noor","s":"yt","id":"ul_B25COu8Y","t":"Wudu In A Mall Sink Went Wrong 😳","v":245,"k":"short"},{"c":"simple","s":"yt","id":"D9wTReYKa8E","t":"\"Just 5 More Minutes\" — How Procrastination Steals Your 20s (Short Film)","v":21,"k":"video"},{"c":"simple","s":"yt","id":"fKNP_stpZxY","t":"What Phone Addiction Quietly Does to Your Mind (Animated Short Film)","v":5,"k":"video"},{"c":"simple","s":"yt","id":"4AwjV4HIOg0","t":"The 5-Second Rule That Kills Procrastination ⏱️🚀","v":61,"k":"short"},{"c":"simple","s":"yt","id":"K4fzh022Tss","t":"Same Boiling Water: Potato, Egg, or Coffee Bean? ☕🔥","v":112,"k":"short"},{"c":"simple","s":"yt","id":"-qaxfWRlcc8","t":"Why a Lobster Feels Crushed Right Before It Grows 🦞🔥","v":55,"k":"short"},{"c":"simple","s":"yt","id":"EPqJ1zZQU3o","t":"Your Phone Is 100%. Why Are YOU at 1%? 🔋⚡","v":1200,"k":"short"},{"c":"simple","s":"yt","id":"tWPUtwOmOcs","t":"100 Perfect Plans vs 1 Messy Step (Perfectionism Trap) 🌉🔥","v":140,"k":"short"},{"c":"simple","s":"yt","id":"3JkptC_0CPo","t":"Pain of Discipline vs Pain of Regret (Age 20 to 60) 💪⏳","v":242,"k":"short"},{"c":"simple","s":"yt","id":"orq6YEg4iPc","t":"Working Hard With Zero Results? Fix the Leaky Bucket 🪣🔥","v":275,"k":"short"},{"c":"simple","s":"yt","id":"217pCwxHdlc","t":"Wait Until He Pulls Off the Monster's Mask... 😱🪞","v":222,"k":"short"},{"c":"simple","s":"yt","id":"b9WyIDFDgD8","t":"Stop Watching Their Grass. Water Your Own Seed. 🌳🔥","v":152,"k":"short"},{"c":"simple","s":"yt","id":"nA7ndOsGXks","t":"1 Tiny Domino Can Knock Down a 100-Foot Wall 💥","v":227,"k":"short"},{"c":"simple","s":"yt","id":"3dnEj6nWEYI","t":"Rocks First vs Sand First (Why You Never Have Time) 🪨⏳","v":1200,"k":"short"},{"c":"simple","s":"yt","id":"yp2D6EXGDlM","t":"Why You're Always Exhausted (Drop the Invisible Backpack) 🎒🔥","v":262,"k":"short"},{"c":"simple","s":"yt","id":"AJjY50Zo0A8","t":"Why Nothing Grows for 4 Years… Then Explodes (Bamboo Rule) 🌱🚀","v":102,"k":"short"},{"c":"simple","s":"yt","id":"0dXuqxl7Da0","t":"Small Steps vs Giant Leaps (Why You Always Burn Out) 🪜🔥","v":1100,"k":"short"},{"c":"simple","s":"yt","id":"WXMFiK90-hA","t":"4 Hours a Day on Your Phone = 12 YEARS Gone 📱⏳","v":199,"k":"short"},{"c":"simple","s":"yt","id":"ujTHZrN1oFs","t":"Why Nothing Happens Until 32° (The Ice Cube Rule) 🧊🔥","v":1200,"k":"short"},{"c":"simple","s":"yt","id":"T4qgaInFtM4","t":"5 Goals = 0% vs 1 Goal = 100% 🎯⚡","v":1300,"k":"short"},{"c":"simple","s":"yt","id":"AbBpCpXAWXE","t":"99% Quit One Inch Before Everything Changes ⛏️💎","v":1300,"k":"short"},{"c":"simple","s":"yt","id":"tkugiBmTCcw","t":"$1,000,000 NOW vs $0.01 Doubled for 30 Days 💰🔥","v":1200,"k":"short"},{"c":"simple","s":"yt","id":"ubP7qgJ4TmI","t":"-1% vs +1% Every Day for 365 Days 📈🔥","v":1200,"k":"short"},{"c":"simple","s":"yt","id":"dwKFJJq581k","t":"1 Scroll = 1 Minute. Wait Until the End. ⏰","v":204,"k":"short"},{"c":"simple","s":"yt","id":"sbhBhBp6Jzs","t":"Everyone Slept Through Winter. He Went Outside at 5 AM","v":1100,"k":"short"},{"c":"simple","s":"yt","id":"odBSUHFOWX8","t":"He Pressed the EASY Button 300 Times a Day","v":1300,"k":"short"},{"c":"simple","s":"yt","id":"UFdRV_45V3Y","t":"It's 3 AM and His Thoughts Built a Wall","v":15,"k":"short"},{"c":"simple","s":"yt","id":"q-sz_zGMSKI","t":"He wasted ten years. Then he picked it up.","v":181,"k":"short"},{"c":"simple","s":"yt","id":"iF9VPZ4c6VY","t":"Your Comfort Zone Is a Slow Cage | COMFORT","v":119,"k":"short"},{"c":"simple","s":"yt","id":"mnT_ryR-2xc","t":"What Happens When You Lock Your Phone Away for 90 Days","v":411,"k":"short"},{"c":"simple","s":"yt","id":"A0ACet0YTZY","t":"You'll start tomorrow, right?","v":1200,"k":"short"},{"c":"simple","s":"yt","id":"IdhpOfGoq-c","t":"Your phone is stealing your life.","v":123,"k":"short"},{"c":"declass","s":"yt","id":"LpiPZifY1SM","t":"The Spy Who Fooled Hitler With 27 Fake Agents","v":18,"k":"video"},{"c":"declass","s":"yt","id":"EPzsBMNG7V4","t":"Operation Mincemeat: The Corpse That Fooled Hitler","v":3,"k":"video"},{"c":"declass","s":"yt","id":"rAxT6mNg_K8","t":"Why America Scrambled Nuclear Bombers Over ONE Tree (1976)","v":1200,"k":"short"},{"c":"declass","s":"yt","id":"02n1cj3V2cY","t":"How the CIA Paid a Billionaire to Steal a Soviet Nuclear Sub","v":50,"k":"short"},{"c":"declass","s":"yt","id":"FHb8Lx_YgSc","t":"The Night America Fired 1,400 Shells at a UFO Over L.A. (1942)","v":1000,"k":"short"},{"c":"declass","s":"yt","id":"3w1ZXpA4x8Q","t":"How the CIA Bought Soviet Metal to Spy on Moscow","v":1200,"k":"short"},{"c":"declass","s":"yt","id":"4JhruEa1W1Q","t":"The One-Eyed Soldier Who Captured a City Alone","v":312,"k":"short"},{"c":"declass","s":"yt","id":"CSFg85UENKw","t":"The 1-Character Typo That Cost NASA $18.5 Million","v":74,"k":"short"},{"c":"declass","s":"yt","id":"gsxLKOqOxUY","t":"The Tiny Detail That Exposed KGB Spies in America","v":116,"k":"short"},{"c":"declass","s":"yt","id":"RUsOBfK4nAQ","t":"Why Nobody Dared Wake Hitler on D-Day Morning","v":85,"k":"short"},{"c":"declass","s":"yt","id":"KFoTZYqkZA0","t":"The Pilot Who Stole Russia's Most Secret Fighter Jet","v":1300,"k":"short"},{"c":"declass","s":"yt","id":"opAh435-Xn8","t":"How America Hid a Bomber Factory Under a Fake Town","v":1200,"k":"short"},{"c":"declass","s":"yt","id":"zAWerll6aFo","t":"How the Creator of James Bond Invented WW2's Strangest Hoax","v":179,"k":"short"},{"c":"declass","s":"yt","id":"3OROCjFowZw","t":"The One Man Who Said NO to Nuclear War","v":1200,"k":"short"},{"c":"declass","s":"yt","id":"qY22F5VUMJU","t":"Why the CIA Spent $20 Million on a Spy Cat","v":1300,"k":"short"},{"c":"declass","s":"yt","id":"IKGhcumBrD0","t":"How Britain Knew Hitler Opened Their Fake Secret Letters","v":22,"k":"short"},{"c":"declass","s":"yt","id":"5NHt5kNWFps","t":"How Britain Built a Fake Life for a Dead Man","v":62,"k":"short"},{"c":"declass","s":"yt","id":"ciPJzG6JSQk","t":"Why Britain's Best Spy Warned Hitler About D-Day","v":24,"k":"short"},{"c":"declass","s":"yt","id":"M6imYrTxJL4","t":"What Was Hidden Inside This Gift From Soviet Children?","v":1200,"k":"short"},{"c":"declass","s":"yt","id":"bl25dfrOc20","t":"Why Both Sides Wanted to Thank This Spy","v":84,"k":"short"},{"c":"declass","s":"yt","id":"zYfOXmoTOBY","t":"Hitler's Best Spy Sent Him One Message","v":594,"k":"short"},{"c":"declass","s":"yt","id":"9rdhOyz2HL4","t":"Why Did the Polish Army Give a Bear a Rank?","v":348,"k":"short"},{"c":"declass","s":"yt","id":"755y57GFjYo","t":"MI5 Faked a Funeral for a Spy Who Never Existed","v":281,"k":"short"},{"c":"declass","s":"yt","id":"-s_PeOL1Jw8","t":"8 People, 1 Homemade Balloon, the Deadliest Border in Europe","v":1200,"k":"short"},{"c":"declass","s":"yt","id":"7vrzOO0fiAs","t":"How He Spied on Britain Without Ever Going There","v":1000,"k":"short"},{"c":"declass","s":"yt","id":"a4M-ICPgHj8","t":"The Soldier Who Never Heard the War Was Over","v":136,"k":"short"},{"c":"declass","s":"yt","id":"JAPJjo61cdw","t":"Why the US Army Took Balloons to War","v":1100,"k":"short"},{"c":"declass","s":"yt","id":"YV0Rl5ELHY4","t":"Soviet Satellites Detected 5 US Nukes. Why Did This Man Do Nothing?","v":159,"k":"short"},{"c":"declass","s":"yt","id":"YDRUnqYMKTM","t":"One Spy Invented 27 Fake Spies to Fool Hitler","v":9,"k":"short"},{"c":"declass","s":"yt","id":"Qh46STq9ThA","t":"The Dead Man Who Fooled Hitler","v":9,"k":"short"},{"c":"declass","s":"yt","id":"NUqolZ9ny5g","t":"How Britain Used a Dead Homeless Man to Trick Hitler","v":26,"k":"short"},{"c":"sorti","s":"ig","id":"DhIDg3ytshk","t":"Biz Sorti’yiz: her ay bir hava aracı, bir mektup","v":0,"k":"reel"},{"c":"sorti","s":"ig","id":"DhQlaZutVby","t":"KIZILELMA, 48 km öteden bir F-16’yı kendi radarıyla buldu","v":0,"k":"reel"},{"c":"sorti","s":"ig","id":"DhPu8r8NMhG","t":"İstanbul’da Baykar ile","v":0,"k":"post"},{"c":"sorti","s":"ig","id":"DhLb7LntuCI","t":"F-16’yı hepimiz tanıyoruz ama rakamları pek bilinmiyor","v":0,"k":"reel"},{"c":"sorti","s":"ig","id":"DhK8it2tGYT","t":"Sorti Radar, 20 Aralık 2026","v":0,"k":"post"},{"c":"sorti","s":"ig","id":"DhGTCarN5Bw","t":"Bugünkü adıyla Personel Kurtarma: bir düzeltme","v":0,"k":"reel"},{"c":"sorti","s":"ig","id":"DhFhAIBNSta","t":"Türk F-16’ları Romanya’da","v":0,"k":"post"},{"c":"sorti","s":"ig","id":"Dg-nfuaNBxv","t":"9G’de pilotun başı 45 kilo","v":0,"k":"reel"},{"c":"sorti","s":"ig","id":"Dg5RRNKDSOy","t":"Hürkuş hakkında 5 bilgi","v":0,"k":"post"},{"c":"sorti","s":"ig","id":"Dg20m1JNnmF","t":"Geriye döndü, hedefi vurdu: TOLUN F","v":0,"k":"post"},{"c":"sorti","s":"ig","id":"DgzGk82t639","t":"Barut kokar papatyam","v":0,"k":"reel"},{"c":"sorti","s":"ig","id":"DgvIlvOtacy","t":"ANKA’lar Endonezya’da","v":0,"k":"post"},{"c":"sorti","s":"ig","id":"Dgsl5VCOlJH","t":"Bir Sorti zarfı nasıl hazırlanır","v":0,"k":"reel"},{"c":"sorti","s":"ig","id":"DgqQpbzuBjo","t":"Sorti Radar, 7 Aralık 2026","v":0,"k":"post"},{"c":"sorti","s":"ig","id":"DgnOnodOV5z","t":"2026, Çiğli","v":0,"k":"reel"},{"c":"sorti","s":"ig","id":"Dgkz276jRXv","t":"Ocak zarfının içinden: 3 ayraç, 3 hikâye","v":0,"k":"post"},{"c":"sorti","s":"ig","id":"DgfvZFpOpAd","t":"Bir pilot, kanatlarını takmadan önce bu üç filodan geçer","v":0,"k":"reel"},{"c":"sorti","s":"ig","id":"DgdC1MZOACc","t":"Kurdeleyi kestik, ilk sorti başladı","v":0,"k":"reel"},{"c":"sorti","s":"ig","id":"Dgal0__DaN-","t":"İlk Sorti’ye biniş başladı","v":0,"k":"post"},{"c":"sorti","s":"ig","id":"DgX4upXtz-m","t":"1931. Vecihi Hürkuş kendi uçağını yaptı ama kendi ülkesinde belge alamadı","v":7014,"k":"reel"},{"c":"sorti","s":"ig","id":"DgSw4myjQAd","t":"Pilotlar adını böyle söyler","v":0,"k":"post"},{"c":"sorti","s":"ig","id":"DgQURvYGnZy","t":"Her ay bir kart. Arkasında hikâyesi","v":0,"k":"post"},{"c":"sorti","s":"ig","id":"DgNlVpHNCBx","t":"Her ay bir uçak. Her ay bir sorti","v":0,"k":"reel"},{"c":"sorti","s":"ig","id":"DgIg0dBjS6c","t":"İlk sorti kalkışa hazır","v":0,"k":"post"},{"c":"hearth","s":"yt","id":"rr-BOb_6UHM","t":"Deep Work Music — Calm Cozy Study & Ambient Focus Music for Reading, Coding & Concentration (4K)","v":10,"k":"video"},{"c":"hearth","s":"yt","id":"25Uv_P6nLaE","t":"Cozy Christmas Cabin Fireplace Ambience ❄️ Snowfall Outside, Crackling Fire & Sleeping Puppy (4K)","v":10,"k":"video"},{"c":"hearth","s":"yt","id":"3F7JDxkT9UQ","t":"Cozy Winter Chalet Fireplace Ambience ❄️ Snowfall Outside, Crackling Fire & Peaceful Music (4K)","v":0,"k":"video"},{"c":"hearth","s":"yt","id":"J3r_N_Mpdd8","t":"Deep Work Music In A Cozy Winter Cabin | Chillstep & Ambient Focus Beats for Coding & Productivity","v":28,"k":"video"}],"ten":[["Tip jar","Workplace hook, 5 s"],["Morning coffee","Confession hook, 10 s"],["Walk-in","Entrance hook, 6 s"],["Laundry day","Relatable hook, 6 s"],["Night rain","Cinematic hook, 6 s"],["Phone reveal","Text-message hook, 6 s"],["The stare","Deadpan hook, 6 s"],["Pizza break","Snack hook, 6 s"],["Eyes closed","Mood hook, 6 s"],["Mirror check","Selfie hook, 6 s"]],"prints":[["r-certified-grumpy-cop-cliptalk",0,"certified grumpy cop cliptalk design"],["r-cop-cuties-cute-on-duty",0,"cop cuties cute on duty design"],["r-detective-nyla-harper-heart-beat",0,"detective nyla harper heart beat design"],["d-1",1,"print design"],["r-hellare-we-supposed-to-snuggle",0,"hellare we supposed to snuggle design"],["r-interrogation-room-rule1",0,"interrogation room rule1 design"],["r-juice-box",0,"juice box design"],["d-2",1,"print design"],["r-king-of-canines-chew-toys",0,"king of canines chew toys design"],["r-mid-wilshire-breakfast-club-tim-bradford",0,"mid wilshire breakfast club tim bradford design"],["r-mid-wilshire-tim-test-survivor",0,"mid wilshire tim test survivor design"],["d-3",1,"print design"],["r-not-now-name-tag",0,"not now name tag design"],["r-officer-nolan-hey-kids",0,"officer nolan hey kids design"],["r-officially-not-boot-anymore-class-2026",0,"officially not boot anymore class 2026 design"],["d-4",1,"print design"],["r-patrol-tour-baton-pocket",0,"patrol tour baton pocket design"],["r-skip-tracer-bounty-hunter-randy",0,"skip tracer bounty hunter randy design"],["r-smitty-4am",0,"smitty 4am design"],["d-5",1,"print design"],["r-tim-bradford-sit-down-german",0,"tim bradford sit down german design"],["r-triple-d-mid-wilshire-glare",0,"triple d mid wilshire glare design"],["d-6",1,"print design"]]};
 const CH=DATA.ch, ITEMS=DATA.items, byKey=Object.fromEntries(CH.map(c=>[c.key,c]));
-const fmt=n=>n>=1e6?(n/1e6).toFixed(n>=1e7?0:2).replace(/\.?0+$/,'')+'M':n>=1e3?(n/1e3).toFixed(n>=1e5?0:1).replace(/\.0$/,'')+'K':String(n);
-const esc=s=>s.replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+const ARROW='<svg viewBox="0 0 20 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 7h18M12 1l6 6-6 6"/></svg>';
+const fmt=n=>n>=1e6?(n/1e6).toFixed(2).replace(/\.?0+$/,'')+'M':n>=1e3?(n/1e3).toFixed(n>=1e5?0:1).replace(/\.0$/,'')+'K':String(n);
+const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
 const thumb=i=>'media/lib/'+(i.s==='ig'?'ig-':'')+i.id+'.webp';
 const href=i=>i.s==='ig'?'https://www.instagram.com/'+(i.k==='post'?'p':'reel')+'/'+i.id+'/':(i.k==='short'?'https://www.youtube.com/shorts/':'https://www.youtube.com/watch?v=')+i.id;
 const shape=i=>i.k==='post'?'post':(i.k==='video'||i.k==='live')?'flat':'tall';
+const TR=new Set(['story','huzur','sorti']);
+const nm=k=>TR.has(k)?'<span lang="tr">'+esc(byKey[k].name)+'</span>':esc(byKey[k].name);
 const idx=new Map(ITEMS.map((i,n)=>[i.id,n]));
+const of=k=>ITEMS.filter(i=>i.c===k);
+const best=(k,f,n)=>of(k).filter(f||(()=>true)).sort((a,b)=>b.v-a.v).slice(0,n);
+const views=k=>of(k).reduce((s,i)=>s+i.v,0);
 function tile(i,cls){
-  const badge=(i.k==='live'?'<span class="live">Live stream</span>':'')+(i.v?'<span class="v num">'+fmt(i.v)+' views</span>':'');
+  const badge=(i.k==='live'?'<span class="live">Live</span>':'')+(i.v?'<span class="v">'+fmt(i.v)+' views</span>':'');
   const img='<img src="'+thumb(i)+'" alt="" loading="lazy">';
   if(i.s==='ig') return '<a class="tile '+(cls||shape(i))+'" href="'+href(i)+'" target="_blank" rel="noopener" aria-label="'+esc(i.t)+', opens Instagram">'+img+badge+'</a>';
   return '<button class="tile '+(cls||shape(i))+'" type="button" data-play="'+i.id+'" aria-label="Play: '+esc(i.t)+'">'+img+badge+'</button>';
 }
-// wall
-(function(){const top=ITEMS.filter(i=>shape(i)==='tall').sort((a,b)=>b.v-a.v).slice(0,14);
-  const h=top.map(i=>'<a href="'+href(i)+'" target="_blank" rel="noopener" aria-label="'+esc(i.t)+'"><img src="'+thumb(i)+'" alt=""><span class="v num">'+fmt(i.v)+'</span></a>').join('');
-  document.getElementById('wall').innerHTML=h+h.replace(/<a /g,'<a aria-hidden="true" tabindex="-1" ');})();
-// guide
-const plane='<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M21 3 3 10.5l7 2.5 2.5 7L21 3Z"/><path d="m10 13 4-4"/></svg>';
-document.getElementById('guide').innerHTML=CH.map(c=>{
-  const mine=ITEMS.filter(i=>i.c===c.key), tall=mine.filter(i=>shape(i)!=='flat').sort((a,b)=>b.v-a.v), flat=mine.filter(i=>shape(i)==='flat').sort((a,b)=>b.v-a.v);
-  const useFlat=tall.length<2, top=(useFlat?flat.slice(0,2):tall.slice(0,4));
-  const views=mine.reduce((s,i)=>s+i.v,0);
-  const facts=c.facts.map(f=>'<span><b class="num">'+f[0]+'</b> '+f[1]+'</span>').join('')+'<span><b class="num">'+mine.length+'</b> published</span>'+(views>999?'<span><b class="num">'+fmt(views)+'</b> views</span>':'');
-  const av=c.av?'<img class="av" src="media/lib/'+c.av+'" alt="" loading="lazy">':'<div class="av svg">'+plane+'</div>';
-  return '<article class="ch"><div class="who">'+av+'<div><h3>'+esc(c.name)+'</h3><p class="what">'+esc(c.what)+'</p><div class="facts">'+facts+'</div><div class="links"><button class="btn sm" type="button" data-jump="'+c.key+'">See all '+mine.length+'</button>'+c.links.map(l=>'<a class="btn sm" href="'+l[1]+'" target="_blank" rel="noopener">'+l[0]+'</a>').join('')+'</div></div></div><div class="top'+(useFlat?' wide4':'')+'">'+top.map(i=>tile(i,useFlat?'flat':(c.key==='sorti'?'post':'tall'))).join('')+'</div></article>';
+// ticker
+(function(){const parts=CH.map(c=>nm(c.key)).concat([fmt(ITEMS.reduce((s,i)=>s+i.v,0))+'+ views',ITEMS.length+' videos']);
+  const run=parts.map(p=>'<span><i></i>'+p+'</span>').join('');document.getElementById('ticker').innerHTML=run+run+run+run;})();
+// menu
+const mb=document.getElementById('menuBtn'),menu=document.getElementById('menu');
+function setMenu(o){menu.hidden=!o;mb.setAttribute('aria-expanded',o);mb.setAttribute('aria-label',o?'Close menu':'Open menu');}
+mb.addEventListener('click',()=>setMenu(menu.hidden));
+menu.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false);});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false);});
+document.addEventListener('click',e=>{if(!menu.hidden&&!e.target.closest('#menu,#menuBtn'))setMenu(false);});
+// case files
+const facts=k=>(byKey[k]?.facts||[]).map(f=>'<span>'+esc(f[0])+' '+esc(f[1])+'</span>').join('');
+const vstat=k=>views(k)>999?'<span>'+fmt(views(k))+' views</span>':'';
+const n=k=>'<span>'+of(k).length+' published</span>';
+function fan(k){return '<div class="fan">'+best(k,i=>shape(i)==='tall',3).map(i=>'<a href="'+href(i)+'" target="_blank" rel="noopener" aria-label="'+esc(i.t)+'"><img src="'+thumb(i)+'" alt="" loading="lazy">'+(i.v?'<span class="v">'+fmt(i.v)+'</span>':'')+'</a>').join('')+'</div>';}
+function duo(k){const f=best(k,i=>shape(i)==='flat',1)[0], t=best(k,i=>shape(i)==='tall',1)[0];
+  return '<div class="duo">'+(f?'<button class="tile flat" type="button" data-play="'+f.id+'" aria-label="Play: '+esc(f.t)+'"><img src="'+thumb(f)+'" alt="" loading="lazy">'+(f.v?'<span class="v">'+fmt(f.v)+' views</span>':'')+'</button>':'')+(t?tile(t,'tall'):'')+'</div>';}
+const btn=(label,url)=>'<a class="btn" href="'+url+'" target="_blank" rel="noopener">'+ARROW+label+'</a>';
+const jump=(label,k)=>'<button class="btn ghost" type="button" data-jump="'+k+'">'+label+'</button>';
+const prints=DATA.prints.filter(p=>!p[1]).slice(0,2);
+const CASES=[
+ {k:'story',title:'Bir Gece Bir Hikâye',kind:'Turkish story films · Instagram + YouTube',media:()=>fan('story'),
+  idea:'Short animated films in Turkish, one every night: grandmothers, letters, orphans and the love nobody said out loud.',
+  did:'I find the true stories, write the scripts, cast the characters, generate every shot, voice and edit them, and run the page.',
+  acts:()=>btn('Open Instagram','https://www.instagram.com/storytimai/')+jump('See all '+of('story').length,'story')},
+ {k:'huzur',title:'Huzur Kandili',kind:'Moral parables · YouTube',media:()=>duo('huzur'),
+  idea:'Half-forgotten Anatolian parables told as cinematic films and Shorts, with one recurring cast so viewers come back for the next episode.',
+  did:'Story research, scripts in Turkish and English, character references, every clip made in Google Flow and Veo, voice and sound.',
+  acts:()=>btn('Open YouTube','https://www.youtube.com/@HuzurKandiliHikayeler')+jump('See all '+of('huzur').length,'huzur')},
+ {k:'snake',title:'Snake Rush Live',kind:'Live chat game · YouTube Live',media:()=>'<img class="shot" src="media/lib/aqKQrapw9es.webp" alt="Snake Rush Live stream" loading="lazy">',
+  idea:'Games that play themselves until the chat takes over. Viewers type a command to pick a side, drop a bomb or rain apples on the board.',
+  did:'I wrote the game engine and the live-chat control, and designed four modes: Snake Battle, Tug of War, Last Country Standing and Marble Race.',
+  acts:()=>btn('Open YouTube','https://www.youtube.com/@SnakeRushLive')+jump('See the streams','snake')},
+ {k:null,title:'AI video ads',kind:'E-commerce · TikTok, Reels, Etsy',media:()=>'<div class="phones">'+['ghost','reel1','reel3'].map(v=>'<div class="phone"><video muted loop playsinline autoplay preload="metadata" poster="media/'+v+'-poster.jpg" src="media/'+v+'.mp4"></video></div>').join('')+'</div>',
+  idea:'Product photos get scrolled past. A 10-second story with a real hook in the first second does not.',
+  did:'For my own t-shirts I built one consistent AI model, then wrote and directed comedy reels with dialogue and captions around each print.',
+  acts:()=>btn('See the gig on Fiverr','https://www.fiverr.com/behlulozk/create-realistic-ai-product-video-ads-and-ugc-commercials')+'<a class="btn ghost" href="#ads">See ten hooks</a>'},
+ {k:null,title:'Tabirci',kind:'AI web app · Live',media:()=>'<img class="shot" src="media/app-tabirci.webp" alt="Tabirci home page" loading="lazy">',
+  idea:'An AI dream-interpretation service in Turkish and English, grounded in a curated source library instead of guesswork.',
+  did:'Built it alone: sign-up, paid readings and subscriptions, an admin dashboard and around 300 search pages in two languages.',
+  stats:'<span>Next.js</span><span>Supabase</span><span>Stripe</span><span>Claude API</span>',
+  acts:()=>btn('Open tabirci.net','https://www.tabirci.net')},
+ {k:null,title:'UgoCreativeStudio',kind:'Print-on-demand shop · Etsy',media:()=>'<div class="shop"><img class="big" src="media/m-couch.jpg" alt="Couple wearing matching printed t-shirts" loading="lazy">'+prints.map(p=>'<img class="pr" src="media/'+p[0]+'.webp" alt="'+esc(p[2])+'" loading="lazy">').join('')+'</div>',
+  idea:'Fan-niche t-shirts and sweatshirts that look photographed in real homes and streets, without a single photoshoot.',
+  did:'I draw every print, then make the listing photos and video for each one: couch scenes, autumn walks, holiday flat-lays.',
+  stats:'<span>23 print designs</span><span>Listing photos + video</span>',
+  acts:()=>''},
+ {k:'sorti',title:'Sorti Mektup Kulübü',kind:'Monthly mail club · Instagram',media:()=>'<div class="posts">'+of('sorti').filter(i=>i.k==='post').slice(0,6).map(i=>tile(i,'post')).join('')+'</div>',
+  idea:'Turkish military aviation in the letterbox every month: a friendly letter, stickers, a collector card and a story behind each aircraft.',
+  did:'Brand, packaging, every card and post, the daily aviation news format and the shop. First envelope ships in January 2027.',
+  acts:()=>btn('Open Instagram','https://www.instagram.com/sortikulubu/')+jump('See all '+of('sorti').length,'sorti')},
+ {k:'noor',title:'Three wordless channels',kind:'Animated shorts · YouTube',media:()=>'<div class="fan">'+['noor','simple','declass'].map(k=>best(k,i=>shape(i)==='tall',1)[0]).filter(Boolean).map(i=>'<a href="'+href(i)+'" target="_blank" rel="noopener" aria-label="'+esc(i.t)+'"><img src="'+thumb(i)+'" alt="" loading="lazy"><span class="v">'+nm(i.c)+'</span></a>').join('')+'</div>',
+  idea:'Stories that need no language: Noor Finds a Way, Simple Man Films and Declassified Explained, made to travel to any country.',
+  did:'Concept, recurring characters, 3D-style scenes rebuilt from declassified files, and a steady publishing schedule on each channel.',
+  stats:'<span>'+(of('noor').length+of('simple').length+of('declass').length)+' published</span><span>'+fmt(views('noor')+views('simple')+views('declass'))+' views</span>',
+  acts:()=>jump('Noor','noor')+jump('Simple Man','simple')+jump('Declassified','declass')}
+];
+document.getElementById('cases').innerHTML=CASES.map((c,i)=>{
+  const no=String(i+1).padStart(2,'0');
+  const stats=c.stats||(c.k?facts(c.k)+vstat(c.k)+n(c.k):'');
+  return '<article class="case'+(i%2?' flip':'')+'"><div class="media">'+c.media()+'</div><div class="txt"><h3'+(c.k&&TR.has(c.k)?' lang="tr"':'')+'>'+esc(c.title)+'</h3><p class="mono no"><b>No. '+no+'</b>'+esc(c.kind)+'</p><p class="mono lbl">The idea</p><p>'+c.idea+'</p><p class="mono lbl">My contributions</p><p>'+c.did+'</p>'+(stats?'<div class="stats">'+stats+'</div>':'')+'<div class="acts">'+c.acts()+'</div></div></article>';
 }).join('');
 // library
-let cur='all', sort='v', allTall=false, allFlat=false; const LT=12, LF=4;
-const fl=document.getElementById('filters');
-fl.innerHTML='<button class="chip" data-c="all" aria-pressed="true">All<i>'+ITEMS.length+'</i></button>'+CH.map(c=>'<button class="chip" data-c="'+c.key+'" aria-pressed="false">'+esc(c.name)+'<i>'+ITEMS.filter(i=>i.c===c.key).length+'</i></button>').join('');
-function card(i){return '<div class="card">'+tile(i,shape(i)==='flat'?'flat':'tall')+'<p class="cap">'+esc(i.t)+'</p><p class="by">'+esc(byKey[i.c].name)+'</p></div>';}
+let cur='all',sort='v',allTall=false,allFlat=false; const LT=12,LF=4;
+const chips=document.getElementById('chips');
+chips.innerHTML='<button class="chip" data-c="all" aria-pressed="true">All<i>'+ITEMS.length+'</i></button>'+CH.map(c=>'<button class="chip" data-c="'+c.key+'" aria-pressed="false">'+nm(c.key)+'<i>'+of(c.key).length+'</i></button>').join('');
+const card=i=>'<div class="card">'+tile(i,shape(i)==='flat'?'flat':'tall')+'<p class="cap">'+esc(i.t)+'</p><p class="by">'+nm(i.c)+'</p></div>';
 function draw(){
   const set=ITEMS.filter(i=>cur==='all'||i.c===cur);
   const ord=a=>a.slice().sort(sort==='v'?(x,y)=>y.v-x.v:(x,y)=>idx.get(x.id)-idx.get(y.id));
-  const tall=ord(set.filter(i=>shape(i)!=='flat')), flat=ord(set.filter(i=>shape(i)==='flat'));
+  const tall=ord(set.filter(i=>shape(i)!=='flat')),flat=ord(set.filter(i=>shape(i)==='flat'));
   document.getElementById('flatwrap').hidden=!flat.length;
   document.getElementById('flathead').textContent='Long videos and live streams ('+flat.length+')';
   document.getElementById('tallhead').textContent='Shorts, reels and posts ('+tall.length+')';
   document.getElementById('gridflat').innerHTML=(allFlat?flat:flat.slice(0,LF)).map(card).join('');
-  document.getElementById('gridtall').innerHTML=tall.length?(allTall?tall:tall.slice(0,LT)).map(card).join(''):'<p class="empty">This channel has no shorts yet.</p>';
-  const mf=document.getElementById('moreflat'), mt=document.getElementById('moretall');
-  mf.hidden=allFlat||flat.length<=LF; mf.textContent='Show all '+flat.length;
-  mt.hidden=allTall||tall.length<=LT; mt.textContent='Show all '+tall.length;
+  document.getElementById('gridtall').innerHTML=tall.length?(allTall?tall:tall.slice(0,LT)).map(card).join(''):'<p>This channel has no shorts yet.</p>';
+  const mf=document.getElementById('moreflat'),mt=document.getElementById('moretall');
+  mf.hidden=allFlat||flat.length<=LF; mf.innerHTML=ARROW+'Show all '+flat.length;
+  mt.hidden=allTall||tall.length<=LT; mt.innerHTML=ARROW+'Show all '+tall.length;
 }
-function pick(k){cur=k;allTall=allFlat=false;fl.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===k));draw();}
-fl.addEventListener('click',e=>{const b=e.target.closest('.chip');if(b)pick(b.dataset.c);});
+function pick(k){cur=k;allTall=allFlat=false;chips.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===k));draw();}
+chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(b)pick(b.dataset.c);});
 document.getElementById('sort').addEventListener('change',e=>{sort=e.target.value;draw();});
 document.getElementById('moretall').addEventListener('click',()=>{allTall=true;draw();});
 document.getElementById('moreflat').addEventListener('click',()=>{allFlat=true;draw();});
 draw();
 // player
-const dlg=document.getElementById('dlg'), frame=document.getElementById('frame');
-function stop(){frame.innerHTML='';}
+const dlg=document.getElementById('dlg'),frame=document.getElementById('frame');
 document.addEventListener('click',e=>{
   const j=e.target.closest('[data-jump]'); if(j){pick(j.dataset.jump);document.getElementById('library').scrollIntoView();return;}
   const p=e.target.closest('[data-play]'); if(!p)return;
@@ -502,13 +534,20 @@ document.addEventListener('click',e=>{
   if(dlg.showModal)dlg.showModal();else window.open(href(i),'_blank');
 });
 document.getElementById('pclose').addEventListener('click',()=>dlg.close());
-dlg.addEventListener('close',stop);
+dlg.addEventListener('close',()=>{frame.innerHTML='';});
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close();});
-// ads: ten hooks, prints
-document.getElementById('ten').innerHTML=DATA.ten.map((t,n)=>'<figure class="reel"><video controls playsinline preload="none" poster="media/v'+(n+1)+'-poster.jpg" src="media/v'+(n+1)+'.mp4"></video><figcaption>'+t[0]+'<span>'+t[1]+'</span></figcaption></figure>').join('');
-document.getElementById('prints').innerHTML=DATA.prints.map(p=>'<figure'+(p[1]?' class="lt"':'')+'><img src="media/'+p[0]+'.webp" alt="'+esc(p[2])+'" loading="lazy"></figure>').join('');
-// one sound at a time
-document.addEventListener('play',e=>{document.querySelectorAll('video').forEach(v=>{if(v!==e.target)v.pause();});},true);
+// hooks
+document.getElementById('hooks').innerHTML=DATA.ten.map((t,n)=>'<figure><video controls playsinline preload="none" poster="media/v'+(n+1)+'-poster.jpg" src="media/v'+(n+1)+'.mp4"></video><figcaption>'+esc(t[0])+'<span>'+esc(t[1])+'</span></figcaption></figure>').join('');
+// drawers
+const DR=[['Story and film craft',['True-story research','Scriptwriting','Hooks','Shot lists','Character sheets','Storyboards','Editing','Captions','Series formats']],
+ ['AI video and image',['Veo 3.1','Google Flow','Higgsfield','Kling 3.0','Seedance','GPT image','Character consistency','Image to video']],
+ ['Voice and sound',['ElevenLabs','Voice design','Turkish and English voiceover','Sound effects','Music beds']],
+ ['Code',['Next.js','React','TypeScript','Supabase','Stripe','Claude API','Python','Live chat integration','GitHub Actions']],
+ ['Commerce and growth',['Etsy','Printify','Fiverr','Meta Ads','Listing photos','Product video','SEO','Analytics']]];
+document.getElementById('drawers').innerHTML=DR.map((d,i)=>'<details class="drawer"'+(i===0?' open':'')+'><summary><span class="mono">0'+(i+1)+'</span><h3>'+d[0]+'</h3><span class="mono cnt">'+d[1].length+' items</span></summary><div class="tags">'+d[1].map(t=>'<span>'+esc(t)+'</span>').join('')+'</div></details>').join('');
+// one sound at a time; autoplaying case videos stay muted
+document.addEventListener('play',e=>{document.querySelectorAll('video').forEach(v=>{if(v!==e.target&&!v.muted)v.pause();});},true);
+if(matchMedia('(prefers-reduced-motion: reduce)').matches) document.querySelectorAll('video[autoplay]').forEach(v=>{v.removeAttribute('autoplay');v.pause();});
 </script>
 </body>
 </html>

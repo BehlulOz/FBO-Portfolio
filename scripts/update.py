@@ -31,6 +31,31 @@ def num(s):
     return int(float(m.group(1).replace(',', '')) * {'': 1, 'K': 1e3, 'M': 1e6, 'B': 1e9}[m.group(2)])
 
 
+VIEWS = re.compile(r'([\d][\d.,]*)\s*(K|M|B|thousand|million|billion)?\s+views?\b', re.I)
+SCALE = {'': 1, 'k': 1e3, 'thousand': 1e3, 'm': 1e6, 'million': 1e6, 'b': 1e9, 'billion': 1e9}
+
+
+def strings(o):
+    if isinstance(o, str):
+        yield o
+    elif isinstance(o, dict):
+        for v in o.values():
+            yield from strings(v)
+    elif isinstance(o, list):
+        for v in o:
+            yield from strings(v)
+
+
+def views_in(o):
+    """Largest 'N views' figure anywhere in one video entry, so a moved field is still found."""
+    best = 0
+    for s in strings(o):
+        for m in VIEWS.finditer(s):
+            n = float(m.group(1).replace(',', '')) * SCALE[(m.group(2) or '').lower()]
+            best = max(best, int(n))
+    return best
+
+
 def walk(o, acc, tab):
     if isinstance(o, list):
         for x in o:
@@ -43,14 +68,13 @@ def walk(o, acc, tab):
         vid = (((s.get('onTap') or {}).get('innertubeCommand') or {}).get('reelWatchEndpoint') or {}).get('videoId')
         if vid:
             om = s.get('overlayMetadata', {})
-            acc.append(dict(id=vid, t=om.get('primaryText', {}).get('content', ''),
-                            v=num(om.get('secondaryText', {}).get('content', '')), k='short'))
+            acc.append(dict(id=vid, t=om.get('primaryText', {}).get('content', ''), v=views_in(s), k='short'))
         return
     if 'videoRenderer' in o:
         v = o['videoRenderer']; t = v.get('title', {}); vc = v.get('viewCountText', {})
         views = vc.get('simpleText') or ''.join(r.get('text', '') for r in vc.get('runs', []))
         acc.append(dict(id=v.get('videoId'), t=(t.get('runs') or [{}])[0].get('text') or t.get('simpleText', ''),
-                        v=num(views), k='live' if tab == 'streams' else 'video'))
+                        v=num(views) or views_in(v), k='live' if tab == 'streams' else 'video'))
         return
     if 'lockupViewModel' in o and o['lockupViewModel'].get('contentId'):
         l = o['lockupViewModel']; md = l.get('metadata', {}).get('lockupMetadataViewModel', {})
@@ -58,7 +82,7 @@ def walk(o, acc, tab):
         parts = ' '.join(p.get('text', {}).get('content', '') for r in rows for p in r.get('metadataParts', []))
         vm = re.search(r'([\d.,]+[KMB]?)\s*views', parts)
         acc.append(dict(id=l['contentId'], t=md.get('title', {}).get('content', ''),
-                        v=num(vm.group(1)) if vm else 0, k='live' if tab == 'streams' else 'video'))
+                        v=views_in(l), k='live' if tab == 'streams' else 'video'))
         return
     for k in o:
         walk(o[k], acc, tab)
@@ -81,7 +105,9 @@ def scrape(handle):
         html = get(f'https://www.youtube.com/@{handle}/{tab}')
         m = re.search(r'var ytInitialData = (\{.*?\});</script>', html, re.S)
         if not m:
-            raise RuntimeError(f'no ytInitialData for {handle}/{tab}')
+            if tab == 'videos':
+                raise RuntimeError(f'no ytInitialData for {handle}/{tab}')
+            continue  # a channel without a Shorts or Live tab
         d = json.loads(m.group(1))
         if tab == 'videos':
             try:
@@ -160,6 +186,12 @@ def main():
             items, subs = scrape(c['yt'])
             if not items:
                 raise RuntimeError('empty channel list')
+            old = {i['id']: i['v'] for i in cache['items'].get(c['key'], [])}
+            if sum(old.values()) > 0 and not any(i['v'] for i in items):
+                raise RuntimeError('every view count read as 0; YouTube changed its page again')
+            for i in items:
+                if not i['v'] and old.get(i['id']):
+                    i['v'] = old[i['id']]  # a single missing count keeps yesterday's number
             cache['items'][c['key']] = items
             subs = subs or subscribers(c['yt'])
             if subs:  # still missing: keep the last known count
